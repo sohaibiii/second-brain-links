@@ -18,7 +18,7 @@ COPY = {
 "ui.rights": "Todos os direitos reservados.",
 "ui.store_soon": "Em breve na App Store",
 "ui.store_get": "Baixar na App Store",
-"ui.date": "4 de novembro de 2026",
+"ui.date": "9 de novembro de 2026",
 "ui.last_updated": "Última atualização: {DATE}",
 # Shown only on translated Privacy and Terms pages.
 "ui.prevails": "Esta tradução é oferecida por conveniência. Se houver diferença em relação à versão em inglês, prevalece a versão em inglês.",
@@ -234,14 +234,14 @@ COPY = {
 
 "p.summary.h": "Em resumo",
 "p.summary.b": """
-<p class="lead">O Second Brain funciona sem conta. <strong>A sua biblioteca (capturas, gravações, anexos, tarefas, notas e tudo o que é criado a partir delas) fica armazenada no seu aparelho.</strong> Sem conta, o app não nos envia absolutamente nada.</p>
+<p class="lead">O Second Brain funciona sem conta. <strong>A sua biblioteca (capturas, gravações, anexos, tarefas, notas e tudo o que é criado a partir delas) fica armazenada no seu aparelho.</strong> Sem conta, o app não nos envia absolutamente nada, além das estatísticas de uso do app descritas abaixo.</p>
 <p>Três coisas mudam isso, e cada uma depende de uma escolha sua:</p>
 <ul>
   <li>A <strong>sincronização com o iCloud</strong> (Light e Pro) copia a sua biblioteca para o <em>seu próprio</em> armazenamento privado do iCloud. Nós não conseguimos lê-la.</li>
   <li>A <strong>IA na nuvem (“Luna”)</strong> envia o texto necessário para uma solicitação, por meio do nosso servidor, para a OpenAI, quando a IA no aparelho não consegue ajudar ou quando você escolhe a Luna. Se a Luna é o seu mecanismo, uma gravação da qual o seu iPhone não teve certeza segue o mesmo caminho para ser transcrita. Nada é enviado a menos que você entre na sua conta e ative essa opção.</li>
   <li><strong>Uma conta</strong> (Iniciar sessão com a Apple) permite que o nosso servidor guarde um registro pequeno: um ID de conta que é um hash unidirecional, o seu plano, as suas escolhas de consentimento e as suas contagens de uso. Nunca pedimos à Apple o seu nome ou e-mail.</li>
 </ul>
-<div class="callout"><span class="tile">{shield}</span><div>Sem anúncios no app e sem identificador de publicidade. Além dos três pontos acima, o único SDK de terceiros do app, o da Meta, avisa a Meta quando o app é aberto, quando você entra pela primeira vez em um aparelho e quando você começa um teste ou compra um plano, para podermos medir os nossos anúncios. Nada da sua biblioteca é enviado. Não vendemos dados pessoais, e nunca usamos o seu conteúdo para treinar modelos de IA.</div></div>
+<div class="callout"><span class="tile">{shield}</span><div>Sem anúncios no app e sem identificador de publicidade. Além dos três pontos acima, o app contém dois SDKs de terceiros. O Google Analytics for Firebase nos mostra como o app é usado, por exemplo quais recursos você usa e como salva as suas capturas, para podermos melhorá-lo; ele não é vinculado à sua conta. O da Meta avisa a Meta quando o app é aberto, quando você entra pela primeira vez em um aparelho e quando você começa um teste ou compra um plano, para podermos medir os nossos anúncios. Nada da sua biblioteca é enviado a nenhum dos dois. Não vendemos dados pessoais, e nunca usamos o seu conteúdo para treinar modelos de IA.</div></div>
 <p style="margin-top:16px">Esta política se aplica ao app Second Brain para iPhone e iPad e a este site, ambos publicados pela {COMPANY} (“nós”). A tela {K_settings} → {K_data_handled} do próprio app diz o mesmo de forma mais curta.</p>
 """,
 
@@ -251,14 +251,16 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>Categoria</th><th>Coletado?</th><th>O que isso significa</th></tr>
 <tr><td>Informações de contato</td><td>Não</td><td>O Iniciar sessão com a Apple está configurado para não compartilhar nome nem endereço de e-mail conosco. Não há campo de e-mail no app.</td></tr>
-<tr><td>Identificadores</td><td><strong>Só com uma conta</strong></td><td>Um ID de conta gerado a partir de um hash unidirecional do identificador que a Apple nos fornece, e a chave pública que o App Attest da Apple cria em cada um dos seus aparelhos. Nenhum identificador de publicidade é usado. O SDK da Meta guarda o próprio ID aleatório para o app, descrito em medição de anúncios.</td></tr>
+<tr><td>Identificadores</td><td><strong>Só com uma conta</strong></td><td>Um ID de conta gerado a partir de um hash unidirecional do identificador que a Apple nos fornece, e a chave pública que o App Attest da Apple cria em cada um dos seus aparelhos. Nenhum identificador de publicidade é usado. O Google Analytics e o SDK da Meta guardam cada um o próprio ID aleatório para o app, descritos em análise de uso e medição de anúncios.</td></tr>
 <tr><td>Conteúdo do usuário</td><td><strong>Só com a IA na nuvem</strong></td><td>O texto necessário para uma solicitação que você faz à Luna, e o resultado dela, guardados por pouco tempo como descrito abaixo. Se a Luna é o seu mecanismo, também uma gravação da qual o seu iPhone não teve certeza, que é transcrita e não armazenada. A sua biblioteca em si fica no seu aparelho e no seu próprio iCloud.</td></tr>
 <tr><td>Compras</td><td><strong>Só se você assinar</strong></td><td>A transação assinada que a Apple envia para o seu plano: produto, datas, status do teste e da renovação. Nunca vemos dados de pagamento.</td></tr>
-<tr><td>Dados de uso</td><td><strong>Só com uma conta</strong></td><td>Contagens das solicitações de IA na nuvem e do tamanho delas, para aplicar a cota mensal. Fora a medição de anúncios abaixo, sem ferramentas de análise e sem registro de como você usa o app.</td></tr>
+<tr><td>Dados de uso</td><td><strong>Só com uma conta</strong></td><td>Contagens das solicitações de IA na nuvem e do tamanho delas, para aplicar a cota mensal. Qualquer outro registro de como você usa o app se limita à análise de uso e à medição de anúncios abaixo.</td></tr>
+<tr><td>Análise de uso</td><td><strong>Sim, pelo Google</strong></td><td>Como o app é usado, para podermos melhorá-lo: os eventos listados abaixo da tabela. O Google Analytics for Firebase os envia com um ID de instância do app aleatório que cria para cada instalação, dados básicos do aparelho (modelo, versão do iOS, versão do app e idioma) e uma localização aproximada (país, região e cidade) que o Google deduz do seu endereço IP mascarado. Sem identificador de publicidade, sem identificador do fornecedor e sem ID de usuário, então não é vinculado à sua conta. Nunca nada da sua biblioteca.</td></tr>
 <tr><td>Medição de anúncios</td><td><strong>Sim, pela Meta</strong></td><td>Que o app foi aberto, a primeira vez que você entra em um aparelho e um teste iniciado ou um plano comprado, com preço e moeda. O SDK da Meta envia esses eventos com um ID aleatório que cria para o app, dados básicos do aparelho como modelo, versão do iOS, idioma e fuso horário, e o seu endereço IP, e pode relatar problemas do próprio SDK. Nunca nada da sua biblioteca.</td></tr>
-<tr><td>Localização, contatos, saúde, navegação, histórico de busca</td><td>Não</td><td>O app não pede localização nem contatos e não tem ferramentas de análise nem relatório de falhas próprios.</td></tr>
+<tr><td>Localização precisa, contatos, saúde, navegação, histórico de busca</td><td>Não</td><td>O app não usa os serviços de localização nem pede contatos e não tem relatório de falhas próprio. O Google Analytics só deduz uma localização aproximada a partir do seu endereço IP, como descrito acima.</td></tr>
 </table></div>
-<p style="margin-top:14px"><strong>Rastreamento:</strong> o app nunca pede a permissão da Apple para rastrear você, então nunca lê o seu identificador de publicidade, e o iOS bloqueia as partes do SDK da Meta que precisam dessa permissão. A Meta mede os nossos anúncios a partir dos eventos acima, de forma agregada, com o Aggregated Event Measurement dela e o SKAdNetwork da Apple. Não exibimos anúncios no app nem compartilhamos nada com corretores de dados.</p>
+<p style="margin-top:14px"><strong>Análise de uso:</strong> o Google Analytics registra automaticamente quando o app é aberto pela primeira vez, as sessões (quando o app é aberto e por quanto tempo) e as atualizações do app. O próprio app informa quando você conclui a introdução; salva uma captura, com a forma como ela foi salva (digitada, por voz, por voz no Modo rápido, Apple Watch, a extensão de compartilhamento, Siri ou Atalhos, um app de IA conectado, a introdução ou uma resposta do Pergunte às suas notas que você guardou) e o tipo (texto, voz, foto, link ou arquivo; tarefa, evento, nota ou ideia); usa o Preenchimento inteligente, e qual IA o fez (IA no aparelho, Luna ou regras integradas); faz uma pergunta, se ela foi respondida, não encontrou nada ou falhou, e qual IA respondeu; vê a tela de planos, e de onde ela foi aberta; atinge um limite mensal grátis (capturas por voz, Preenchimentos inteligentes ou perguntas); começa um plano, com o ID de produto do plano e se é um teste, e o ID de produto, o preço e a moeda da compra; entra com a Apple; ativa a sincronização com o iCloud; ou escolhe o mecanismo de IA. Ele também registra três ajustes: o seu plano (grátis, Light ou Pro), o mecanismo de IA escolhido e o idioma do app. <strong>Nunca enviados:</strong> nada da sua biblioteca, como títulos, notas, transcrições, gravações, o texto das suas perguntas e respostas ou anexos, nem o seu nome, e-mail, ID de conta ou um identificador da sua Conta Apple. O Google guarda esses dados no nível de evento por 2 meses; depois disso, só restam relatórios agregados. O app não tem um ajuste para desativar a análise de uso; apagar o app remove o ID de instância dele do seu aparelho.</p>
+<p style="margin-top:14px"><strong>Rastreamento:</strong> o app nunca pede a permissão da Apple para rastrear você, então nunca lê o seu identificador de publicidade, e o iOS bloqueia as partes do SDK da Meta que precisam dessa permissão. A Meta mede os nossos anúncios a partir dos eventos acima, de forma agregada, com o Aggregated Event Measurement dela e o SKAdNetwork da Apple. O Google Analytics está configurado com a personalização de anúncios desativada, sem vínculo com o Google Ads e sem os Google Signals, e não é usado para rastrear você em apps ou sites de outras empresas. Não exibimos anúncios no app nem compartilhamos nada com corretores de dados.</p>
 """,
 
 "p.device.h": "O que fica no seu aparelho",
@@ -358,14 +360,15 @@ COPY = {
 
 "p.third.h": "Prestadores de serviços",
 "p.third.b": """
-<p>O Second Brain contém <strong>um SDK de terceiros</strong>: o da Meta, usado só para medir os nossos anúncios. Ele não tem acesso à sua biblioteca, e não há nenhum outro código de análise, publicidade ou relatório de falhas. Estas empresas tratam dados para nós, cada uma só para a finalidade indicada:</p>
+<p>O Second Brain contém <strong>dois SDKs de terceiros</strong>: o Google Analytics for Firebase, usado só para entender como o app é usado e assim melhorá-lo, e o da Meta, usado só para medir os nossos anúncios. Nada da sua biblioteca é enviado a nenhum dos dois, e não há nenhum outro código de análise, publicidade ou relatório de falhas. Estas empresas tratam dados para nós, cada uma só para a finalidade indicada:</p>
 <ul>
   <li><strong>Apple</strong>: Iniciar sessão com a Apple, App Attest, a App Store e as compras, a sincronização com o iCloud na sua própria conta, a entrega de push para a sincronização e os modelos de IA e de fala no aparelho.</li>
   <li><strong>Cloudflare</strong>: hospeda o nosso servidor e o banco de dados dele e encaminha as solicitações até ele.</li>
   <li><strong>OpenAI</strong>: roda a Luna para as solicitações de IA na nuvem que você permite, incluindo a transcrição das gravações enviadas a ela, como descrito acima.</li>
+  <li><strong>Google</strong>: fornece o Google Analytics for Firebase, que nos mostra como o app é usado a partir dos eventos listados em <em>O que coletamos</em>. A personalização de anúncios está desativada, os dados não são vinculados ao Google Ads e os Google Signals não são usados. O Google trata esses dados para nós de acordo com os termos dele; veja a <a href="https://policies.google.com/privacy">política de privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites">como o Google usa as informações de sites ou apps que utilizam os serviços dele</a>.</li>
   <li><strong>Meta</strong>: mede os nossos anúncios no Facebook e no Instagram a partir dos eventos listados em <em>O que coletamos</em>, enviados pelo SDK dela no app. A Meta trata esses dados de acordo com a própria <a href="https://www.facebook.com/privacy/policy/">política de privacidade</a>.</li>
 </ul>
-<p>Não vendemos nem alugamos dados pessoais. Fora a medição de anúncios que a Meta faz para nós, não compartilhamos nada com anunciantes ou corretores de dados. Podemos divulgar informações se a lei exigir. Como guardamos tão pouco, há pouco que poderíamos divulgar.</p>
+<p>Não vendemos nem alugamos dados pessoais. Fora a medição de anúncios que a Meta faz para nós, não compartilhamos nada com anunciantes ou corretores de dados, e a análise de uso que o Google faz para nós não é usada para personalizar anúncios nem vinculada ao Google Ads. Podemos divulgar informações se a lei exigir. Como guardamos tão pouco, há pouco que poderíamos divulgar.</p>
 """,
 
 "p.retention.h": "Por quanto tempo guardamos",
@@ -383,6 +386,7 @@ COPY = {
 <tr><td>Backups do servidor</td><td>Os backups do banco de dados do nosso provedor de hospedagem podem conter dados apagados por até 30 dias, até expirarem.</td></tr>
 <tr><td>Itens de apps de IA conectados a caminho do seu iPhone</td><td>Até o seu iPhone salvá-los, ou 30 dias</td></tr>
 <tr><td>Lista de tarefas em aberto para apps conectados</td><td>Enquanto o ajuste estiver ativado</td></tr>
+<tr><td>Análise de uso (Google Analytics)</td><td>Dados no nível de evento por 2 meses; depois, só relatórios agregados</td></tr>
 </table></div>
 """,
 
@@ -410,7 +414,7 @@ COPY = {
 
 "p.transfers.h": "Onde os dados são tratados",
 "p.transfers.b": """
-<p>A Cloudflare roda o nosso servidor na rede global dela, e a OpenAI, a Apple e a Meta podem tratar dados nos Estados Unidos e em outros países. Quando a lei exige, essas transferências são cobertas pelos termos de tratamento de dados dos prestadores, incluindo cláusulas contratuais padrão. Os dados armazenados no seu aparelho ficam onde o seu aparelho está.</p>
+<p>A Cloudflare roda o nosso servidor na rede global dela, e a OpenAI, a Apple, o Google e a Meta podem tratar dados nos Estados Unidos e em outros países. Quando a lei exige, essas transferências são cobertas pelos termos de tratamento de dados dos prestadores, incluindo cláusulas contratuais padrão. Os dados armazenados no seu aparelho ficam onde o seu aparelho está.</p>
 """,
 
 "p.changes.h": "Alterações nesta política",

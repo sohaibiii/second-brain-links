@@ -18,7 +18,7 @@ COPY = {
 "ui.rights": "Alle Rechte vorbehalten.",
 "ui.store_soon": "Bald im App Store",
 "ui.store_get": "Laden im App Store",
-"ui.date": "4. November 2026",
+"ui.date": "9. November 2026",
 "ui.last_updated": "Zuletzt aktualisiert: {DATE}",
 # Shown only on translated Privacy and Terms pages.
 "ui.prevails": "Diese Übersetzung dient nur der besseren Verständlichkeit. Weicht sie von der englischen Fassung ab, gilt die englische Fassung.",
@@ -234,14 +234,14 @@ COPY = {
 
 "p.summary.h": "Die Kurzfassung",
 "p.summary.b": """
-<p class="lead">Second Brain funktioniert ohne Account. <strong>Deine Bibliothek (Gedanken, Aufnahmen, Anhänge, Aufgaben, Notizen und alles, was daraus entstanden ist) wird auf deinem Gerät gespeichert.</strong> Ohne Account sendet die App uns überhaupt nichts.</p>
+<p class="lead">Second Brain funktioniert ohne Account. <strong>Deine Bibliothek (Gedanken, Aufnahmen, Anhänge, Aufgaben, Notizen und alles, was daraus entstanden ist) wird auf deinem Gerät gespeichert.</strong> Ohne Account sendet die App uns überhaupt nichts, abgesehen von den unten beschriebenen Statistiken zur App-Nutzung.</p>
 <p>Drei Dinge ändern das, und jedes davon erfordert deine Entscheidung:</p>
 <ul>
   <li><strong>iCloud-Synchronisierung</strong> (Light und Pro) kopiert deine Bibliothek in <em>deinen eigenen</em> privaten iCloud-Speicher. Wir können ihn nicht lesen.</li>
   <li><strong>Cloud-KI („Luna“)</strong> sendet den Text, der für eine einzelne Anfrage nötig ist, über unseren Server an OpenAI – wenn die KI auf dem Gerät nicht weiterhelfen kann oder wenn du Luna wählst. Ist Luna deine Engine, geht auch eine Aufnahme, bei der sich dein iPhone nicht sicher war, auf demselben Weg zur Transkription. Es wird nichts gesendet, solange du dich nicht anmeldest und sie einschaltest.</li>
   <li><strong>Ein Account</strong> („Mit Apple anmelden“) lässt unseren Server einen kleinen Datensatz speichern: eine Account-ID, die ein Einweg-Hash ist, deinen Plan, deine Einwilligungen und deine Nutzungszähler. Wir fragen Apple nie nach deinem Namen oder deiner E-Mail-Adresse.</li>
 </ul>
-<div class="callout"><span class="tile">{shield}</span><div>Keine Werbung in der App und keine Werbe-ID. Neben den drei Punkten oben meldet das einzige Drittanbieter-SDK der App, das von Meta, an Meta, wenn die App geöffnet wird, wenn du dich zum ersten Mal auf einem Gerät anmeldest und wenn du eine Testphase startest oder einen Plan kaufst, damit wir unsere Werbung messen können. Aus deiner Bibliothek wird nie etwas gesendet. Wir verkaufen keine personenbezogenen Daten und nutzen deine Inhalte nie zum Training von KI-Modellen.</div></div>
+<div class="callout"><span class="tile">{shield}</span><div>Keine Werbung in der App und keine Werbe-ID. Neben den drei Punkten oben enthält die App zwei SDKs von Drittanbietern. Google Analytics for Firebase zeigt uns, wie die App genutzt wird, etwa welche Funktionen du verwendest und wie du deine Gedanken festhältst, damit wir sie verbessern können; das ist nicht mit deinem Account verknüpft. Das SDK von Meta meldet an Meta, wenn die App geöffnet wird, wenn du dich zum ersten Mal auf einem Gerät anmeldest und wenn du eine Testphase startest oder einen Plan kaufst, damit wir unsere Werbung messen können. An keines der beiden wird je etwas aus deiner Bibliothek gesendet. Wir verkaufen keine personenbezogenen Daten und nutzen deine Inhalte nie zum Training von KI-Modellen.</div></div>
 <p style="margin-top:16px">Diese Erklärung gilt für die App Second Brain für iPhone und iPad und für diese Website, die beide von {COMPANY} („wir“, „uns“) veröffentlicht werden. Der Bildschirm {K_settings} → {K_data_handled} in der App sagt dasselbe in Kurzform.</p>
 """,
 
@@ -251,14 +251,16 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>Kategorie</th><th>Erhoben?</th><th>Was das bedeutet</th></tr>
 <tr><td>Kontaktdaten</td><td>Nein</td><td>„Mit Apple anmelden“ ist so eingerichtet, dass weder dein Name noch deine E-Mail-Adresse mit uns geteilt werden. In der App gibt es kein E-Mail-Feld.</td></tr>
-<tr><td>Kennungen</td><td><strong>Nur mit Account</strong></td><td>Eine Account-ID, die aus einem Einweg-Hash der Kennung entsteht, die Apple uns übermittelt, und der öffentliche Schlüssel, den Apples App Attest auf jedem deiner Geräte erzeugt. Es wird keine Werbe-ID verwendet. Metas SDK führt eine eigene zufällige ID für die App, beschrieben unter Werbemessung.</td></tr>
+<tr><td>Kennungen</td><td><strong>Nur mit Account</strong></td><td>Eine Account-ID, die aus einem Einweg-Hash der Kennung entsteht, die Apple uns übermittelt, und der öffentliche Schlüssel, den Apples App Attest auf jedem deiner Geräte erzeugt. Es wird keine Werbe-ID verwendet. Google Analytics und Metas SDK führen jeweils eine eigene zufällige ID für die App, beschrieben unter Produktanalyse und Werbemessung.</td></tr>
 <tr><td>Nutzerinhalte</td><td><strong>Nur mit Cloud-KI</strong></td><td>Der Text, der für eine Anfrage an Luna nötig ist, und ihr Ergebnis, kurzzeitig gespeichert wie unten beschrieben. Ist Luna deine Engine, auch eine Aufnahme, bei der sich dein iPhone nicht sicher war; sie wird transkribiert und nicht gespeichert. Deine Bibliothek selbst bleibt auf deinem Gerät und in deiner eigenen iCloud.</td></tr>
 <tr><td>Käufe</td><td><strong>Nur wenn du ein Abo abschließt</strong></td><td>Die signierte Transaktion, die Apple für deinen Plan sendet: Produkt, Datumsangaben, Status von Testphase und Verlängerung. Zahlungsdaten sehen wir nie.</td></tr>
-<tr><td>Nutzungsdaten</td><td><strong>Nur mit Account</strong></td><td>Anzahl und Umfang der Cloud-KI-Anfragen, damit das monatliche Kontingent angewendet werden kann. Abgesehen von der Werbemessung unten keine Analyse und keine Aufzeichnung darüber, wie du die App nutzt.</td></tr>
+<tr><td>Nutzungsdaten</td><td><strong>Nur mit Account</strong></td><td>Anzahl und Umfang der Cloud-KI-Anfragen, damit das monatliche Kontingent angewendet werden kann. Jede weitere Aufzeichnung darüber, wie du die App nutzt, beschränkt sich auf die Produktanalyse und die Werbemessung unten.</td></tr>
+<tr><td>Produktanalyse</td><td><strong>Ja, durch Google</strong></td><td>Wie die App genutzt wird, damit wir sie verbessern können: die unter der Tabelle aufgeführten Ereignisse. Google Analytics for Firebase sendet sie mit einer zufälligen App-Instanz-ID, die es für jede Installation erzeugt, grundlegenden Geräteangaben (Modell, iOS-Version, App-Version und Sprache) und einem ungefähren Standort (Land, Region und Stadt), den Google aus deiner maskierten IP-Adresse ableitet. Keine Werbe-ID, keine Kennung für Anbieter und keine Nutzer-ID, daher nicht mit deinem Account verknüpft. Nie etwas aus deiner Bibliothek.</td></tr>
 <tr><td>Werbemessung</td><td><strong>Ja, durch Meta</strong></td><td>Dass die App geöffnet wurde, deine erste Anmeldung auf einem Gerät sowie eine gestartete Testphase oder ein gekaufter Plan mit Preis und Währung. Metas SDK sendet diese Ereignisse mit einer zufälligen ID, die es für die App erzeugt, grundlegenden Geräteangaben wie Modell, iOS-Version, Sprache und Zeitzone sowie deiner IP-Adresse, und es kann Probleme im SDK selbst melden. Nie etwas aus deiner Bibliothek.</td></tr>
-<tr><td>Standort, Kontakte, Gesundheit, Browserverlauf, Suchverlauf</td><td>Nein</td><td>Die App fragt weder Standort noch Kontakte ab und hat keine eigenen Analysewerkzeuge oder Absturzberichte.</td></tr>
+<tr><td>Genauer Standort, Kontakte, Gesundheit, Browserverlauf, Suchverlauf</td><td>Nein</td><td>Die App nutzt keine Ortungsdienste, fragt keine Kontakte ab und hat keine eigenen Absturzberichte. Google Analytics leitet aus deiner IP-Adresse nur einen ungefähren Standort ab, wie oben beschrieben.</td></tr>
 </table></div>
-<p style="margin-top:14px"><strong>Tracking:</strong> Die App fragt nie nach Apples Erlaubnis, dich zu tracken. Sie liest daher nie deine Werbe-ID, und iOS blockiert die Teile von Metas SDK, die diese Erlaubnis bräuchten. Meta misst unsere Werbung anhand der Ereignisse oben in zusammengefasster Form, mit seiner Aggregated Event Measurement und Apples SKAdNetwork. Wir zeigen keine Werbung in der App und teilen nichts mit Datenhändlern.</p>
+<p style="margin-top:14px"><strong>Produktanalyse:</strong> Google Analytics erfasst automatisch, wenn die App zum ersten Mal geöffnet wird, Sitzungen (wann die App geöffnet wird und wie lange) und App-Updates. Die App selbst meldet, wenn du die Einführung abschließt; einen Gedanken sicherst, mit der Art, wie er gesichert wurde (getippt, gesprochen, gesprochen im Schnellmodus, Apple Watch, Teilen-Menü, Siri oder Kurzbefehle, eine verbundene KI-App, Einführung oder eine behaltene Antwort aus „Frag deine Notizen“), und seinem Typ (Text, Sprache, Foto, Link oder Datei; Aufgabe, Termin, Notiz oder Idee); Smart Fill nutzt, und welche KI es ausgeführt hat (KI auf dem Gerät, Luna oder eingebaute Regeln); eine Frage stellst, ob sie beantwortet wurde, nichts gefunden hat oder fehlgeschlagen ist, und welche KI geantwortet hat; den Bildschirm „Pläne“ siehst, und von wo er geöffnet wurde; ein kostenloses Monatslimit erreichst (Sprachaufnahmen, Smart Fills oder Fragen); einen Plan startest, mit der Produkt-ID des Plans und der Angabe, ob es eine Testphase ist, sowie Produkt-ID, Preis und Währung des Kaufs; dich mit Apple anmeldest; die iCloud-Synchronisierung einschaltest; oder die KI-Engine wählst. Außerdem erfasst sie drei Einstellungen: deinen Plan (kostenlos, Light oder Pro), deine gewählte KI-Engine und die Sprache der App. <strong>Nie gesendet werden:</strong> Inhalte aus deiner Bibliothek, etwa Titel, Notizen, Transkripte, Aufnahmen, der Text deiner Fragen und Antworten oder Anhänge, sowie Name, E-Mail-Adresse, Account-ID oder eine Kennung deines Apple Accounts. Google bewahrt diese Daten auf Ereignisebene 2 Monate lang auf; danach bleiben nur zusammengefasste Berichte. In der App gibt es keine Einstellung, um die Analyse auszuschalten; wenn du die App löschst, wird ihre App-Instanz-ID von deinem Gerät entfernt.</p>
+<p style="margin-top:14px"><strong>Tracking:</strong> Die App fragt nie nach Apples Erlaubnis, dich zu tracken. Sie liest daher nie deine Werbe-ID, und iOS blockiert die Teile von Metas SDK, die diese Erlaubnis bräuchten. Meta misst unsere Werbung anhand der Ereignisse oben in zusammengefasster Form, mit seiner Aggregated Event Measurement und Apples SKAdNetwork. Google Analytics ist so eingerichtet, dass personalisierte Werbung ausgeschaltet ist, keine Verknüpfung mit Google Ads besteht und Google Signals nicht genutzt wird, und es wird nicht genutzt, um dich über Apps oder Websites anderer Unternehmen hinweg zu tracken. Wir zeigen keine Werbung in der App und teilen nichts mit Datenhändlern.</p>
 """,
 
 "p.device.h": "Was auf deinem Gerät bleibt",
@@ -358,14 +360,15 @@ COPY = {
 
 "p.third.h": "Dienstleister",
 "p.third.b": """
-<p>Second Brain enthält <strong>ein SDK von Drittanbietern</strong>: das von Meta, ausschließlich zur Messung unserer Werbung. Es hat keinen Zugriff auf deine Bibliothek, und es gibt keinen anderen Code für Analyse, Werbung oder Absturzberichte. Diese Unternehmen verarbeiten Daten für uns, jeweils nur für den genannten Zweck:</p>
+<p>Second Brain enthält <strong>zwei SDKs von Drittanbietern</strong>: Google Analytics for Firebase, ausschließlich um zu verstehen, wie die App genutzt wird, damit wir sie verbessern können, und das von Meta, ausschließlich zur Messung unserer Werbung. An keines der beiden wird etwas aus deiner Bibliothek gesendet, und es gibt keinen anderen Code für Analyse, Werbung oder Absturzberichte. Diese Unternehmen verarbeiten Daten für uns, jeweils nur für den genannten Zweck:</p>
 <ul>
   <li><strong>Apple</strong>: „Mit Apple anmelden“, App Attest, der App Store und Käufe, iCloud-Synchronisierung in deinem eigenen Account, Push-Zustellung für die Synchronisierung sowie die KI- und Sprachmodelle auf dem Gerät.</li>
   <li><strong>Cloudflare</strong>: hostet unseren Server und seine Datenbank und leitet Anfragen dorthin weiter.</li>
   <li><strong>OpenAI</strong>: betreibt Luna für die Cloud-KI-Anfragen, die du erlaubst, einschließlich der Transkription der an Luna gesendeten Aufnahmen, wie oben beschrieben.</li>
+  <li><strong>Google</strong>: stellt Google Analytics for Firebase bereit, das uns anhand der unter <em>Was wir erheben</em> genannten Ereignisse zeigt, wie die App genutzt wird. Personalisierte Werbung ist ausgeschaltet, die Daten sind nicht mit Google Ads verknüpft, und Google Signals wird nicht genutzt. Google verarbeitet diese Daten für uns nach seinen Bedingungen; siehe die <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a> und <a href="https://policies.google.com/technologies/partner-sites">wie Google Daten von Websites oder Apps verwendet, die Dienste von Google nutzen</a>.</li>
   <li><strong>Meta</strong>: misst unsere Werbung auf Facebook und Instagram anhand der unter <em>Was wir erheben</em> genannten Ereignisse, die sein SDK in der App sendet. Meta verarbeitet diese Daten nach seiner eigenen <a href="https://www.facebook.com/privacy/policy/">Datenrichtlinie</a>.</li>
 </ul>
-<p>Wir verkaufen oder vermieten keine personenbezogenen Daten. Abgesehen von der Werbemessung, die Meta für uns übernimmt, teilen wir nichts mit Werbetreibenden oder Datenhändlern. Wir können Informationen offenlegen, wenn das Gesetz es verlangt. Da wir so wenig speichern, gibt es kaum etwas, das wir offenlegen könnten.</p>
+<p>Wir verkaufen oder vermieten keine personenbezogenen Daten. Abgesehen von der Werbemessung, die Meta für uns übernimmt, teilen wir nichts mit Werbetreibenden oder Datenhändlern, und die Analysedaten, die Google für uns verarbeitet, werden weder für personalisierte Werbung genutzt noch mit Google Ads verknüpft. Wir können Informationen offenlegen, wenn das Gesetz es verlangt. Da wir so wenig speichern, gibt es kaum etwas, das wir offenlegen könnten.</p>
 """,
 
 "p.retention.h": "Wie lange wir Daten aufbewahren",
@@ -383,6 +386,7 @@ COPY = {
 <tr><td>Server-Backups</td><td>Die Datenbank-Backups unseres Hosting-Anbieters können gelöschte Daten bis zu 30 Tage lang enthalten, bevor sie ablaufen.</td></tr>
 <tr><td>Einträge verbundener KI-Apps auf dem Weg zu deinem iPhone</td><td>Bis dein iPhone sie speichert, höchstens 30 Tage</td></tr>
 <tr><td>Liste offener Aufgaben für verbundene Apps</td><td>Solange die Einstellung eingeschaltet ist</td></tr>
+<tr><td>Produktanalyse (Google Analytics)</td><td>Daten auf Ereignisebene 2 Monate lang, danach nur zusammengefasste Berichte</td></tr>
 </table></div>
 """,
 
@@ -410,7 +414,7 @@ COPY = {
 
 "p.transfers.h": "Wo Daten verarbeitet werden",
 "p.transfers.b": """
-<p>Cloudflare betreibt unseren Server in seinem globalen Netzwerk, und OpenAI, Apple und Meta können Daten in den USA und anderen Ländern verarbeiten. Soweit gesetzlich erforderlich, sind diese Übermittlungen durch die Datenverarbeitungsbedingungen der Anbieter abgedeckt, einschließlich Standardvertragsklauseln. Daten, die auf deinem Gerät gespeichert sind, bleiben dort, wo dein Gerät ist.</p>
+<p>Cloudflare betreibt unseren Server in seinem globalen Netzwerk, und OpenAI, Apple, Google und Meta können Daten in den USA und anderen Ländern verarbeiten. Soweit gesetzlich erforderlich, sind diese Übermittlungen durch die Datenverarbeitungsbedingungen der Anbieter abgedeckt, einschließlich Standardvertragsklauseln. Daten, die auf deinem Gerät gespeichert sind, bleiben dort, wo dein Gerät ist.</p>
 """,
 
 "p.changes.h": "Änderungen dieser Erklärung",

@@ -18,7 +18,7 @@ COPY = {
 "ui.rights": "保留所有权利。",
 "ui.store_soon": "即将登陆 App Store",
 "ui.store_get": "在 App Store 下载",
-"ui.date": "2026年11月4日",
+"ui.date": "2026年11月9日",
 "ui.last_updated": "最后更新：{DATE}",
 # Shown only on translated Privacy and Terms pages.
 "ui.prevails": "本译文仅为方便阅读而提供。如与英文版本有任何不一致，以英文版本为准。",
@@ -234,14 +234,14 @@ COPY = {
 
 "p.summary.h": "简要说明",
 "p.summary.b": """
-<p class="lead">Second Brain 无需账户即可使用。<strong>你的资料库（记录、录音、附件、任务、笔记以及由它们生成的一切）都存储在你的设备上。</strong>没有账户时，App 不会向我们发送任何内容。</p>
+<p class="lead">Second Brain 无需账户即可使用。<strong>你的资料库（记录、录音、附件、任务、笔记以及由它们生成的一切）都存储在你的设备上。</strong>没有账户时，除下文所述的 App 使用统计外，App 不会向我们发送任何内容。</p>
 <p>以下三种情况会改变这一点，而且每一种都需要你自行选择：</p>
 <ul>
   <li><strong>iCloud 同步</strong>（Light 和 Pro）会将你的资料库复制到<em>你自己的</em>私密 iCloud 存储空间。我们无法读取。</li>
   <li><strong>云端 AI（“Luna”）</strong>会在设备端 AI 无法处理或你选择使用 Luna 时，将单次请求所需的文字经由我们的服务器发送给 OpenAI。如果 Luna 是你的引擎，你的 iPhone 没有听清的录音也会经由同一路径发送以供转写。除非你登录并将其打开，否则不会发送任何内容。</li>
   <li><strong>账户</strong>（通过 Apple 登录）会让我们的服务器保存少量记录：一个经过单向哈希处理的账户 ID、你的方案、你的同意选项以及你的用量计数。我们从不向 Apple 索取你的姓名或电子邮件地址。</li>
 </ul>
-<div class="callout"><span class="tile">{shield}</span><div>App 中没有广告，也不使用广告标识符。除上述三项外，App 中唯一的第三方 SDK，即 Meta 的 SDK，会在 App 打开时、你首次在某台设备上登录时，以及你开始试用或购买方案时通知 Meta，以便我们衡量广告效果。你资料库中的任何内容都不会被发送。我们不出售个人数据，也绝不会使用你的内容训练 AI 模型。</div></div>
+<div class="callout"><span class="tile">{shield}</span><div>App 中没有广告，也不使用广告标识符。除上述三项外，App 包含两个第三方 SDK。Google Analytics for Firebase 让我们了解 App 的使用情况，例如你使用了哪些功能、以何种方式保存记录，以便我们改进 App；这些数据不会与你的账户关联。Meta 的 SDK 会在 App 打开时、你首次在某台设备上登录时，以及你开始试用或购买方案时通知 Meta，以便我们衡量广告效果。你资料库中的任何内容都不会发送给二者中的任何一方。我们不出售个人数据，也绝不会使用你的内容训练 AI 模型。</div></div>
 <p style="margin-top:16px">本政策适用于 iPhone 和 iPad 版 Second Brain App 以及本网站，二者均由 {COMPANY}（“我们”）发布。App 自身的{K_settings} → {K_data_handled}页面以更简短的形式说明了同样的内容。</p>
 """,
 
@@ -251,14 +251,16 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>类别</th><th>是否收集？</th><th>具体含义</th></tr>
 <tr><td>联系信息</td><td>否</td><td>“通过 Apple 登录”已设置为不与我们共享姓名和电子邮件地址。App 中没有电子邮件字段。</td></tr>
-<tr><td>标识符</td><td><strong>仅在有账户时</strong></td><td>一个账户 ID，由 Apple 提供给我们的标识符经单向哈希处理生成；以及 Apple 的 App Attest 在你的每台设备上创建的公钥。不使用广告标识符。Meta 的 SDK 会为本 App 保存自己的随机 ID，详见“广告效果衡量”一项。</td></tr>
+<tr><td>标识符</td><td><strong>仅在有账户时</strong></td><td>一个账户 ID，由 Apple 提供给我们的标识符经单向哈希处理生成；以及 Apple 的 App Attest 在你的每台设备上创建的公钥。不使用广告标识符。Google Analytics 和 Meta 的 SDK 会各自为本 App 保存自己的随机 ID，详见“使用情况分析”和“广告效果衡量”两项。</td></tr>
 <tr><td>用户内容</td><td><strong>仅在使用云端 AI 时</strong></td><td>你向 Luna 发出的请求所需的文字及其结果，按下文所述短暂保存。如果 Luna 是你的引擎，还包括你的 iPhone 没有听清的录音，它会被转写，但不会被存储。你的资料库本身保留在你的设备上和你自己的 iCloud 中。</td></tr>
 <tr><td>购买项目</td><td><strong>仅在你订阅时</strong></td><td>Apple 针对你的方案发送的已签名交易：产品、日期、试用和续订状态。我们从不会看到付款详情。</td></tr>
-<tr><td>使用数据</td><td><strong>仅在有账户时</strong></td><td>云端 AI 请求的次数及其大小，用于计算每月额度。除下方的广告效果衡量外，没有分析功能，也不记录你如何使用 App。</td></tr>
+<tr><td>使用数据</td><td><strong>仅在有账户时</strong></td><td>云端 AI 请求的次数及其大小，用于计算每月额度。关于你如何使用 App 的其他记录，仅限于下方的使用情况分析和广告效果衡量。</td></tr>
+<tr><td>使用情况分析</td><td><strong>是，由 Google 收集</strong></td><td>App 的使用情况，用于改进 App：即表格下方列出的事件。Google Analytics for Firebase 会连同它为每次安装创建的随机 App 实例 ID、基本设备信息（型号、iOS 版本、App 版本和语言），以及 Google 根据你经过掩码处理的 IP 地址推断出的大致位置（国家、地区和城市）一起发送这些事件。不使用广告标识符、供应商标识符或用户 ID，因此不会与你的账户关联。绝不包含你资料库中的任何内容。</td></tr>
 <tr><td>广告效果衡量</td><td><strong>是，由 Meta 收集</strong></td><td>App 被打开、你首次在某台设备上登录，以及开始试用或购买方案（含价格和币种）。Meta 的 SDK 会连同它为本 App 创建的随机 ID、设备型号、iOS 版本、语言和时区等基本设备信息以及你的 IP 地址一起发送这些事件，也可能报告 SDK 自身的问题。绝不包含你资料库中的任何内容。</td></tr>
-<tr><td>位置、通讯录、健康、浏览历史记录、搜索历史记录</td><td>否</td><td>App 不会请求位置或通讯录权限，也没有自己的分析功能或崩溃报告工具。</td></tr>
+<tr><td>精确位置、通讯录、健康、浏览历史记录、搜索历史记录</td><td>否</td><td>App 不使用定位服务，不会请求通讯录权限，也没有自己的崩溃报告工具。如上文所述，Google Analytics 只会根据你的 IP 地址推断大致位置。</td></tr>
 </table></div>
-<p style="margin-top:14px"><strong>追踪：</strong>App 从不请求 Apple 的追踪许可，因此从不读取你的广告标识符，iOS 也会阻止 Meta SDK 中需要该许可的部分。Meta 根据上述事件，借助其 Aggregated Event Measurement 和 Apple 的 SKAdNetwork，以汇总的方式衡量我们的广告。我们不在 App 中展示广告，也不与数据经纪商共享任何内容。</p>
+<p style="margin-top:14px"><strong>使用情况分析：</strong>Google Analytics 会自动记录 App 的首次打开、会话（App 何时打开以及使用了多长时间）和 App 更新。App 本身会报告以下事件：完成新手引导；保存记录，以及保存方式（键入、语音、快速模式下的语音、Apple Watch、共享表单、Siri 或快捷指令、已连接的 AI 应用、新手引导，或保留的“向你的笔记提问”回答）和类型（文本、语音、照片、链接或文件；任务、日程、笔记或灵感）；使用智能填写，以及由哪种 AI 完成（设备端 AI、Luna 或内置规则）；提出问题，问题是否得到回答、未找到内容或失败，以及由哪种 AI 回答；显示方案页面，以及从何处打开；达到每月免费上限（语音记录、智能填写或提问）；开始方案，包括方案的产品 ID 和是否为试用，以及购买的产品 ID、价格和币种；通过 Apple 登录；开启 iCloud 同步；选择 AI 引擎。它还会记录三项设置：你的方案（免费、Light 或 Pro）、所选的 AI 引擎和 App 语言。<strong>绝不会发送：</strong>你资料库中的任何内容，例如标题、笔记、转写文本、录音、你的问题和回答的文字或附件；也不会发送你的姓名、电子邮件地址、账户 ID 或 Apple 账户标识符。Google 会将这些事件级数据保留 2 个月，之后只保留汇总报告。App 中没有关闭分析的设置；删除 App 会从你的设备上移除其 App 实例 ID。</p>
+<p style="margin-top:14px"><strong>追踪：</strong>App 从不请求 Apple 的追踪许可，因此从不读取你的广告标识符，iOS 也会阻止 Meta SDK 中需要该许可的部分。Meta 根据上述事件，借助其 Aggregated Event Measurement 和 Apple 的 SKAdNetwork，以汇总的方式衡量我们的广告。Google Analytics 已设置为关闭广告个性化、不与 Google Ads 关联，也不使用 Google 信号，且不会用于跨其他公司的 App 或网站追踪你。我们不在 App 中展示广告，也不与数据经纪商共享任何内容。</p>
 """,
 
 "p.device.h": "保留在你设备上的内容",
@@ -358,14 +360,15 @@ COPY = {
 
 "p.third.h": "服务提供商",
 "p.third.b": """
-<p>Second Brain <strong>包含一个第三方 SDK</strong>：Meta 的 SDK，仅用于衡量我们的广告效果。它无法访问你的资料库，App 中也没有其他分析、广告或崩溃报告代码。以下公司代表我们处理数据，且各自仅用于所列用途：</p>
+<p>Second Brain <strong>包含两个第三方 SDK</strong>：Google Analytics for Firebase，仅用于了解 App 的使用情况以便改进；以及 Meta 的 SDK，仅用于衡量我们的广告效果。你资料库中的任何内容都不会发送给二者，App 中也没有其他分析、广告或崩溃报告代码。以下公司代表我们处理数据，且各自仅用于所列用途：</p>
 <ul>
   <li><strong>Apple</strong>：通过 Apple 登录、App Attest、App Store 和购买、你自己账户中的 iCloud 同步、用于同步的推送传送，以及设备端 AI 和语音模型。</li>
   <li><strong>Cloudflare</strong>：托管我们的服务器及其数据库，并将请求路由到服务器。</li>
   <li><strong>OpenAI</strong>：按上文所述，为你允许的云端 AI 请求运行 Luna，包括转写发送给它的录音。</li>
+  <li><strong>Google</strong>：提供 Google Analytics for Firebase，根据<em>我们收集的信息</em>中所列的事件，让我们了解 App 的使用情况。广告个性化已关闭，数据不与 Google Ads 关联，也不使用 Google 信号。Google 依照其条款代表我们处理这些数据；请参阅 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>以及<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用来自使用其服务的网站或应用的信息</a>。</li>
   <li><strong>Meta</strong>：根据 App 内其 SDK 发送的、<em>我们收集的信息</em>中所列的事件，衡量我们在 Facebook 和 Instagram 上的广告效果。Meta 依照其自己的<a href="https://www.facebook.com/privacy/policy/">隐私政策</a>处理这些数据。</li>
 </ul>
-<p>我们不会出售或出租个人数据。除 Meta 为我们进行的广告效果衡量外，我们不与广告商或数据经纪商共享任何内容。如法律要求，我们可能会披露信息。由于我们掌握的信息极少，能够披露的内容也很少。</p>
+<p>我们不会出售或出租个人数据。除 Meta 为我们进行的广告效果衡量外，我们不与广告商或数据经纪商共享任何内容；Google 为我们处理的使用情况分析数据不会用于广告个性化，也不与 Google Ads 关联。如法律要求，我们可能会披露信息。由于我们掌握的信息极少，能够披露的内容也很少。</p>
 """,
 
 "p.retention.h": "保存期限",
@@ -383,6 +386,7 @@ COPY = {
 <tr><td>服务器备份</td><td>我们托管服务商的数据库备份可能会将已删除的数据保留最多 30 天，之后过期。</td></tr>
 <tr><td>已连接 AI 应用送往你 iPhone 的项目</td><td>直到你的 iPhone 保存，最长 30 天</td></tr>
 <tr><td>供已连接应用使用的未完成任务列表</td><td>设置开启期间</td></tr>
+<tr><td>使用情况分析（Google Analytics）</td><td>事件级数据保留 2 个月，之后仅保留汇总报告</td></tr>
 </table></div>
 """,
 
@@ -410,7 +414,7 @@ COPY = {
 
 "p.transfers.h": "数据的处理地点",
 "p.transfers.b": """
-<p>Cloudflare 在其全球网络上运行我们的服务器，OpenAI、Apple 和 Meta 可能会在美国及其他国家或地区处理数据。在法律要求的情况下，这些传输受服务提供商的数据处理条款（包括标准合同条款）保障。存储在你设备上的数据会留在你设备所在的地方。</p>
+<p>Cloudflare 在其全球网络上运行我们的服务器，OpenAI、Apple、Google 和 Meta 可能会在美国及其他国家或地区处理数据。在法律要求的情况下，这些传输受服务提供商的数据处理条款（包括标准合同条款）保障。存储在你设备上的数据会留在你设备所在的地方。</p>
 """,
 
 "p.changes.h": "本政策的变更",
