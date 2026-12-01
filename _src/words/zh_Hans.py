@@ -18,7 +18,7 @@ COPY = {
 "ui.rights": "保留所有权利。",
 "ui.store_soon": "即将登陆 App Store",
 "ui.store_get": "在 App Store 下载",
-"ui.date": "2026年11月9日",
+"ui.date": "2026年12月1日",
 "ui.last_updated": "最后更新：{DATE}",
 # Shown only on translated Privacy and Terms pages.
 "ui.prevails": "本译文仅为方便阅读而提供。如与英文版本有任何不一致，以英文版本为准。",
@@ -100,7 +100,7 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>设备</th><td>装有 <strong>iOS 18 或 iPadOS 18</strong> 或更高版本的 <strong>iPhone 或 iPad</strong>。</td></tr>
 <tr><th>设备端 AI</th><td>支持 <strong>Apple Intelligence</strong> 的设备，运行 iOS 26 或 iPadOS 26 或更高版本，并已打开 Apple Intelligence 且下载了其模型。在其他设备上，你仍然可以记录、手动整理、搜索和设置提醒。届时，如果你登录并允许，智能填写和回答可以使用云端的 Luna。</td></tr>
-<tr><th>账户</th><td><strong>可选。</strong>记录、整理、搜索、导出和删除都无需账户，购买 Light 或 Pro 也无需账户。通过 iCloud 同步、使用 Luna 或导入网页文字时，需要通过 Apple 登录。</td></tr>
+<tr><th>账户</th><td><strong>可选。</strong>记录、整理、搜索、导出和删除都无需账户，购买 Light 或 Pro 也无需账户，而新安装需要其中一种方案。通过 iCloud 同步、使用 Luna 或导入网页文字时，需要通过 Apple 登录。</td></tr>
 <tr><th>网络</th><td>记录、设备端 AI、搜索和导出无需联网。登录、购买、iCloud 同步、Luna、网页导入，以及首次下载你所用语言的 Apple 语音文件时需要联网。</td></tr>
 <tr><th>权限</th><td>语音记录需要麦克风和语音识别权限。仅在你附加图片时才需要相机或照片权限。仅在你连接“日历”App 时才需要日历权限。仅在使用提醒和晨间摘要时才需要通知权限。每项权限都会在你首次使用相应功能时询问。</td></tr>
 <tr><th>iCloud</th><td>同步需要一个有足够可用空间的 iCloud 账户。Light 和 Pro 均包含同步功能。</td></tr>
@@ -111,7 +111,7 @@ COPY = {
 "s.start.h": "快速上手",
 "s.start.b": """
 <ol class="steps">
-  <li><div><b>打开 Second Brain。</b>无需注册。从第一秒起，你的资料库就保存在你的设备上。</div></li>
+  <li><div><b>打开 Second Brain。</b>无需注册。从第一秒起，你的资料库就保存在你的设备上。新安装时，设置的最后一步是选择方案：对于尚未用过试用的 Apple 账户，Pro 年付从 7 天免费试用开始，购买无需账户。</div></li>
   <li><div><b>点按麦克风，说出你在想的事。</b>iOS 询问时，请允许使用麦克风和语音识别。也可以直接输入。</div></li>
   <li><div><b>点按“完成”。</b>智能填写会起草任务、日程、笔记和灵感。检查每个字段，修改任何内容，然后点按“创建”。</div></li>
   <li><div><b>向你的笔记提问。</b>问一句“我答应过 Sam 什么？”或“牙医预约是什么时候？”，然后打开引用的来源进行核对。</div></li>
@@ -123,11 +123,11 @@ COPY = {
 "s.faq.b": """
 <dl class="faq">
 <dt>我需要账户吗？</dt>
-<dd>不需要。记录、整理、搜索、提醒、导出和删除都无需账户，在你的设备上即可使用。只有在通过 iCloud 同步、使用云端的 Luna 或导入网页文字时才需要账户。购买方案无需账户。登录绝不会上传你现有的访客资料库。你可以自行选择要将哪些想法复制到账户中。</dd>
+<dd>不需要。记录、整理、搜索、提醒、导出和删除都无需账户，在你的设备上即可使用。只有在通过 iCloud 同步、使用云端的 Luna 或导入网页文字时才需要账户。新安装需要方案，而购买方案无需账户。登录绝不会上传你现有的访客资料库。你可以自行选择要将哪些想法复制到账户中。</dd>
 <dt>哪些功能是免费的？</dt>
-<dd>文字记录、任务和项目、本地搜索、设备端转写、提醒、编辑、导出和删除均免费且不限次数。免费版每月还包含 <strong>20 次语音记录、40 次智能填写和 5 次{K_ask}提问</strong>，在每台设备上分别计数，并于每月 1 日重置。保存永远不会被阻止：达到限制后，你仍然可以输入并保存。已登录且允许云端 AI 的账户还可获得一次性体验：10 次云端 AI 记录和 5 次回答。</dd>
+<dd>新安装时，设置的最后一步是选择方案。对于尚未用过试用的 Apple 账户，Pro 年付从 <strong>7 天免费试用</strong>开始；也可以选择 Light 月付和 Pro 月付。购买无需账户。没有方案时，无法添加新记录，也无法使用智能填写和“向你的笔记提问”，但已保存的所有内容始终可以阅读、搜索、编辑、导出和删除；从其他 App 共享的内容、对 Siri 说的内容以及在 Apple Watch 上录制的内容会安全地保留在设备上，并在方案开始后添加。<strong>在新安装需要方案之前就已使用 Second Brain 的 iPhone 会保留免费版</strong>，即使之后删除并重新安装过 App 也是如此。在这类 iPhone 上，文字记录、任务和项目、本地搜索、设备端转写、提醒、编辑、导出和删除均免费且不限次数，免费版每月还包含 20 次语音记录、40 次智能填写和 5 次{K_ask}提问，在每台设备上分别计数，并于每月 1 日重置。在这类 iPhone 上，保存永远不会被阻止：达到限制后，你仍然可以输入并保存。在这类 iPhone 上，已登录且允许云端 AI 的账户还可获得一次性体验：10 次云端 AI 记录和 5 次回答。</dd>
 <dt>Light 和 Pro 增加了什么？</dt>
-<dd><strong>Light</strong> 取消语音记录、智能填写和“向你的笔记提问”的每月限制，增加{K_quick}和私密的 iCloud 同步，并且每月包含 300 次云端 AI 记录和 100 次云端回答。<strong>Pro</strong> 提供每月 700 次云端 AI 记录和 250 次云端回答、云端每日摘要，以及网页文字导入。Light 按月计费。Pro 可按月或按年计费，年付方案为符合条件的新订阅者提供 7 天免费试用。价格会按你所在的国家或地区显示在 App 内和 App Store 中，计费由 Apple 处理。</dd>
+<dd>新安装时，需要 Light 或 Pro 才能添加新记录、使用智能填写和“向你的笔记提问”；在保留免费版的 iPhone 上，Light 或 Pro 会取消语音记录、智能填写和“向你的笔记提问”的每月限制。<strong>Light</strong> 还会增加{K_quick}和私密的 iCloud 同步，并且每月包含 300 次云端 AI 记录和 100 次云端回答。<strong>Pro</strong> 提供每月 700 次云端 AI 记录和 250 次云端回答、云端每日摘要，以及网页文字导入。Light 按月计费。Pro 可按月或按年计费，年付方案为符合条件的新订阅者提供 7 天免费试用。价格会按你所在的国家或地区显示在 App 内和 App Store 中，计费由 Apple 处理。</dd>
 <dt>设备端 AI 和 Luna 有什么区别？</dt>
 <dd>设备端 AI 是在你的设备上运行的 Apple 模型。你写下的任何内容都不会离开设备。Luna 是 OpenAI 提供的云端模型，通过我们的服务器运行。只有当你登录并打开{K_luna}时才会使用它，而且仅在你方案的云端额度内使用。设备端 AI 优先运行，当你的设备无法处理时，由 Luna 接手。Light 和 Pro 可以在{K_settings}中将 Luna 选为主要引擎。无论你选择哪个引擎，标记为{K_device_only}的记录都绝不会发送给 Luna。</dd>
 <dt>{K_device_only}有什么作用？</dt>
@@ -139,7 +139,7 @@ COPY = {
 <dt>可以在 iPhone 和 iPad 之间同步吗？</dt>
 <dd>可以，需要 Light 或 Pro。在两台设备上登录同一个 Apple 账户，并打开{K_sync}。你的资料库会通过你自己的私密 iCloud 存储空间同步，我们无法读取。</dd>
 <dt>订阅结束后会怎样？</dt>
-<dd>你保存的内容都不会被删除。阅读、编辑、搜索、导出和删除仍可正常使用，免费版的每月限制会重新生效。同步和云端额度会停止，直到你再次订阅。</dd>
+<dd>你保存的内容都不会被删除。阅读、编辑、搜索、导出和删除仍可正常使用。同步和云端额度会停止，直到你再次订阅。在新安装需要方案之前就已使用 Second Brain 的 iPhone 会重新适用免费版的每月限制。新安装时，在方案重新开始之前将无法添加新项目。</dd>
 <dt>如何在新设备上恢复购买？</dt>
 <dd>在新设备上使用订阅时所用的同一个 Apple 账户，然后在方案页面点按{K_restore}。方案在这台 iPhone 上的功能会立即启用。如果方案已关联到你的 Second Brain 账户，还需通过 Apple 登录，才能恢复 iCloud 同步和云端额度。</dd>
 <dt>可以用我自己的语言使用 App 吗？</dt>
@@ -155,7 +155,8 @@ COPY = {
 <ul>
   <li>设备端 AI 需要支持 Apple Intelligence 的设备、iOS 26 或更高版本、在 iOS“设置”中打开 Apple Intelligence，并完整下载其模型。首次打开后，下载可能需要一段时间。</li>
   <li>如果你的设备无法运行它，请登录并在{K_settings} → {K_cloud_choices}中打开{K_luna}，或者继续手动整理。无论哪种方式，你的记录都会被保存。</li>
-  <li>如果你看到限制提示，说明你已用完这台设备本月的免费语音记录、智能填写或提问次数。它们会在每月 1 日重置，而且保存功能仍可正常使用。</li>
+  <li>如果你在保留免费版的 iPhone 上看到限制提示，说明你已用完这台设备本月的免费语音记录、智能填写或提问次数。它们会在每月 1 日重置，而且保存功能仍可正常使用。</li>
+  <li>新安装时，添加新记录、智能填写和“向你的笔记提问”都需要方案。已保存的所有内容仍可阅读、搜索、编辑、导出和删除。</li>
 </ul>
 <h3>语音记录没有转写</h3>
 <ul>
@@ -207,13 +208,14 @@ COPY = {
 
 "a.price.h": "方案",
 "a.price.b": """
-<p>Second Brain 可免费使用，保存永远不会被阻止。Light 和 Pro 取消每月限制，并增加同步和云端 AI。</p>
+<p>Second Brain 的设置以选择方案结束。Pro 年付从 7 天免费试用开始，也可以选择 Light 月付和 Pro 月付，购买无需账户。你保存的所有内容始终可以阅读、搜索、编辑、导出和删除。</p>
 <div class="tiers" style="margin-top:16px">
-  <div class="tier"><div class="lbl">免费</div><div class="price">$0</div><ul><li>不限次数的文字记录、任务、项目、搜索、提醒和导出</li><li>每月 20 次语音记录、40 次智能填写和 5 次提问</li><li>在支持的设备上使用设备端 AI</li></ul></div>
+  <div class="tier"><div class="lbl">免费试用</div><div class="price">7 天</div><ul><li>7 天内使用 Pro 的全部内容</li><li>随 Pro 年付方案开始</li><li>适用于尚未用过试用的 Apple 账户</li><li>无需账户</li></ul></div>
   <div class="tier"><div class="lbl">Light</div><div class="price">月付</div><ul><li>不限次数的语音记录、智能填写和提问</li><li>快速模式</li><li>私密的 iCloud 同步</li><li>每月 300 次云端 AI 记录和 100 次云端回答</li></ul></div>
   <div class="tier pro"><div class="lbl">Pro</div><div class="price">月付 · 年付</div><ul><li>包含 Light 的全部内容</li><li>每月 700 次云端 AI 记录和 250 次云端回答</li><li>云端每日摘要</li><li>导入网页文字</li><li>年付方案含 7 天免费试用</li></ul></div>
 </div>
-<p class="small" style="margin-top:14px">价格会按你所在的国家或地区显示在 App 内和 App Store 中。计费由 Apple 处理。<a href="{BASE}{L}/terms/#subscriptions">订阅条款。</a></p>
+<p class="small" style="margin-top:14px">在新安装需要方案之前就已使用 Second Brain 的 iPhone 会保留免费版：不限次数的文字记录，以及每月 20 次语音记录、40 次智能填写和 5 次提问。</p>
+<p class="small" style="margin-top:8px">价格会按你所在的国家或地区显示在 App 内和 App Store 中。计费由 Apple 处理。<a href="{BASE}{L}/terms/#subscriptions">订阅条款。</a></p>
 """,
 
 "a.platform.h": "专为 Apple 设备打造",
@@ -234,14 +236,14 @@ COPY = {
 
 "p.summary.h": "简要说明",
 "p.summary.b": """
-<p class="lead">Second Brain 无需账户即可使用。<strong>你的资料库（记录、录音、附件、任务、笔记以及由它们生成的一切）都存储在你的设备上。</strong>没有账户时，除下文所述的 App 使用统计外，App 不会向我们发送任何内容。</p>
+<p class="lead">Second Brain 无需账户即可使用。<strong>你的资料库（记录、录音、附件、任务、笔记以及由它们生成的一切）都存储在你的设备上。</strong>没有账户时，除下文所述三个 SDK 收到的信息外，App 不会向我们发送任何内容。</p>
 <p>以下三种情况会改变这一点，而且每一种都需要你自行选择：</p>
 <ul>
   <li><strong>iCloud 同步</strong>（Light 和 Pro）会将你的资料库复制到<em>你自己的</em>私密 iCloud 存储空间。我们无法读取。</li>
   <li><strong>云端 AI（“Luna”）</strong>会在设备端 AI 无法处理或你选择使用 Luna 时，将单次请求所需的文字经由我们的服务器发送给 OpenAI。如果 Luna 是你的引擎，你的 iPhone 没有听清的录音也会经由同一路径发送以供转写。除非你登录并将其打开，否则不会发送任何内容。</li>
   <li><strong>账户</strong>（通过 Apple 登录）会让我们的服务器保存少量记录：一个经过单向哈希处理的账户 ID、你的方案、你的同意选项以及你的用量计数。我们从不向 Apple 索取你的姓名或电子邮件地址。</li>
 </ul>
-<div class="callout"><span class="tile">{shield}</span><div>App 中没有广告，也不使用广告标识符。除上述三项外，App 包含两个第三方 SDK。Google Analytics for Firebase 让我们了解 App 的使用情况，例如你使用了哪些功能、以何种方式保存记录，以便我们改进 App；这些数据不会与你的账户关联。Meta 的 SDK 会在 App 打开时、你首次在某台设备上登录时，以及你开始试用或购买方案时通知 Meta，以便我们衡量广告效果。你资料库中的任何内容都不会发送给二者中的任何一方。我们不出售个人数据，也绝不会使用你的内容训练 AI 模型。</div></div>
+<div class="callout"><span class="tile">{shield}</span><div>App 中没有广告，也不使用广告标识符。除上述三项外，App 包含三个第三方 SDK。Google Analytics for Firebase 让我们了解 App 的使用情况，例如你使用了哪些功能、以何种方式保存记录，以便我们改进 App；这些数据不会与你的账户关联。Meta 的 SDK 会在 App 打开时、你首次在某台设备上登录时，以及你开始试用或购买方案时通知 Meta，以便我们衡量广告效果。RevenueCat 负责处理订阅购买，并告诉我们哪些方案被购买、续订或取消。你资料库中的任何内容都不会发送给其中任何一方。我们不出售个人数据，也绝不会使用你的内容训练 AI 模型。</div></div>
 <p style="margin-top:16px">本政策适用于 iPhone 和 iPad 版 Second Brain App 以及本网站，二者均由 {COMPANY}（“我们”）发布。App 自身的{K_settings} → {K_data_handled}页面以更简短的形式说明了同样的内容。</p>
 """,
 
@@ -251,15 +253,15 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>类别</th><th>是否收集？</th><th>具体含义</th></tr>
 <tr><td>联系信息</td><td>否</td><td>“通过 Apple 登录”已设置为不与我们共享姓名和电子邮件地址。App 中没有电子邮件字段。</td></tr>
-<tr><td>标识符</td><td><strong>仅在有账户时</strong></td><td>一个账户 ID，由 Apple 提供给我们的标识符经单向哈希处理生成；以及 Apple 的 App Attest 在你的每台设备上创建的公钥。不使用广告标识符。Google Analytics 和 Meta 的 SDK 会各自为本 App 保存自己的随机 ID，详见“使用情况分析”和“广告效果衡量”两项。</td></tr>
+<tr><td>标识符</td><td><strong>仅在有账户时</strong></td><td>一个账户 ID，由 Apple 提供给我们的标识符经单向哈希处理生成；以及 Apple 的 App Attest 在你的每台设备上创建的公钥。不使用广告标识符。Google Analytics 和 Meta 的 SDK 会各自为本 App 保存自己的随机 ID，详见“使用情况分析”和“广告效果衡量”两项。RevenueCat 使用它为本 App 创建的随机 ID；如果你已登录，则使用与你的 Second Brain 账户关联的随机购买 ID，也就是 Apple 在每次购买时已经收到、让我们的服务器能将购买关联到你账户的同一个 ID。RevenueCat 的 SDK 还会发送 iOS 在你的设备上分配给本 App 的供应商标识符。</td></tr>
 <tr><td>用户内容</td><td><strong>仅在使用云端 AI 时</strong></td><td>你向 Luna 发出的请求所需的文字及其结果，按下文所述短暂保存。如果 Luna 是你的引擎，还包括你的 iPhone 没有听清的录音，它会被转写，但不会被存储。你的资料库本身保留在你的设备上和你自己的 iCloud 中。</td></tr>
-<tr><td>购买项目</td><td><strong>仅在你订阅时</strong></td><td>Apple 针对你的方案发送的已签名交易：产品、日期、试用和续订状态。我们从不会看到付款详情。</td></tr>
+<tr><td>购买项目</td><td><strong>仅在你订阅时</strong></td><td>Apple 针对你的方案发送的已签名交易：产品、日期、试用和续订状态。RevenueCat 会收到相同的 App Store 交易（产品、价格和币种、日期、试用和续订状态），用于处理我们的订阅并生成相关报告。我们和 RevenueCat 都不会看到付款详情。</td></tr>
 <tr><td>使用数据</td><td><strong>仅在有账户时</strong></td><td>云端 AI 请求的次数及其大小，用于计算每月额度。关于你如何使用 App 的其他记录，仅限于下方的使用情况分析和广告效果衡量。</td></tr>
 <tr><td>使用情况分析</td><td><strong>是，由 Google 收集</strong></td><td>App 的使用情况，用于改进 App：即表格下方列出的事件。Google Analytics for Firebase 会连同它为每次安装创建的随机 App 实例 ID、基本设备信息（型号、iOS 版本、App 版本和语言），以及 Google 根据你经过掩码处理的 IP 地址推断出的大致位置（国家、地区和城市）一起发送这些事件。不使用广告标识符、供应商标识符或用户 ID，因此不会与你的账户关联。绝不包含你资料库中的任何内容。</td></tr>
 <tr><td>广告效果衡量</td><td><strong>是，由 Meta 收集</strong></td><td>App 被打开、你首次在某台设备上登录，以及开始试用或购买方案（含价格和币种）。Meta 的 SDK 会连同它为本 App 创建的随机 ID、设备型号、iOS 版本、语言和时区等基本设备信息以及你的 IP 地址一起发送这些事件，也可能报告 SDK 自身的问题。绝不包含你资料库中的任何内容。</td></tr>
 <tr><td>精确位置、通讯录、健康、浏览历史记录、搜索历史记录</td><td>否</td><td>App 不使用定位服务，不会请求通讯录权限，也没有自己的崩溃报告工具。如上文所述，Google Analytics 只会根据你的 IP 地址推断大致位置。</td></tr>
 </table></div>
-<p style="margin-top:14px"><strong>使用情况分析：</strong>Google Analytics 会自动记录 App 的首次打开、会话（App 何时打开以及使用了多长时间）和 App 更新。App 本身会报告以下事件：完成新手引导；保存记录，以及保存方式（键入、语音、快速模式下的语音、Apple Watch、共享表单、Siri 或快捷指令、已连接的 AI 应用、新手引导，或保留的“向你的笔记提问”回答）和类型（文本、语音、照片、链接或文件；任务、日程、笔记或灵感）；使用智能填写，以及由哪种 AI 完成（设备端 AI、Luna 或内置规则）；提出问题，问题是否得到回答、未找到内容或失败，以及由哪种 AI 回答；显示方案页面，以及从何处打开；达到每月免费上限（语音记录、智能填写或提问）；开始方案，包括方案的产品 ID 和是否为试用，以及购买的产品 ID、价格和币种；通过 Apple 登录；开启 iCloud 同步；选择 AI 引擎。它还会记录三项设置：你的方案（免费、Light 或 Pro）、所选的 AI 引擎和 App 语言。<strong>绝不会发送：</strong>你资料库中的任何内容，例如标题、笔记、转写文本、录音、你的问题和回答的文字或附件；也不会发送你的姓名、电子邮件地址、账户 ID 或 Apple 账户标识符。Google 会将这些事件级数据保留 2 个月，之后只保留汇总报告。App 中没有关闭分析的设置；删除 App 会从你的设备上移除其 App 实例 ID。</p>
+<p style="margin-top:14px"><strong>使用情况分析：</strong>Google Analytics 会自动记录 App 的首次打开、会话（App 何时打开以及使用了多长时间）和 App 更新。App 本身会报告以下事件：新手引导中看过的页面、是否跳过，以及完成新手引导；保存记录，以及保存方式（键入、语音、快速模式下的语音、Apple Watch、共享表单、Siri 或快捷指令、已连接的 AI 应用、新手引导，或保留的“向你的笔记提问”回答）和类型（文本、语音、照片、链接或文件；任务、日程、笔记或灵感）；使用智能填写，以及由哪种 AI 完成（设备端 AI、Luna 或内置规则）；提出问题，问题是否得到回答、未找到内容或失败，以及由哪种 AI 回答；显示方案页面，以及从何处打开；达到每月免费上限（语音记录、智能填写或提问）；开始方案，包括方案的产品 ID 和是否为试用，以及购买的产品 ID、价格和币种；通过 Apple 登录；开启 iCloud 同步；选择 AI 引擎。它还会记录三项设置：你的方案（免费、Light 或 Pro）、所选的 AI 引擎和 App 语言。<strong>绝不会发送：</strong>你资料库中的任何内容，例如标题、笔记、转写文本、录音、你的问题和回答的文字或附件；也不会发送你的姓名、电子邮件地址、账户 ID 或 Apple 账户标识符。Google 会将这些事件级数据保留 2 个月，之后只保留汇总报告。App 中没有关闭分析的设置；删除 App 会从你的设备上移除其 App 实例 ID。</p>
 <p style="margin-top:14px"><strong>追踪：</strong>App 从不请求 Apple 的追踪许可，因此从不读取你的广告标识符，iOS 也会阻止 Meta SDK 中需要该许可的部分。Meta 根据上述事件，借助其 Aggregated Event Measurement 和 Apple 的 SKAdNetwork，以汇总的方式衡量我们的广告。Google Analytics 已设置为关闭广告个性化、不与 Google Ads 关联，也不使用 Google 信号，且不会用于跨其他公司的 App 或网站追踪你。我们不在 App 中展示广告，也不与数据经纪商共享任何内容。</p>
 """,
 
@@ -272,7 +274,7 @@ COPY = {
   <li><strong>由它们生成的内容</strong>：任务、日程、笔记、灵感、项目、确认历史和撤销历史。</li>
   <li><strong>搜索数据</strong>：基于语义的搜索索引，在你的设备上使用 Apple 的语言模型构建。</li>
   <li><strong>设置</strong>：语言、提醒、小组件、AI 选项，以及你选择的日历。</li>
-  <li><strong>iOS 钥匙串中</strong>：你的登录会话，以及免费语音记录、智能填写和提问的每月计数。该计数只包含数字，并且只保留在这台设备上，即使重新安装 App 也是如此。</li>
+  <li><strong>iOS 钥匙串中</strong>：你的登录会话、免费语音记录、智能填写和提问的每月计数，以及这台 iPhone 适用的方式（免费版或方案），这样重新安装后也保持不变。该计数只包含数字，适用方式只是一个词。两者都只保留在这台设备上，即使重新安装 App 也是如此，并且不会发送到任何地方。</li>
 </ul>
 <p>访客资料库和每个已登录的账户在设备上分别使用独立的存储空间。如果你使用 iCloud 云备份或加密的电脑备份，Apple 可能会将这些数据包含在你 Apple 账户下的相应备份中。我们无法访问这些备份。</p>
 <p><strong>小组件和 Spotlight。</strong>只有当你打开{K_widgets}时，小组件才会显示条目标题。只有当你打开{K_spotlight}时，已保存的条目才会出现在 Spotlight 中。两者都只保留在你的设备上。</p>
@@ -355,18 +357,19 @@ COPY = {
 
 "p.purchases.h": "购买",
 "p.purchases.b": """
-<p>Light 和 Pro 通过 Apple 的 App Store 销售。付款在你与 Apple 之间进行，受 <a href="https://www.apple.com/legal/privacy/">Apple 的隐私政策</a>约束，我们从不会看到你的付款详情。购买方案无需账户：你的 iPhone 会验证 Apple 签名的交易，我们的服务器不会保存与此次购买有关的任何信息。如果你登录，我们的服务器会验证该交易并将其与你的账户一起存储，这样方案就能跟随你到其他设备上。未登录时进行的购买会关联到第一个发送它的账户。我们的服务器还会接收 Apple 关于续订、退款和取消的通知，并且只将其应用于已关联账户的购买，以确保你的方案状态正确。</p>
+<p>Light 和 Pro 通过 Apple 的 App Store 销售。App 内的购买和恢复购买会经由 RevenueCat 处理，RevenueCat 会收到 Apple 签名的交易，详见<em>服务提供商</em>。付款在你与 Apple 之间进行，受 <a href="https://www.apple.com/legal/privacy/">Apple 的隐私政策</a>约束，我们从不会看到你的付款详情。购买方案无需账户：你的 iPhone 会验证 Apple 签名的交易，我们的服务器不会保存与此次购买有关的任何信息。如果你登录，我们的服务器会验证该交易并将其与你的账户一起存储，这样方案就能跟随你到其他设备上。未登录时进行的购买会关联到第一个发送它的账户。我们的服务器还会接收 Apple 关于续订、退款和取消的通知，并且只将其应用于已关联账户的购买，以确保你的方案状态正确。</p>
 """,
 
 "p.third.h": "服务提供商",
 "p.third.b": """
-<p>Second Brain <strong>包含两个第三方 SDK</strong>：Google Analytics for Firebase，仅用于了解 App 的使用情况以便改进；以及 Meta 的 SDK，仅用于衡量我们的广告效果。你资料库中的任何内容都不会发送给二者，App 中也没有其他分析、广告或崩溃报告代码。以下公司代表我们处理数据，且各自仅用于所列用途：</p>
+<p>Second Brain <strong>包含三个第三方 SDK</strong>：Google Analytics for Firebase，仅用于了解 App 的使用情况以便改进；Meta 的 SDK，仅用于衡量我们的广告效果；以及 RevenueCat 的 SDK，仅用于处理我们的订阅。你资料库中的任何内容都不会发送给其中任何一方，App 中也没有其他分析、广告或崩溃报告代码。以下公司代表我们处理数据，且各自仅用于所列用途：</p>
 <ul>
   <li><strong>Apple</strong>：通过 Apple 登录、App Attest、App Store 和购买、你自己账户中的 iCloud 同步、用于同步的推送传送，以及设备端 AI 和语音模型。</li>
   <li><strong>Cloudflare</strong>：托管我们的服务器及其数据库，并将请求路由到服务器。</li>
   <li><strong>OpenAI</strong>：按上文所述，为你允许的云端 AI 请求运行 Luna，包括转写发送给它的录音。</li>
   <li><strong>Google</strong>：提供 Google Analytics for Firebase，根据<em>我们收集的信息</em>中所列的事件，让我们了解 App 的使用情况。广告个性化已关闭，数据不与 Google Ads 关联，也不使用 Google 信号。Google 依照其条款代表我们处理这些数据；请参阅 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>以及<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用来自使用其服务的网站或应用的信息</a>。</li>
   <li><strong>Meta</strong>：根据 App 内其 SDK 发送的、<em>我们收集的信息</em>中所列的事件，衡量我们在 Facebook 和 Instagram 上的广告效果。Meta 依照其自己的<a href="https://www.facebook.com/privacy/policy/">隐私政策</a>处理这些数据。</li>
+  <li><strong>RevenueCat</strong>：根据 App 内其 SDK 发送的 App Store 交易，处理我们的 App 内订阅（Light 和 Pro），以便我们按<em>我们收集的信息</em>中所述管理这些订阅并生成报告。无论你是否订阅，其 SDK 都会在每次打开 App 时联系 RevenueCat，发送基本设备信息（型号、iOS 和 App 版本、语言，以及 App Store 所在的国家或地区）、iOS 分配给本 App 的供应商标识符、你的 IP 地址，以及 App 从未请求 Apple 的追踪许可这一信息。RevenueCat 不会收到广告标识符或你资料库中的任何内容，且其自身的诊断功能已关闭。它不用于追踪或广告。RevenueCat 代表我们处理这些数据；请参阅 <a href="https://www.revenuecat.com/privacy">RevenueCat 隐私政策</a>。</li>
 </ul>
 <p>我们不会出售或出租个人数据。除 Meta 为我们进行的广告效果衡量外，我们不与广告商或数据经纪商共享任何内容；Google 为我们处理的使用情况分析数据不会用于广告个性化，也不与 Google Ads 关联。如法律要求，我们可能会披露信息。由于我们掌握的信息极少，能够披露的内容也很少。</p>
 """,
@@ -414,7 +417,7 @@ COPY = {
 
 "p.transfers.h": "数据的处理地点",
 "p.transfers.b": """
-<p>Cloudflare 在其全球网络上运行我们的服务器，OpenAI、Apple、Google 和 Meta 可能会在美国及其他国家或地区处理数据。在法律要求的情况下，这些传输受服务提供商的数据处理条款（包括标准合同条款）保障。存储在你设备上的数据会留在你设备所在的地方。</p>
+<p>Cloudflare 在其全球网络上运行我们的服务器，OpenAI、Apple、Google、Meta 和 RevenueCat 可能会在美国及其他国家或地区处理数据。在法律要求的情况下，这些传输受服务提供商的数据处理条款（包括标准合同条款）保障。存储在你设备上的数据会留在你设备所在的地方。</p>
 """,
 
 "p.changes.h": "本政策的变更",
@@ -463,19 +466,19 @@ COPY = {
 """,
 "t.cloud.h": "7. 云端功能和额度",
 "t.cloud.b": """
-<p><strong>同步</strong>使用你自己的 iCloud 账户，并取决于 Apple 的服务、你的 iCloud 存储空间和你的网络连接。<strong>云端 AI</strong> 受你方案的每月额度限制：Light 每月包含 300 次云端 AI 记录和 100 次云端回答，Pro 包含 700 次和 250 次，已登录的免费账户可获得一次性体验额度。用 Luna 转写加整理一段录音合计算作一次记录。额度在每个自然月重置，未用完的部分不会结转。为保证服务公平，每月处理的文字总量也有上限。<strong>网页导入</strong>（Pro）仅获取公开网页，你需要确保自己有权使用所导入的内容。</p>
+<p><strong>同步</strong>使用你自己的 iCloud 账户，并取决于 Apple 的服务、你的 iCloud 存储空间和你的网络连接。<strong>云端 AI</strong> 受你方案的每月额度限制：Light 每月包含 300 次云端 AI 记录和 100 次云端回答，Pro 包含 700 次和 250 次，在保留免费版的 iPhone 上，已登录的免费账户可获得一次性体验额度。用 Luna 转写加整理一段录音合计算作一次记录。额度在每个自然月重置，未用完的部分不会结转。为保证服务公平，每月处理的文字总量也有上限。<strong>网页导入</strong>（Pro）仅获取公开网页，你需要确保自己有权使用所导入的内容。</p>
 <p>我们会努力保持云端功能可用，但不保证其不会中断。没有云端功能时，设备端功能仍可正常使用。</p>
 """,
 "t.subscriptions.h": "8. 订阅和计费",
 "t.subscriptions.b": """
-<p>Second Brain 可免费下载和使用，但每台设备上的语音记录、智能填写和“向你的笔记提问”有每月限制。保存你记录的内容永远不会被阻止。付费方案是通过 Apple 销售的自动续期订阅，价格以 App 内和 App Store 中针对你所在国家或地区显示的价格为准：</p>
+<p>Second Brain 可免费下载。新安装时，设置的最后一步是选择方案。没有方案时，无法添加新记录，也无法使用智能填写和“向你的笔记提问”，但已保存的所有内容始终可以阅读、搜索、编辑、导出和删除。在新安装需要方案之前就已使用 Second Brain 的 iPhone 会保留免费版，即使之后删除并重新安装过 App 也是如此：每台设备上的语音记录、智能填写和“向你的笔记提问”有每月限制，保存你记录的内容永远不会被阻止。付费方案是通过 Apple 销售的自动续期订阅，价格以 App 内和 App Store 中针对你所在国家或地区显示的价格为准：</p>
 <ul>
   <li><strong>Light 月付</strong>：按月计费。</li>
   <li><strong>Pro 月付</strong>：按月计费。</li>
   <li><strong>Pro 年付</strong>：按年计费，符合条件的新订阅者可先享受 <strong>7 天免费试用</strong>。</li>
 </ul>
 <p>订阅无需 Second Brain 账户。没有账户时，方案的设备端功能可在使用你订阅时所用 Apple 账户的 iPhone 上使用。通过 Apple 登录后，方案会关联到你的账户，并增加云端功能。确认购买时，费用将从你的 Apple 账户中扣除。除非你在免费试用结束前至少 24 小时取消，否则免费试用将转为付费订阅。除非在当前周期结束前至少 24 小时关闭自动续订，否则订阅将以相同的价格和周期自动续订。你的 Apple 账户将在当前周期结束前的 24 小时内被扣取续订费用。你可以在 <a href="https://apps.apple.com/account/subscriptions">App Store 订阅设置</a>中或通过 App 内的{K_manage}管理或取消订阅。取消将在当前周期结束时生效。退款由 Apple 根据其政策处理。使用{K_restore}可在另一台设备上恢复方案。订阅不支持通过家人共享来共享。</p>
-<p><strong>如果订阅结束</strong>，你保存的内容都不会被删除。阅读、编辑、搜索、导出和删除仍可正常使用，免费版的每月限制将重新生效，同步和云端额度会停止。删除 App 或你的账户不会取消订阅，请通过 Apple 取消。我们可能会更改方案的价格或功能。按照 Apple 的规则要求，在涨价对你生效之前，Apple 会通知你。</p>
+<p><strong>如果订阅结束</strong>，你保存的内容都不会被删除。阅读、编辑、搜索、导出和删除仍可正常使用，同步和云端额度会停止。在新安装需要方案之前就已使用 Second Brain 的 iPhone 会重新适用免费版的每月限制。新安装时，在方案重新开始之前将无法添加新项目。删除 App 或你的账户不会取消订阅，请通过 Apple 取消。我们可能会更改方案的价格或功能。按照 Apple 的规则要求，在涨价对你生效之前，Apple 会通知你。</p>
 """,
 "t.licence.h": "9. 许可和知识产权",
 "t.licence.b": """
@@ -524,7 +527,7 @@ COPY = {
 <tr><td>同一个资料库（如果你打开了同步）</td><td>你自己 iCloud 中的私有数据库</td><td>{DELETE_ACCOUNT}</td></tr>
 <tr><td>账户 ID、方案、同意选项、用量计数、设备密钥</td><td>我们的服务器（Cloudflare）</td><td>{DELETE_ACCOUNT}</td></tr>
 <tr><td>云端 AI 结果</td><td>我们的服务器，最多 24 小时</td><td>到期自动移除；你永久删除相关条目或删除账户时也会移除</td></tr>
-<tr><td>每月免费使用计数</td><td>这台设备上的 iOS 钥匙串（仅数字）</td><td>每月重置。删除 App 后，iOS 可能仍会保留它</td></tr>
+<tr><td>每月免费使用计数，以及这台 iPhone 适用的方式</td><td>这台设备上的 iOS 钥匙串（数字和一个词，从不发送）</td><td>计数每月重置。删除 App 后，iOS 可能仍会保留两者</td></tr>
 <tr><td>订阅</td><td>你的 Apple 账户</td><td>通过 Apple 取消（见下文）</td></tr>
 </table></div>
 """,

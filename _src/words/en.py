@@ -32,7 +32,7 @@ COPY = {
 "ui.rights": "All rights reserved.",
 "ui.store_soon": "Coming soon to the App Store",
 "ui.store_get": "Download on the App Store",
-"ui.date": "9 November 2026",
+"ui.date": "1 December 2026",
 "ui.last_updated": "Last updated: {DATE}",
 # Shown only on translated Privacy and Terms pages.
 "ui.prevails": "This translation is provided for convenience. If it differs from the English version, the English version applies.",
@@ -114,7 +114,7 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>Device</th><td><strong>iPhone or iPad</strong> with <strong>iOS 18 or iPadOS 18</strong> or later.</td></tr>
 <tr><th>On-device AI</th><td>A device that supports <strong>Apple Intelligence</strong>, running iOS 26 or iPadOS 26 or later, with Apple Intelligence turned on and its model downloaded. On other devices you can still capture, organize by hand, search and set reminders. Smart fill and answers can then use Luna in the cloud, if you sign in and allow it.</td></tr>
-<tr><th>Account</th><td><strong>Optional.</strong> Capture, organizing, search, export and deletion work without one, and so does buying Light or Pro. Sign in with Apple is needed to sync with iCloud, use Luna, or import page text.</td></tr>
+<tr><th>Account</th><td><strong>Optional.</strong> Capture, organizing, search, export and deletion work without one, and so does buying Light or Pro, which a new install needs. Sign in with Apple is needed to sync with iCloud, use Luna, or import page text.</td></tr>
 <tr><th>Internet</th><td>Not needed for capturing, on-device AI, search or export. Needed for signing in, purchases, iCloud sync, Luna, page import, and the first download of Apple's speech files for your language.</td></tr>
 <tr><th>Permissions</th><td>Microphone and Speech Recognition for voice capture. Camera or Photos only when you attach a picture. Calendars only if you connect Apple Calendar. Notifications only for reminders and the morning summary. Each one is asked when you first use it.</td></tr>
 <tr><th>iCloud</th><td>For sync, an iCloud account with enough free space. Sync is included with Light and Pro.</td></tr>
@@ -125,7 +125,7 @@ COPY = {
 "s.start.h": "Getting started",
 "s.start.b": """
 <ol class="steps">
-  <li><div><b>Open Second Brain.</b> There is no sign-up. Your library lives on your device from the first second.</div></li>
+  <li><div><b>Open Second Brain.</b> There is no sign-up. Your library lives on your device from the first second. On a new install, setup ends with choosing a plan: Pro yearly starts with a 7-day free trial for Apple Accounts that haven't used it, and no account is needed to buy.</div></li>
   <li><div><b>Tap the microphone and say what's on your mind.</b> Allow the microphone and speech recognition when iOS asks. Or type.</div></li>
   <li><div><b>Tap Done.</b> Smart fill drafts tasks, events, notes and ideas. Check each field, change anything, then tap Create.</div></li>
   <li><div><b>Ask your notes.</b> Ask "what did I promise Sam?" or "when is the dentist?" and open the cited sources to check.</div></li>
@@ -137,11 +137,11 @@ COPY = {
 "s.faq.b": """
 <dl class="faq">
 <dt>Do I need an account?</dt>
-<dd>No. Capture, organizing, search, reminders, export and deletion all work without one, on your device. An account is only needed to sync with iCloud, use Luna in the cloud, or import page text. You can buy a plan without one. Signing in never uploads your existing guest library. You choose which thoughts to copy into the account.</dd>
+<dd>No. Capture, organizing, search, reminders, export and deletion all work without one, on your device. An account is only needed to sync with iCloud, use Luna in the cloud, or import page text. A new install needs a plan, and you can buy one without an account. Signing in never uploads your existing guest library. You choose which thoughts to copy into the account.</dd>
 <dt>What is free?</dt>
-<dd>Typed capture, tasks and projects, local search, on-device transcription, reminders, editing, export and deletion are free and unlimited. Free also includes <strong>20 voice captures, 40 Smart fills and 5 questions to {K_ask} each month</strong>, counted on each device and reset on the first of the month. Saving is never blocked: when a limit is reached you can still type and save. A signed-in account that allows cloud AI also gets a one-time sample of 10 cloud AI captures and 5 answers.</dd>
+<dd>On a new install, setup ends with choosing a plan. Pro yearly starts with a <strong>7-day free trial</strong> for Apple Accounts that haven't used it, and Light monthly and Pro monthly are also offered. No account is needed to buy. Without a plan, new thoughts, Smart fill and Ask your notes aren't available, but everything already saved can always be read, searched, edited, exported and deleted, and things shared from other apps, said to Siri or recorded on Apple Watch wait safely on the device and are added once a plan starts. <strong>An iPhone that used Second Brain before new installs needed a plan keeps the free tier</strong>, even if the app was deleted and reinstalled since. There, typed capture, tasks and projects, local search, on-device transcription, reminders, editing, export and deletion are free and unlimited, and free use includes 20 voice captures, 40 Smart fills and 5 questions to {K_ask} each month, counted on each device and reset on the first of the month. Saving is never blocked there: when a limit is reached you can still type and save. On such an iPhone, a signed-in account that allows cloud AI also gets a one-time sample of 10 cloud AI captures and 5 answers.</dd>
 <dt>What do Light and Pro add?</dt>
-<dd><strong>Light</strong> removes the monthly limits on voice capture, Smart fill and Ask your notes, adds {K_quick} and private iCloud sync, and includes 300 cloud AI captures and 100 cloud answers a month. <strong>Pro</strong> includes everything in Light, raises the cloud allowance to 700 cloud AI captures and 250 cloud answers a month, and adds a cloud daily summary and importing a web page's text. Light is billed monthly. Pro is monthly or yearly, and the yearly plan starts with 7 days free for eligible new subscribers. Prices are shown in the app and on the App Store for your country, and Apple handles billing.</dd>
+<dd>On a new install, Light or Pro is what turns on new thoughts, Smart fill and Ask your notes; on an iPhone that keeps the free tier, they remove its monthly limits on voice capture, Smart fill and Ask your notes. <strong>Light</strong> also adds {K_quick} and private iCloud sync, and includes 300 cloud AI captures and 100 cloud answers a month. <strong>Pro</strong> includes everything in Light, raises the cloud allowance to 700 cloud AI captures and 250 cloud answers a month, and adds a cloud daily summary and importing a web page's text. Light is billed monthly. Pro is monthly or yearly, and the yearly plan starts with 7 days free for eligible new subscribers. Prices are shown in the app and on the App Store for your country, and Apple handles billing.</dd>
 <dt>What is the difference between on-device AI and Luna?</dt>
 <dd>On-device AI is Apple's model running on your device. Nothing you write leaves it. Luna is a cloud model from OpenAI that runs through our server. It is used only if you sign in and turn on {K_luna}, and only within your plan's cloud allowance. On-device AI goes first. Luna covers when your device can't help. Light and Pro can choose Luna as their main engine in {K_settings}. Captures marked {K_device_only} never go to Luna, whichever engine you choose.</dd>
 <dt>What does "{K_device_only}" do?</dt>
@@ -153,7 +153,7 @@ COPY = {
 <dt>Does it sync between my iPhone and iPad?</dt>
 <dd>Yes, with Light or Pro. Sign in with the same Apple Account on both and turn on {K_sync}. Your library syncs through your own private iCloud storage, which we cannot read.</dd>
 <dt>What happens if my subscription ends?</dt>
-<dd>Nothing you saved is removed. Reading, editing, search, export and deletion keep working, and the free monthly limits apply again. Sync and cloud allowances stop until you subscribe again.</dd>
+<dd>Nothing you saved is removed. Reading, editing, search, export and deletion keep working. Sync and cloud allowances stop until you subscribe again. On an iPhone that used Second Brain before new installs needed a plan, the free monthly limits apply again. On a new install, adding new items stops until a plan starts again.</dd>
 <dt>How do I restore a purchase on a new device?</dt>
 <dd>On the new device, use the same Apple Account you subscribed with and tap {K_restore} on the plans screen. The plan's features on that iPhone turn on straight away. If the plan is linked to your Second Brain account, also sign in with Apple to get iCloud sync and your cloud allowance back.</dd>
 <dt>Can I use the app in my own language?</dt>
@@ -169,7 +169,8 @@ COPY = {
 <ul>
   <li>On-device AI needs a device that supports Apple Intelligence, iOS 26 or later, Apple Intelligence turned on in iOS Settings, and its model fully downloaded. Downloading can take a while after you first turn it on.</li>
   <li>If your device can't run it, sign in and turn on {K_luna} in {K_settings} → {K_cloud_choices}, or keep organizing by hand. Your capture is saved either way.</li>
-  <li>If you see a limit message, you have used this month's free voice captures, Smart fills or questions on this device. They reset on the first of the month, and saving still works.</li>
+  <li>If you see a limit message on an iPhone that keeps the free tier, you have used this month's free voice captures, Smart fills or questions on this device. They reset on the first of the month, and saving still works.</li>
+  <li>On a new install, new thoughts, Smart fill and Ask your notes need a plan. Everything you already saved can still be read, searched, edited, exported and deleted.</li>
 </ul>
 <h3>Voice capture isn't transcribing</h3>
 <ul>
@@ -227,13 +228,14 @@ COPY = {
 
 "a.price.h": "Plans",
 "a.price.b": """
-<p>Second Brain is free to use, and saving is never blocked. Light and Pro remove the monthly limits and add sync and cloud AI.</p>
+<p>Setting up Second Brain ends with choosing a plan. Pro yearly starts with a 7-day free trial, Light monthly and Pro monthly are also offered, and no account is needed to buy. Everything you save can always be read, searched, edited, exported and deleted.</p>
 <div class="tiers" style="margin-top:16px">
-  <div class="tier"><div class="lbl">Free</div><div class="price">$0</div><ul><li>Unlimited typed capture, tasks, projects, search, reminders and export</li><li>20 voice captures, 40 Smart fills and 5 questions a month</li><li>On-device AI on supported devices</li></ul></div>
+  <div class="tier"><div class="lbl">Free trial</div><div class="price">7 days</div><ul><li>Everything in Pro for 7 days</li><li>Starts with the Pro yearly plan</li><li>For Apple Accounts that haven't used it</li><li>No account needed</li></ul></div>
   <div class="tier"><div class="lbl">Light</div><div class="price">Monthly</div><ul><li>Unlimited voice capture, Smart fill and questions</li><li>Quick mode</li><li>Private iCloud sync</li><li>300 cloud AI captures and 100 cloud answers a month</li></ul></div>
   <div class="tier pro"><div class="lbl">Pro</div><div class="price">Monthly · Yearly</div><ul><li>Everything in Light</li><li>700 cloud AI captures and 250 cloud answers a month</li><li>A cloud daily summary</li><li>Import a web page's text</li><li>Yearly starts with 7 days free</li></ul></div>
 </div>
-<p class="small" style="margin-top:14px">Prices are shown in the app and on the App Store for your country. Billing is handled by Apple. <a href="{BASE}{L}/terms/#subscriptions">Subscription terms.</a></p>
+<p class="small" style="margin-top:14px">iPhones that used Second Brain before new installs needed a plan keep the free tier: unlimited typed capture, plus 20 voice captures, 40 Smart fills and 5 questions a month.</p>
+<p class="small" style="margin-top:8px">Prices are shown in the app and on the App Store for your country. Billing is handled by Apple. <a href="{BASE}{L}/terms/#subscriptions">Subscription terms.</a></p>
 """,
 
 "a.platform.h": "Built for Apple devices",
@@ -254,14 +256,14 @@ COPY = {
 
 "p.summary.h": "The short version",
 "p.summary.b": """
-<p class="lead">Second Brain works without an account. <strong>Your library (captures, recordings, attachments, tasks, notes and everything made from them) is stored on your device.</strong> With no account, the app sends us nothing at all, apart from the app-usage statistics described below.</p>
+<p class="lead">Second Brain works without an account. <strong>Your library (captures, recordings, attachments, tasks, notes and everything made from them) is stored on your device.</strong> With no account, the app sends us nothing at all, apart from what the three SDKs described below receive.</p>
 <p>Three things change that, and each needs your choice:</p>
 <ul>
   <li><strong>iCloud sync</strong> (Light and Pro) copies your library to <em>your own</em> private iCloud storage. We cannot read it.</li>
   <li><strong>Cloud AI ("Luna")</strong> sends the text needed for one request through our server to OpenAI, when on-device AI can't help or when you choose Luna. If Luna is your engine, a recording your iPhone was not sure of goes the same way to be transcribed. Nothing is sent unless you sign in and turn it on.</li>
   <li><strong>An account</strong> (Sign in with Apple) lets our server keep a small record: an account ID that is a one-way hash, your plan, your consent choices and your usage counts. We never ask Apple for your name or email.</li>
 </ul>
-<div class="callout"><span class="tile">{shield}</span><div>No ads in the app and no advertising identifier. Apart from the three above, the app contains two third-party SDKs. Google Analytics for Firebase shows us how the app is used, such as which features you use and how you save your thoughts, so we can improve it; it is not linked to your account. Meta's tells Meta when the app opens, when you first sign in on a device and when you start a trial or buy a plan, so we can measure our ads. Nothing from your library is ever sent to either. We do not sell personal data, and we never use your content to train AI models.</div></div>
+<div class="callout"><span class="tile">{shield}</span><div>No ads in the app and no advertising identifier. Apart from the three above, the app contains three third-party SDKs. Google Analytics for Firebase shows us how the app is used, such as which features you use and how you save your thoughts, so we can improve it; it is not linked to your account. Meta's tells Meta when the app opens, when you first sign in on a device and when you start a trial or buy a plan, so we can measure our ads. RevenueCat handles subscription purchases and tells us about plans bought, renewed or cancelled. Nothing from your library is ever sent to any of them. We do not sell personal data, and we never use your content to train AI models.</div></div>
 <p style="margin-top:16px">This policy applies to the Second Brain app for iPhone and iPad and to this website, both published by {COMPANY} ("we", "us"). The app's own {K_settings} → {K_data_handled} screen says the same in shorter form.</p>
 """,
 
@@ -271,15 +273,15 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>Category</th><th>Collected?</th><th>What that means</th></tr>
 <tr><td>Contact info</td><td>No</td><td>Sign in with Apple is set up to share no name and no email address with us. There is no email field in the app.</td></tr>
-<tr><td>Identifiers</td><td><strong>Only with an account</strong></td><td>An account ID made from a one-way hash of the identifier Apple gives us, and the public key Apple's App Attest creates on each of your devices. No advertising identifier is used. Google Analytics and Meta's SDK each keep their own random ID for the app, described under product analytics and ad measurement.</td></tr>
+<tr><td>Identifiers</td><td><strong>Only with an account</strong></td><td>An account ID made from a one-way hash of the identifier Apple gives us, and the public key Apple's App Attest creates on each of your devices. No advertising identifier is used. Google Analytics and Meta's SDK each keep their own random ID for the app, described under product analytics and ad measurement. RevenueCat uses a random ID it creates for the app or, if you are signed in, the random purchase ID tied to your Second Brain account, the same one Apple already receives with each purchase so our server can link it to your account. RevenueCat's SDK also sends the vendor identifier iOS gives the app on your device.</td></tr>
 <tr><td>User content</td><td><strong>Only with cloud AI</strong></td><td>The text needed for a request you make to Luna, and its result, kept briefly as described below. If Luna is your engine, also a recording your iPhone was not sure of, which is transcribed and not stored. Your library itself stays on your device and in your own iCloud.</td></tr>
-<tr><td>Purchases</td><td><strong>Only if you subscribe</strong></td><td>The signed transaction Apple sends for your plan: product, dates, trial and renewal status. We never see payment details.</td></tr>
+<tr><td>Purchases</td><td><strong>Only if you subscribe</strong></td><td>The signed transaction Apple sends for your plan: product, dates, trial and renewal status. RevenueCat receives the same App Store transactions (product, price and currency, dates, trial and renewal status) to process and report on our subscriptions. Payment details are never seen by us or by RevenueCat.</td></tr>
 <tr><td>Usage data</td><td><strong>Only with an account</strong></td><td>Counts of cloud AI requests and their size, so the monthly allowance can be applied. Any other record of how you use the app is limited to the product analytics and ad measurement below.</td></tr>
 <tr><td>Product analytics</td><td><strong>Yes, by Google</strong></td><td>How the app is used, so we can improve it: the events listed below the table. Google Analytics for Firebase sends them with a random app-instance ID it creates for each installation, basic device details (model, iOS version, app version and language) and an approximate location (country, region and city) that Google derives from your masked IP address. No advertising identifier, no vendor identifier and no user ID, so it is not linked to your account. Never anything from your library.</td></tr>
 <tr><td>Ad measurement</td><td><strong>Yes, by Meta</strong></td><td>That the app opened, your first sign-in on a device, and a trial started or a plan bought, with its price and currency. Meta's SDK sends these with a random ID it creates for the app, basic device details such as the model, iOS version, language and time zone, and your IP address, and it may report problems in the SDK itself. Never anything from your library.</td></tr>
 <tr><td>Precise location, contacts, health, browsing, search history</td><td>No</td><td>The app does not use location services or request contacts, and has no crash reporter of its own. Google Analytics derives only an approximate location from your IP address, as described above.</td></tr>
 </table></div>
-<p style="margin-top:14px"><strong>Product analytics:</strong> Google Analytics records automatically when the app is opened for the first time, sessions (when the app is opened and for how long) and app updates. The app itself reports when you finish onboarding; save a thought, with how it was saved (typed, voice, voice in Quick mode, Apple Watch, the Share extension, Siri or Shortcuts, a connected AI app, onboarding, or a kept answer from Ask your notes) and its type (text, voice, photo, link or file; task, event, note or idea); use Smart fill, and which AI did it (on-device AI, Luna or built-in rules); ask a question, whether it was answered, found nothing or failed, and which AI answered; see the plans screen, and where it was opened from; reach a free monthly limit (voice captures, Smart fills or questions); start a plan, with the plan's product ID and whether it is a trial, and the purchase's product ID, price and currency; sign in with Apple; turn on iCloud sync; or choose the AI engine. It also records three settings: your plan (free, Light or Pro), your chosen AI engine and the app language. <strong>Never sent:</strong> anything from your library, such as titles, notes, transcripts, recordings, the text of your questions and answers, or attachments, and no name, email address, account ID or Apple Account identifier. Google keeps this event-level data for 2 months, after which only aggregated reports remain. There is no setting in the app to turn analytics off; deleting the app removes its app-instance ID from your device.</p>
+<p style="margin-top:14px"><strong>Product analytics:</strong> Google Analytics records automatically when the app is opened for the first time, sessions (when the app is opened and for how long) and app updates. The app itself reports which onboarding pages you see, whether you skip ahead and when you finish onboarding; save a thought, with how it was saved (typed, voice, voice in Quick mode, Apple Watch, the Share extension, Siri or Shortcuts, a connected AI app, onboarding, or a kept answer from Ask your notes) and its type (text, voice, photo, link or file; task, event, note or idea); use Smart fill, and which AI did it (on-device AI, Luna or built-in rules); ask a question, whether it was answered, found nothing or failed, and which AI answered; see the plans screen, and where it was opened from; reach a free monthly limit (voice captures, Smart fills or questions); start a plan, with the plan's product ID and whether it is a trial, and the purchase's product ID, price and currency; sign in with Apple; turn on iCloud sync; or choose the AI engine. It also records three settings: your plan (free, Light or Pro), your chosen AI engine and the app language. <strong>Never sent:</strong> anything from your library, such as titles, notes, transcripts, recordings, the text of your questions and answers, or attachments, and no name, email address, account ID or Apple Account identifier. Google keeps this event-level data for 2 months, after which only aggregated reports remain. There is no setting in the app to turn analytics off; deleting the app removes its app-instance ID from your device.</p>
 <p style="margin-top:14px"><strong>Tracking:</strong> the app never asks for Apple's permission to track you, so it never reads your advertising identifier, and iOS blocks the parts of Meta's SDK that need that permission. Meta measures our ads from the events above, in aggregate, with its Aggregated Event Measurement and Apple's SKAdNetwork. Google Analytics is set up with ad personalization turned off, no link to Google Ads and no Google signals, and is not used to track you across other companies' apps or websites. We do not show ads in the app or share anything with data brokers.</p>
 """,
 
@@ -292,7 +294,7 @@ COPY = {
   <li><strong>What was made from them</strong>: tasks, events, notes, ideas, projects, review history and undo history.</li>
   <li><strong>Search data</strong>: the meaning-based search index, built on your device with Apple's language models.</li>
   <li><strong>Settings</strong>: language, reminders, widgets, AI choices, and the calendars you picked.</li>
-  <li><strong>In the iOS Keychain</strong>: your sign-in session and the monthly count of free voice captures, Smart fills and questions. The count only holds numbers and stays on this device, even if the app is reinstalled.</li>
+  <li><strong>In the iOS Keychain</strong>: your sign-in session, the monthly count of free voice captures, Smart fills and questions, and which offer this iPhone gets (the free tier or a plan), so that it stays the same after reinstalling. The count only holds numbers and the offer is one word. Both stay on this device, even if the app is reinstalled, and are not sent anywhere.</li>
 </ul>
 <p>A guest library and each signed-in account have separate stores on the device. If you use iCloud Backup or an encrypted computer backup, Apple may include this data in that backup under your Apple Account. We have no access to it.</p>
 <p><strong>Widgets and Spotlight.</strong> Widgets show item titles only if you turn on {K_widgets}. Saved items appear in Spotlight only if you turn on {K_spotlight}. Both stay on your device.</p>
@@ -375,18 +377,19 @@ COPY = {
 
 "p.purchases.h": "Purchases",
 "p.purchases.b": """
-<p>Light and Pro are sold through Apple's App Store. Payment happens between you and Apple, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, and we never see your payment details. You can buy a plan without an account: your iPhone checks the transaction Apple signs, and our server keeps nothing about the purchase. If you sign in, our server checks that transaction and stores it with your account, so the plan can follow you to your other devices. A purchase made without an account is linked to the first account that sends it. Our server also receives Apple's notices about renewals, refunds and cancellations, and applies them only to purchases linked to an account, so your plan stays correct.</p>
+<p>Light and Pro are sold through Apple's App Store. Purchases and restores in the app go through RevenueCat, which receives the transaction Apple signs, as described under <em>Service providers</em>. Payment happens between you and Apple, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, and we never see your payment details. You can buy a plan without an account: your iPhone checks the transaction Apple signs, and our server keeps nothing about the purchase. If you sign in, our server checks that transaction and stores it with your account, so the plan can follow you to your other devices. A purchase made without an account is linked to the first account that sends it. Our server also receives Apple's notices about renewals, refunds and cancellations, and applies them only to purchases linked to an account, so your plan stays correct.</p>
 """,
 
 "p.third.h": "Service providers",
 "p.third.b": """
-<p>Second Brain contains <strong>two third-party SDKs</strong>: Google Analytics for Firebase, used only to understand how the app is used so we can improve it, and Meta's, used only to measure our ads. Nothing from your library is sent to either, and there is no other analytics, advertising or crash-reporting code. These companies process data for us, each only for the purpose listed:</p>
+<p>Second Brain contains <strong>three third-party SDKs</strong>: Google Analytics for Firebase, used only to understand how the app is used so we can improve it; Meta's, used only to measure our ads; and RevenueCat's, used only to handle our subscriptions. Nothing from your library is sent to any of them, and there is no other analytics, advertising or crash-reporting code. These companies process data for us, each only for the purpose listed:</p>
 <ul>
   <li><strong>Apple</strong>: Sign in with Apple, App Attest, the App Store and purchases, iCloud sync in your own account, push delivery for sync, and the on-device AI and speech models.</li>
   <li><strong>Cloudflare</strong>: hosts our server and its database, and routes requests to it.</li>
   <li><strong>OpenAI</strong>: runs Luna for the cloud AI requests you allow, including transcribing the recordings sent to it, as described above.</li>
   <li><strong>Google</strong>: provides Google Analytics for Firebase, which shows us how the app is used from the events listed under <em>What we collect</em>. Ad personalization is turned off, the data is not linked to Google Ads, and Google signals are not used. Google processes this data for us under its terms; see <a href="https://policies.google.com/privacy">Google's privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a>.</li>
   <li><strong>Meta</strong>: measures our ads on Facebook and Instagram from the events listed under <em>What we collect</em>, sent by its SDK in the app. Meta handles that data under its own <a href="https://www.facebook.com/privacy/policy/">privacy policy</a>.</li>
+  <li><strong>RevenueCat</strong>: processes our in-app subscriptions (Light and Pro) from the App Store transactions its SDK in the app sends, so we can manage and report on them, as described under <em>What we collect</em>. Its SDK contacts RevenueCat each time the app opens, whether or not you subscribe, with basic device details (model, iOS and app version, language, and country or App Store storefront), the vendor identifier iOS gives the app, your IP address and the fact that the app has never asked for Apple's permission to track you. RevenueCat receives no advertising identifier and nothing from your library, and its own diagnostics are turned off. It is not used for tracking or advertising. RevenueCat processes this data for us; see <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</li>
 </ul>
 <p>We do not sell or rent personal data. Apart from the ad measurement Meta does for us, we share nothing with advertisers or data brokers, and the analytics Google handles for us is not used for ad personalization or linked to Google Ads. We may disclose information if the law requires it. Because we hold so little, there is little we could disclose.</p>
 """,
@@ -434,7 +437,7 @@ COPY = {
 
 "p.transfers.h": "Where data is processed",
 "p.transfers.b": """
-<p>Cloudflare runs our server on its global network, and OpenAI, Apple, Google and Meta may process data in the United States and other countries. Where the law requires it, these transfers are covered by the providers' data processing terms, including standard contractual clauses. Data stored on your device stays where your device is.</p>
+<p>Cloudflare runs our server on its global network, and OpenAI, Apple, Google, Meta and RevenueCat may process data in the United States and other countries. Where the law requires it, these transfers are covered by the providers' data processing terms, including standard contractual clauses. Data stored on your device stays where your device is.</p>
 """,
 
 "p.changes.h": "Changes to this policy",
@@ -483,19 +486,19 @@ COPY = {
 """,
 "t.cloud.h": "7. Cloud features and allowances",
 "t.cloud.b": """
-<p><strong>Sync</strong> uses your own iCloud account and depends on Apple's service, your iCloud storage and your connection. <strong>Cloud AI</strong> is limited by your plan's monthly allowance: Light includes 300 cloud AI captures and 100 cloud answers a month, Pro includes 700 and 250, and a signed-in free account gets a one-time sample. Transcribing and organizing a recording with Luna together count as one capture. Allowances reset each calendar month and unused amounts do not carry over. To keep the service fair, there is also a limit on the total amount of text processed each month. <strong>Page import</strong> (Pro) only fetches public pages, and you are responsible for having the right to use what you import.</p>
+<p><strong>Sync</strong> uses your own iCloud account and depends on Apple's service, your iCloud storage and your connection. <strong>Cloud AI</strong> is limited by your plan's monthly allowance: Light includes 300 cloud AI captures and 100 cloud answers a month, Pro includes 700 and 250, and on an iPhone that keeps the free tier, a signed-in free account gets a one-time sample. Transcribing and organizing a recording with Luna together count as one capture. Allowances reset each calendar month and unused amounts do not carry over. To keep the service fair, there is also a limit on the total amount of text processed each month. <strong>Page import</strong> (Pro) only fetches public pages, and you are responsible for having the right to use what you import.</p>
 <p>We work to keep cloud features available, but we do not guarantee they will be uninterrupted. On-device features keep working without them.</p>
 """,
 "t.subscriptions.h": "8. Subscriptions and billing",
 "t.subscriptions.b": """
-<p>Second Brain is free to download and use, with monthly limits on voice capture, Smart fill and Ask your notes on each device. Saving what you capture is never blocked. Paid plans are auto-renewing subscriptions sold through Apple, at the price shown in the app and on the App Store for your country:</p>
+<p>Second Brain is free to download. On a new install, setup ends with choosing a plan. Without one, new thoughts, Smart fill and Ask your notes aren't available, but everything already saved can always be read, searched, edited, exported and deleted. An iPhone that used Second Brain before new installs needed a plan keeps the free tier, even if the app was deleted and reinstalled since: monthly limits on voice capture, Smart fill and Ask your notes on each device, and saving what you capture is never blocked. Paid plans are auto-renewing subscriptions sold through Apple, at the price shown in the app and on the App Store for your country:</p>
 <ul>
   <li><strong>Light Monthly</strong>: billed monthly.</li>
   <li><strong>Pro Monthly</strong>: billed monthly.</li>
   <li><strong>Pro Yearly</strong>: billed yearly, beginning with a <strong>7-day free trial</strong> for eligible new subscribers.</li>
 </ul>
 <p>You can subscribe without a Second Brain account. Without one, the plan's on-device features work on iPhones that use the Apple Account you subscribed with. Signing in with Apple links the plan to your account and adds its cloud features. Payment is charged to your Apple Account when you confirm the purchase. A free trial converts to a paid subscription unless you cancel at least 24 hours before it ends. Subscriptions renew automatically at the same price and period unless auto-renew is turned off at least 24 hours before the end of the current period. Your Apple Account is charged for renewal within the 24 hours before that period ends. You can manage or cancel a subscription in your <a href="https://apps.apple.com/account/subscriptions">App Store subscription settings</a> or from {K_manage} in the app. Cancellation takes effect at the end of the current period. Refunds are handled by Apple under its policies. Use {K_restore} to recover a plan on another device. Subscriptions are not shared through Family Sharing.</p>
-<p><strong>If a subscription ends</strong>, nothing you saved is removed. Reading, editing, search, export and deletion keep working, the free monthly limits apply again, and sync and cloud allowances stop. Deleting the app or your account does not cancel a subscription. Cancel it with Apple. We may change prices or the features of a plan. Apple will tell you before a price increase applies to you, as its rules require.</p>
+<p><strong>If a subscription ends</strong>, nothing you saved is removed. Reading, editing, search, export and deletion keep working, and sync and cloud allowances stop. On an iPhone that used Second Brain before new installs needed a plan, the free monthly limits apply again. On a new install, adding new items stops until a plan starts again. Deleting the app or your account does not cancel a subscription. Cancel it with Apple. We may change prices or the features of a plan. Apple will tell you before a price increase applies to you, as its rules require.</p>
 """,
 "t.licence.h": "9. Licence and intellectual property",
 "t.licence.b": """
@@ -544,7 +547,7 @@ COPY = {
 <tr><td>The same library, if you turned on sync</td><td>A private database in your own iCloud</td><td>{DELETE_ACCOUNT}</td></tr>
 <tr><td>Account ID, plan, consent choices, usage counts, device keys</td><td>Our server (Cloudflare)</td><td>{DELETE_ACCOUNT}</td></tr>
 <tr><td>Cloud AI results</td><td>Our server, for up to 24 hours</td><td>Removed on their own, when you permanently delete the item, or when you delete your account</td></tr>
-<tr><td>Monthly free-use count</td><td>The iOS Keychain on this device (numbers only)</td><td>Resets every month. iOS may keep it after the app is deleted</td></tr>
+<tr><td>Monthly free-use count, and which offer this iPhone gets</td><td>The iOS Keychain on this device (numbers and one word, never sent anywhere)</td><td>The count resets every month. iOS may keep both after the app is deleted</td></tr>
 <tr><td>Subscription</td><td>Your Apple Account</td><td>Cancel with Apple (below)</td></tr>
 </table></div>
 """,
