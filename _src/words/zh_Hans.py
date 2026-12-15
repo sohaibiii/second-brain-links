@@ -61,30 +61,30 @@ COPY = {
 "k.undo": "撤销",
 "k.widgets": "在小组件中显示标题",
 
-"meta.support.title": "Second Brain: Voice Planner — 支持",
-"meta.support.desc": "Second Brain 官方支持：记录、智能填写和“向你的笔记提问”如何运作，App 需要什么，常见问题解答，以及如何联系我们。",
-"meta.about.title": "Second Brain: Voice Planner — 用私密 AI 管理任务和笔记",
-"meta.about.desc": "Second Brain 会把你说的话或输入的文字变成任务、日程、笔记和灵感，保留你的原始记录，并根据你保存的内容回答问题，优先使用设备端 AI。",
-"meta.privacy.title": "隐私政策 — Second Brain: Voice Planner",
-"meta.privacy.desc": "Second Brain 在你的设备上保存什么、什么会进入 iCloud、我们的服务器保存什么，以及你的文字究竟在何时会被发送给云端 AI。",
-"meta.terms.title": "使用条款 — Second Brain: Voice Planner",
-"meta.terms.desc": "Second Brain 使用条款（EULA）：你的内容、AI 功能、云端额度，以及 Light 和 Pro 订阅如何计费。",
-"meta.data.title": "删除你的数据 — Second Brain: Voice Planner",
-"meta.data.desc": "如何导出你的资料库、将它从这台设备上删除，以及删除你的 Second Brain 账户及其在 iCloud 和我们服务器上保存的全部内容。",
-"meta.nf.title": "未找到页面 — Second Brain: Voice Planner",
+"meta.support.title": "Voice Planner — 支持",
+"meta.support.desc": "Voice Planner 官方支持：记录、智能填写和“向你的笔记提问”如何运作，App 需要什么，常见问题解答，以及如何联系我们。",
+"meta.about.title": "Voice Planner — 用私密 AI 管理任务和笔记",
+"meta.about.desc": "Voice Planner 会把你说的话或输入的文字变成任务、日程、笔记和灵感，保留你的原始记录，并根据你保存的内容回答问题，优先使用设备端 AI。",
+"meta.privacy.title": "隐私政策 — Voice Planner",
+"meta.privacy.desc": "Voice Planner 在你的设备上保存什么、什么会进入 iCloud、我们的服务器保存什么，以及你的文字究竟在何时会被发送给云端 AI。",
+"meta.terms.title": "使用条款 — Voice Planner",
+"meta.terms.desc": "Voice Planner 使用条款（EULA）：你的内容、AI 功能、云端额度，以及 Light 和 Pro 订阅如何计费。",
+"meta.data.title": "删除你的数据 — Voice Planner",
+"meta.data.desc": "如何导出你的资料库、将它从这台设备上删除，以及删除你的 Voice Planner 账户及其在 iCloud 和我们服务器上保存的全部内容。",
+"meta.nf.title": "未找到页面 — Voice Planner",
 "meta.nf.desc": "未找到该页面。",
 
 # --- support --------------------------------------------------------------
 "s.eyebrow": "支持",
-"s.h1": "Second Brain 使用帮助",
-"s.sub": "说出来或打出来，Second Brain 就会把它整理成任务、日程、笔记和灵感，保留你的原始记录，而且任何更改都可以撤销。本页介绍它如何运作、需要什么，以及如何联系我们。",
-"s.cta": "阅读常见问题",
+"s.h1": "有什么可以帮你的吗？",
+"s.sub": "了解如何用语音记录想法、规划一天的日程和管理你的 Voice Planner 账户。",
+"s.cta": "查看常见问题",
 "s.meta": '无需账户即可使用 · 优先使用设备端 AI · <a href="{BASE}{L}/privacy/">隐私政策</a>',
 
-"s.how.h": "Second Brain 如何运作",
+"s.how.h": "Voice Planner 如何运作",
 "s.how.b": """
 <p class="lead">几秒钟就把脑中的事记下来，需要时再轻松找回。</p>
-<p>点按麦克风，想到什么就说什么，也可以直接输入。Second Brain 会先一字不差地保存你的原话，因此什么都不会丢失。然后它会建议其中包含的内容：带截止日期的任务、带时间的日程、一条笔记或一个灵感，并归入合适的项目。在创建任何内容之前，你都会逐一检查每条建议，而且每项更改都可以撤销。</p>
+<p>点按麦克风，想到什么就说什么，也可以直接输入。Voice Planner 会先一字不差地保存你的原话，因此什么都不会丢失。然后它会建议其中包含的内容：带截止日期的任务、带时间的日程、一条笔记或一个灵感，并归入合适的项目。在创建任何内容之前，你都会逐一检查每条建议，而且每项更改都可以撤销。</p>
 <ul class="rows">
   <li><span class="tile">{mic}</span><div><b>记录</b><span>语音记录一打开就会开始录音。你也可以直接输入，从其他 App 共享文字、链接、照片或文件，或者将它们附加到一条记录中。</span></div></li>
   <li><span class="tile">{sparkle}</span><div><b>智能填写与确认</b><span>点按“完成”，智能填写就会起草任务、日程、笔记和灵感，并填好日期和时间。在点按“创建”之前，每个字段都可以编辑。它不确定的内容会保持高亮，或进入{K_needs_review}。</span></div></li>
@@ -111,7 +111,7 @@ COPY = {
 "s.start.h": "快速上手",
 "s.start.b": """
 <ol class="steps">
-  <li><div><b>打开 Second Brain。</b>无需注册。从第一秒起，你的资料库就保存在你的设备上。新安装时，设置的最后一步是选择方案：对于尚未用过试用的 Apple 账户，Pro 年付从 7 天免费试用开始，购买无需账户。</div></li>
+  <li><div><b>打开 Voice Planner。</b>无需注册。从第一秒起，你的资料库就保存在你的设备上。新安装时，设置的最后一步是选择方案：对于尚未用过试用的 Apple 账户，Pro 年付从 7 天免费试用开始，购买无需账户。</div></li>
   <li><div><b>点按麦克风，说出你在想的事。</b>iOS 询问时，请允许使用麦克风和语音识别。也可以直接输入。</div></li>
   <li><div><b>点按“完成”。</b>智能填写会起草任务、日程、笔记和灵感。检查每个字段，修改任何内容，然后点按“创建”。</div></li>
   <li><div><b>向你的笔记提问。</b>问一句“我答应过 Sam 什么？”或“牙医预约是什么时候？”，然后打开引用的来源进行核对。</div></li>
@@ -125,7 +125,7 @@ COPY = {
 <dt>我需要账户吗？</dt>
 <dd>不需要。记录、整理、搜索、提醒、导出和删除都无需账户，在你的设备上即可使用。只有在通过 iCloud 同步、使用云端的 Luna 或导入网页文字时才需要账户。新安装需要方案，而购买方案无需账户。登录绝不会上传你现有的访客资料库。你可以自行选择要将哪些想法复制到账户中。</dd>
 <dt>哪些功能是免费的？</dt>
-<dd>新安装时，设置的最后一步是选择方案。对于尚未用过试用的 Apple 账户，Pro 年付从 <strong>7 天免费试用</strong>开始；也可以选择 Light 月付和 Pro 月付。购买无需账户。没有方案时，无法添加新记录，也无法使用智能填写和“向你的笔记提问”，但已保存的所有内容始终可以阅读、搜索、编辑、导出和删除；从其他 App 共享的内容、对 Siri 说的内容以及在 Apple Watch 上录制的内容会安全地保留在设备上，并在方案开始后添加。<strong>在新安装需要方案之前就已使用 Second Brain 的 iPhone 会保留免费版</strong>，即使之后删除并重新安装过 App 也是如此。在这类 iPhone 上，文字记录、任务和项目、本地搜索、设备端转写、提醒、编辑、导出和删除均免费且不限次数，免费版每月还包含 20 次语音记录、40 次智能填写和 5 次{K_ask}提问，在每台设备上分别计数，并于每月 1 日重置。在这类 iPhone 上，保存永远不会被阻止：达到限制后，你仍然可以输入并保存。在这类 iPhone 上，已登录且允许云端 AI 的账户还可获得一次性体验：10 次云端 AI 记录和 5 次回答。</dd>
+<dd>新安装时，设置的最后一步是选择方案。对于尚未用过试用的 Apple 账户，Pro 年付从 <strong>7 天免费试用</strong>开始；也可以选择 Light 月付和 Pro 月付。购买无需账户。没有方案时，无法添加新记录，也无法使用智能填写和“向你的笔记提问”，但已保存的所有内容始终可以阅读、搜索、编辑、导出和删除；从其他 App 共享的内容、对 Siri 说的内容以及在 Apple Watch 上录制的内容会安全地保留在设备上，并在方案开始后添加。<strong>在新安装需要方案之前就已使用 Voice Planner 的 iPhone 会保留免费版</strong>，即使之后删除并重新安装过 App 也是如此。在这类 iPhone 上，文字记录、任务和项目、本地搜索、设备端转写、提醒、编辑、导出和删除均免费且不限次数，免费版每月还包含 20 次语音记录、40 次智能填写和 5 次{K_ask}提问，在每台设备上分别计数，并于每月 1 日重置。在这类 iPhone 上，保存永远不会被阻止：达到限制后，你仍然可以输入并保存。在这类 iPhone 上，已登录且允许云端 AI 的账户还可获得一次性体验：10 次云端 AI 记录和 5 次回答。</dd>
 <dt>Light 和 Pro 增加了什么？</dt>
 <dd>新安装时，需要 Light 或 Pro 才能添加新记录、使用智能填写和“向你的笔记提问”；在保留免费版的 iPhone 上，Light 或 Pro 会取消语音记录、智能填写和“向你的笔记提问”的每月限制。<strong>Light</strong> 还会增加{K_quick}和私密的 iCloud 同步，并且每月包含 300 次云端 AI 记录和 100 次云端回答。<strong>Pro</strong> 提供每月 700 次云端 AI 记录和 250 次云端回答、云端每日摘要，以及网页文字导入。Light 按月计费。Pro 可按月或按年计费，年付方案为符合条件的新订阅者提供 7 天免费试用。价格会按你所在的国家或地区显示在 App 内和 App Store 中，计费由 Apple 处理。</dd>
 <dt>设备端 AI 和 Luna 有什么区别？</dt>
@@ -139,11 +139,11 @@ COPY = {
 <dt>可以在 iPhone 和 iPad 之间同步吗？</dt>
 <dd>可以，需要 Light 或 Pro。在两台设备上登录同一个 Apple 账户，并打开{K_sync}。你的资料库会通过你自己的私密 iCloud 存储空间同步，我们无法读取。</dd>
 <dt>订阅结束后会怎样？</dt>
-<dd>你保存的内容都不会被删除。阅读、编辑、搜索、导出和删除仍可正常使用。同步和云端额度会停止，直到你再次订阅。在新安装需要方案之前就已使用 Second Brain 的 iPhone 会重新适用免费版的每月限制。新安装时，在方案重新开始之前将无法添加新项目。</dd>
+<dd>你保存的内容都不会被删除。阅读、编辑、搜索、导出和删除仍可正常使用。同步和云端额度会停止，直到你再次订阅。在新安装需要方案之前就已使用 Voice Planner 的 iPhone 会重新适用免费版的每月限制。新安装时，在方案重新开始之前将无法添加新项目。</dd>
 <dt>如何在新设备上恢复购买？</dt>
-<dd>在新设备上使用订阅时所用的同一个 Apple 账户，然后在方案页面点按{K_restore}。方案在这台 iPhone 上的功能会立即启用。如果方案已关联到你的 Second Brain 账户，还需通过 Apple 登录，才能恢复 iCloud 同步和云端额度。</dd>
+<dd>在新设备上使用订阅时所用的同一个 Apple 账户，然后在方案页面点按{K_restore}。方案在这台 iPhone 上的功能会立即启用。如果方案已关联到你的 Voice Planner 账户，还需通过 Apple 登录，才能恢复 iCloud 同步和云端额度。</dd>
 <dt>可以用我自己的语言使用 App 吗？</dt>
-<dd>Second Brain 支持八种语言，并会跟随你设备的语言。如果只想换一种语言而不改动其他设置，请打开{K_settings} → {K_language}。之后语音记录也会使用该语言进行识别。</dd>
+<dd>Voice Planner 支持八种语言，并会跟随你设备的语言。如果只想换一种语言而不改动其他设置，请打开{K_settings} → {K_language}。之后语音记录也会使用该语言进行识别。</dd>
 <dt>如何导出或删除我的数据？</dt>
 <dd>通过{EXPORT}可以生成一个 ZIP 文件，包含你的整个资料库及原始文件。通过{DELETE_ACCOUNT}可以删除你的账户、它的 iCloud 副本以及我们服务器上保存的内容。详情请见<a href="{BASE}{L}/delete-data/">你的数据</a>页面。</dd>
 </dl>
@@ -160,7 +160,7 @@ COPY = {
 </ul>
 <h3>语音记录没有转写</h3>
 <ul>
-  <li>请在 iOS {K_settings} → Second Brain 中检查“麦克风”和“语音识别”。</li>
+  <li>请在 iOS {K_settings} → Voice Planner 中检查“麦克风”和“语音识别”。</li>
   <li>首次使用某种语言时，需要联网下载 Apple 的语音文件。</li>
   <li>如果转写失败，录音会被保留，你可以重试或自行添加文字。</li>
 </ul>
@@ -173,7 +173,7 @@ COPY = {
 <h3>收不到提醒</h3>
 <p>{K_settings}中会显示{K_reminders}是否已打开。如果已关闭，请点按该行以打开 iOS“设置”，然后允许通知。</p>
 <h3>无法识别我的方案</h3>
-<p>请确保你的 iPhone 使用的是订阅时所用的同一个 Apple 账户，然后点按{K_restore}。如果方案已关联到你的 Second Brain 账户，还需通过 Apple 登录。退款和账单问题由 Apple 通过 <a href="https://support.apple.com/billing">Apple 支持</a>处理。</p>
+<p>请确保你的 iPhone 使用的是订阅时所用的同一个 Apple 账户，然后点按{K_restore}。如果方案已关联到你的 Voice Planner 账户，还需通过 Apple 登录。退款和账单问题由 Apple 通过 <a href="https://support.apple.com/billing">Apple 支持</a>处理。</p>
 <h3>App 显示的语言不对</h3>
 <p>打开{K_settings} → {K_language}，选择你想要的语言。App、它的小组件和共享表单会立即随之更改。</p>
 """,
@@ -186,12 +186,12 @@ COPY = {
 """,
 
 # --- about ----------------------------------------------------------------
-"a.eyebrow": "Second Brain: Voice Planner",
+"a.eyebrow": "Voice Planner",
 "a.h1": "只管说出来，我们来整理。",
-"a.sub": "想到什么就说什么。Second Brain 会把它变成任务、日程、笔记和灵感，保留你的原始记录，并在你提问时帮你找回。",
+"a.sub": "想到什么就说什么。Voice Planner 会把它变成任务、日程、笔记和灵感，保留你的原始记录，并在你提问时帮你找回。",
 "a.cta": "支持",
 "a.meta": "用私密 AI 管理任务和笔记 · iPhone 和 iPad · iOS 18+ · 八种语言 · 无需账户即可使用",
-"a.lead": "Second Brain 是一个安静的地方，用来存放你脑海中的一切。用语音或文字几秒钟就能记下，再检查智能填写整理出的结果；需要找回时就向你的笔记提问，回答附有可以打开核对的来源。",
+"a.lead": "Voice Planner 是一个安静的地方，用来存放你脑海中的一切。用语音或文字几秒钟就能记下，再检查智能填写整理出的结果；需要找回时就向你的笔记提问，回答附有可以打开核对的来源。",
 
 "a.f1.h": "只管说出来。",
 "a.f1.p": "语音记录一打开就开始聆听，支持八种语言。你说话时，每个任务、计划和灵感都会被记下，原话也会保留。",
@@ -208,13 +208,13 @@ COPY = {
 
 "a.price.h": "方案",
 "a.price.b": """
-<p>Second Brain 的设置以选择方案结束。Pro 年付从 7 天免费试用开始，也可以选择 Light 月付和 Pro 月付，购买无需账户。你保存的所有内容始终可以阅读、搜索、编辑、导出和删除。</p>
+<p>Voice Planner 的设置以选择方案结束。Pro 年付从 7 天免费试用开始，也可以选择 Light 月付和 Pro 月付，购买无需账户。你保存的所有内容始终可以阅读、搜索、编辑、导出和删除。</p>
 <div class="tiers" style="margin-top:16px">
   <div class="tier"><div class="lbl">免费试用</div><div class="price">7 天</div><ul><li>7 天内使用 Pro 的全部内容</li><li>随 Pro 年付方案开始</li><li>适用于尚未用过试用的 Apple 账户</li><li>无需账户</li></ul></div>
   <div class="tier"><div class="lbl">Light</div><div class="price">月付</div><ul><li>不限次数的语音记录、智能填写和提问</li><li>快速模式</li><li>私密的 iCloud 同步</li><li>每月 300 次云端 AI 记录和 100 次云端回答</li></ul></div>
   <div class="tier pro"><div class="lbl">Pro</div><div class="price">月付 · 年付</div><ul><li>包含 Light 的全部内容</li><li>每月 700 次云端 AI 记录和 250 次云端回答</li><li>云端每日摘要</li><li>导入网页文字</li><li>年付方案含 7 天免费试用</li></ul></div>
 </div>
-<p class="small" style="margin-top:14px">在新安装需要方案之前就已使用 Second Brain 的 iPhone 会保留免费版：不限次数的文字记录，以及每月 20 次语音记录、40 次智能填写和 5 次提问。</p>
+<p class="small" style="margin-top:14px">在新安装需要方案之前就已使用 Voice Planner 的 iPhone 会保留免费版：不限次数的文字记录，以及每月 20 次语音记录、40 次智能填写和 5 次提问。</p>
 <p class="small" style="margin-top:8px">价格会按你所在的国家或地区显示在 App 内和 App Store 中。计费由 Apple 处理。<a href="{BASE}{L}/terms/#subscriptions">订阅条款。</a></p>
 """,
 
@@ -231,12 +231,12 @@ COPY = {
 # --- privacy --------------------------------------------------------------
 "p.eyebrow": "隐私政策",
 "p.h1": "你的想法，只属于你。",
-"p.sub": "Second Brain 将你的资料库保存在你的设备上。云端同步和云端 AI 都要等你同意才会开启。本页将确切说明哪些内容会离开你的设备、何时离开，以及由谁接收。",
-"p.meta": "生效日期：{DATE} · 适用于 iPhone 和 iPad 版 Second Brain App 及本网站",
+"p.sub": "Voice Planner 将你的资料库保存在你的设备上。云端同步和云端 AI 都要等你同意才会开启。本页将确切说明哪些内容会离开你的设备、何时离开，以及由谁接收。",
+"p.meta": "生效日期：{DATE} · 适用于 iPhone 和 iPad 版 Voice Planner App 及本网站",
 
 "p.summary.h": "简要说明",
 "p.summary.b": """
-<p class="lead">Second Brain 无需账户即可使用。<strong>你的资料库（记录、录音、附件、任务、笔记以及由它们生成的一切）都存储在你的设备上。</strong>没有账户时，除下文所述三个 SDK 收到的信息外，App 不会向我们发送任何内容。</p>
+<p class="lead">Voice Planner 无需账户即可使用。<strong>你的资料库（记录、录音、附件、任务、笔记以及由它们生成的一切）都存储在你的设备上。</strong>没有账户时，除下文所述三个 SDK 收到的信息外，App 不会向我们发送任何内容。</p>
 <p>以下三种情况会改变这一点，而且每一种都需要你自行选择：</p>
 <ul>
   <li><strong>iCloud 同步</strong>（Light 和 Pro）会将你的资料库复制到<em>你自己的</em>私密 iCloud 存储空间。我们无法读取。</li>
@@ -244,7 +244,7 @@ COPY = {
   <li><strong>账户</strong>（通过 Apple 登录）会让我们的服务器保存少量记录：一个经过单向哈希处理的账户 ID、你的方案、你的同意选项以及你的用量计数。我们从不向 Apple 索取你的姓名或电子邮件地址。</li>
 </ul>
 <div class="callout"><span class="tile">{shield}</span><div>App 中没有广告，也不使用广告标识符。除上述三项外，App 包含三个第三方 SDK。Google Analytics for Firebase 让我们了解 App 的使用情况，例如你使用了哪些功能、以何种方式保存记录，以便我们改进 App；这些数据不会与你的账户关联。Meta 的 SDK 会在 App 打开时、你首次在某台设备上登录时，以及你开始试用或购买方案时通知 Meta，以便我们衡量广告效果。RevenueCat 负责处理订阅购买，并告诉我们哪些方案被购买、续订或取消。你资料库中的任何内容都不会发送给其中任何一方。我们不出售个人数据，也绝不会使用你的内容训练 AI 模型。</div></div>
-<p style="margin-top:16px">本政策适用于 iPhone 和 iPad 版 Second Brain App 以及本网站，二者均由 {COMPANY}（“我们”）发布。App 自身的{K_settings} → {K_data_handled}页面以更简短的形式说明了同样的内容。</p>
+<p style="margin-top:16px">本政策适用于 iPhone 和 iPad 版 Voice Planner App 以及本网站，二者均由 {COMPANY}（“我们”）发布。App 自身的{K_settings} → {K_data_handled}页面以更简短的形式说明了同样的内容。</p>
 """,
 
 "p.collect.h": "我们收集的信息",
@@ -253,7 +253,7 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>类别</th><th>是否收集？</th><th>具体含义</th></tr>
 <tr><td>联系信息</td><td>否</td><td>“通过 Apple 登录”已设置为不与我们共享姓名和电子邮件地址。App 中没有电子邮件字段。</td></tr>
-<tr><td>标识符</td><td><strong>仅在有账户时</strong></td><td>一个账户 ID，由 Apple 提供给我们的标识符经单向哈希处理生成；以及 Apple 的 App Attest 在你的每台设备上创建的公钥。不使用广告标识符。Google Analytics 和 Meta 的 SDK 会各自为本 App 保存自己的随机 ID，详见“使用情况分析”和“广告效果衡量”两项。RevenueCat 使用它为本 App 创建的随机 ID；如果你已登录，则使用与你的 Second Brain 账户关联的随机购买 ID，也就是 Apple 在每次购买时已经收到、让我们的服务器能将购买关联到你账户的同一个 ID。RevenueCat 的 SDK 还会发送 iOS 在你的设备上分配给本 App 的供应商标识符。</td></tr>
+<tr><td>标识符</td><td><strong>仅在有账户时</strong></td><td>一个账户 ID，由 Apple 提供给我们的标识符经单向哈希处理生成；以及 Apple 的 App Attest 在你的每台设备上创建的公钥。不使用广告标识符。Google Analytics 和 Meta 的 SDK 会各自为本 App 保存自己的随机 ID，详见“使用情况分析”和“广告效果衡量”两项。RevenueCat 使用它为本 App 创建的随机 ID；如果你已登录，则使用与你的 Voice Planner 账户关联的随机购买 ID，也就是 Apple 在每次购买时已经收到、让我们的服务器能将购买关联到你账户的同一个 ID。RevenueCat 的 SDK 还会发送 iOS 在你的设备上分配给本 App 的供应商标识符。</td></tr>
 <tr><td>用户内容</td><td><strong>仅在使用云端 AI 时</strong></td><td>你向 Luna 发出的请求所需的文字及其结果，按下文所述短暂保存。如果 Luna 是你的引擎，还包括你的 iPhone 没有听清的录音，它会被转写，但不会被存储。你的资料库本身保留在你的设备上和你自己的 iCloud 中。</td></tr>
 <tr><td>购买项目</td><td><strong>仅在你订阅时</strong></td><td>Apple 针对你的方案发送的已签名交易：产品、日期、试用和续订状态。RevenueCat 会收到相同的 App Store 交易（产品、价格和币种、日期、试用和续订状态），用于处理我们的订阅并生成相关报告。我们和 RevenueCat 都不会看到付款详情。</td></tr>
 <tr><td>使用数据</td><td><strong>仅在有账户时</strong></td><td>云端 AI 请求的次数及其大小，用于计算每月额度。关于你如何使用 App 的其他记录，仅限于下方的使用情况分析和广告效果衡量。</td></tr>
@@ -267,7 +267,7 @@ COPY = {
 
 "p.device.h": "保留在你设备上的内容",
 "p.device.b": """
-<p>Second Brain 会将你的资料库存储在它在你设备上的私有存储空间中，受 iOS 数据保护和你的设备密码保护：</p>
+<p>Voice Planner 会将你的资料库存储在它在你设备上的私有存储空间中，受 iOS 数据保护和你的设备密码保护：</p>
 <ul>
   <li><strong>记录</strong>：你说出或输入的内容，与你的原话完全一致，以及你对其所做的任何更正。</li>
   <li><strong>录音和附件</strong>：你添加的音频、照片、PDF、文件和链接，以及在你的设备上从中读取的文字。</li>
@@ -314,7 +314,7 @@ COPY = {
 <ul>
   <li><strong>账户 ID</strong>：Apple 提供给我们的标识符的单向哈希值。不存储原始的 Apple 标识符。</li>
   <li><strong>登录数据</strong>：会话（仅以哈希值存储，30 天后过期），以及 Apple 的登录令牌（经过加密，仅用于在你删除账户时将其撤销）。</li>
-  <li><strong>设备验证</strong>：Apple 的 App Attest 在你登录的每台设备上（最多 20 台）创建的公钥，让服务器知道它正在与正版的 Second Brain 通信。</li>
+  <li><strong>设备验证</strong>：Apple 的 App Attest 在你登录的每台设备上（最多 20 台）创建的公钥，让服务器知道它正在与正版的 Voice Planner 通信。</li>
   <li><strong>你的选择和方案</strong>：同步和云端 AI 是否打开、你的方案及其续订日期，以及 Apple 为确认方案而发送的交易。</li>
   <li><strong>用量计数</strong>：你本月已使用了多少云端额度。</li>
   <li><strong>云端 AI 结果</strong>，按上文所述短暂保存。</li>
@@ -325,7 +325,7 @@ COPY = {
 
 "p.connected.h": "已连接的 AI 应用",
 "p.connected.b": """
-<p><strong>Pro，可选。</strong>你可以允许 Claude 或 ChatGPT 等 AI 应用向 Second Brain 添加任务、日程和笔记。连接时使用应用中显示的一次性代码；网页上不会进行密码或 Apple 登录。为此功能，我们的服务器会保存：</p>
+<p><strong>Pro，可选。</strong>你可以允许 Claude 或 ChatGPT 等 AI 应用向 Voice Planner 添加任务、日程和笔记。连接时使用应用中显示的一次性代码；网页上不会进行密码或 Apple 登录。为此功能，我们的服务器会保存：</p>
 <ul>
   <li><strong>连接</strong>：应用的名称、连接时间和上次使用时间，以及其访问令牌的单向哈希。你可以随时在{K_connected_apps}中断开连接。</li>
   <li><strong>正在送达的项目</strong>：应用请求添加的内容会在服务器收件箱中等待，直到你的 iPhone 保存后删除。未被取走的内容 30 天后删除。</li>
@@ -352,7 +352,7 @@ COPY = {
 <tr><td>日历</td><td>仅在你点按{K_calendars}时才会请求。你选择的日历会在你的设备上读取，用于显示在你的任务旁边，绝不会上传。新日程只会在你确认后，通过 Apple 自己的编辑器添加到“日历”App。</td></tr>
 <tr><td>通知</td><td>提醒、晨间摘要，以及免费试用结束前的提醒。所有通知都在你的设备上安排。</td></tr>
 </table></div>
-<p style="margin-top:14px">你可以在 iOS {K_settings} → Second Brain 中更改其中任何一项。App 从不会请求你的位置或通讯录。</p>
+<p style="margin-top:14px">你可以在 iOS {K_settings} → Voice Planner 中更改其中任何一项。App 从不会请求你的位置或通讯录。</p>
 """,
 
 "p.purchases.h": "购买",
@@ -362,7 +362,7 @@ COPY = {
 
 "p.third.h": "服务提供商",
 "p.third.b": """
-<p>Second Brain <strong>包含三个第三方 SDK</strong>：Google Analytics for Firebase，仅用于了解 App 的使用情况以便改进；Meta 的 SDK，仅用于衡量我们的广告效果；以及 RevenueCat 的 SDK，仅用于处理我们的订阅。你资料库中的任何内容都不会发送给其中任何一方，App 中也没有其他分析、广告或崩溃报告代码。以下公司代表我们处理数据，且各自仅用于所列用途：</p>
+<p>Voice Planner <strong>包含三个第三方 SDK</strong>：Google Analytics for Firebase，仅用于了解 App 的使用情况以便改进；Meta 的 SDK，仅用于衡量我们的广告效果；以及 RevenueCat 的 SDK，仅用于处理我们的订阅。你资料库中的任何内容都不会发送给其中任何一方，App 中也没有其他分析、广告或崩溃报告代码。以下公司代表我们处理数据，且各自仅用于所列用途：</p>
 <ul>
   <li><strong>Apple</strong>：通过 Apple 登录、App Attest、App Store 和购买、你自己账户中的 iCloud 同步、用于同步的推送传送，以及设备端 AI 和语音模型。</li>
   <li><strong>Cloudflare</strong>：托管我们的服务器及其数据库，并将请求路由到服务器。</li>
@@ -399,7 +399,7 @@ COPY = {
 <ul>
   <li><strong>导出</strong>：通过{EXPORT}可创建一个 ZIP 文件，其中包含你的整个资料库、你的原始文件，以及一份无法包含在内的项目清单。</li>
   <li><strong>从这台设备上删除</strong>：通过{DELETE_LOCAL}可移除这台设备上的资料库。这不会删除你的账户或其 iCloud 副本。</li>
-  <li><strong>删除你的账户</strong>：通过{DELETE_ACCOUNT}可删除你的 iCloud 副本、我们服务器上与该账户有关的所有内容，以及这台设备上该账户的资料库，并撤销 Second Brain 的“通过 Apple 登录”访问权限。</li>
+  <li><strong>删除你的账户</strong>：通过{DELETE_ACCOUNT}可删除你的 iCloud 副本、我们服务器上与该账户有关的所有内容，以及这台设备上该账户的资料库，并撤销 Voice Planner 的“通过 Apple 登录”访问权限。</li>
 </ul>
 <p>账户删除后，我们的服务器只会保留一个不含内容的标记：被标记为已删除的哈希账户 ID、其用量计数，以及其购买标识符和设备标识符的单向哈希值。这个标记能让中断的删除操作得以完成，并防止同一笔购买或免费云端体验被重复领取。它不包含任何内容、姓名或电子邮件地址。分步说明请见<a href="{BASE}{L}/delete-data/">你的数据</a>页面。</p>
 """,
@@ -412,7 +412,7 @@ COPY = {
 
 "p.children.h": "儿童",
 "p.children.b": """
-<p>Second Brain 并非面向 13 岁以下或未达到你所在地数字同意年龄的儿童。我们不会在知情的情况下收集儿童的个人数据。如果你认为有儿童创建了账户，请发送邮件至 {MAIL}，我们会协助删除该账户。</p>
+<p>Voice Planner 并非面向 13 岁以下或未达到你所在地数字同意年龄的儿童。我们不会在知情的情况下收集儿童的个人数据。如果你认为有儿童创建了账户，请发送邮件至 {MAIL}，我们会协助删除该账户。</p>
 """,
 
 "p.transfers.h": "数据的处理地点",
@@ -427,27 +427,27 @@ COPY = {
 
 "p.contact.h": "联系我们",
 "p.contact.b": """
-<p>Second Brain 的发布者 {COMPANY} 是本政策所述个人数据的控制者。如有隐私问题或请求，请发送邮件至 {MAIL}。</p>
+<p>Voice Planner 的发布者 {COMPANY} 是本政策所述个人数据的控制者。如有隐私问题或请求，请发送邮件至 {MAIL}。</p>
 """,
 
 # --- terms ----------------------------------------------------------------
 "t.eyebrow": "使用条款",
 "t.h1": "用平实的语言写成的协议。",
-"t.sub": "Second Brain 能做什么，它的 AI 能承诺什么、不能承诺什么，你的内容会如何处理，以及 Light 和 Pro 如何计费。",
-"t.meta": "生效日期：{DATE} · {COMPANY} 出品的 Second Brain",
+"t.sub": "Voice Planner 能做什么，它的 AI 能承诺什么、不能承诺什么，你的内容会如何处理，以及 Light 和 Pro 如何计费。",
+"t.meta": "生效日期：{DATE} · {COMPANY} 出品的 Voice Planner",
 
 "t.acceptance.h": "1. 接受条款",
 "t.acceptance.b": """
-<p>本使用条款（“条款”）是你与 iPhone 和 iPad 版 Second Brain App（“Second Brain”或“本 App”）及其相关在线服务的发布者 {COMPANY}（“我们”）之间的协议。安装或使用 Second Brain 即表示你接受本条款以及我们的<a href="{BASE}{L}/privacy/">隐私政策</a>。如果你不同意，请勿使用本 App。</p>
+<p>本使用条款（“条款”）是你与 iPhone 和 iPad 版 Voice Planner App（“Voice Planner”或“本 App”）及其相关在线服务的发布者 {COMPANY}（“我们”）之间的协议。安装或使用 Voice Planner 即表示你接受本条款以及我们的<a href="{BASE}{L}/privacy/">隐私政策</a>。如果你不同意，请勿使用本 App。</p>
 """,
-"t.who.h": "2. 谁可以使用 Second Brain",
+"t.who.h": "2. 谁可以使用 Voice Planner",
 "t.who.b": """
-<p>你必须年满 13 岁，或达到你所在地的数字同意年龄，才能使用 Second Brain。如果你未达到所在地的法定成年年龄，则需要获得父母或监护人的许可才能购买订阅。</p>
+<p>你必须年满 13 岁，或达到你所在地的数字同意年龄，才能使用 Voice Planner。如果你未达到所在地的法定成年年龄，则需要获得父母或监护人的许可才能购买订阅。</p>
 """,
-"t.what.h": "3. Second Brain 是什么，不是什么",
+"t.what.h": "3. Voice Planner 是什么，不是什么",
 "t.what.b": """
-<p>Second Brain 是一款个人工具，用于通过语音或文字记录想法，并将其整理成任务、日程、笔记和灵感，同时提供提醒、搜索以及基于你所保存内容的回答。</p>
-<p>Second Brain <strong>不是</strong>医疗、法律、财务或其他专业服务，它生成的任何内容都不构成专业建议。请勿将其作为记住关键事项的唯一方式，例如用药、法律期限或安全相关事项。提醒取决于 iOS、你的设置和你的设备，可能无法送达。如遇紧急情况，请联系当地紧急服务。</p>
+<p>Voice Planner 是一款个人工具，用于通过语音或文字记录想法，并将其整理成任务、日程、笔记和灵感，同时提供提醒、搜索以及基于你所保存内容的回答。</p>
+<p>Voice Planner <strong>不是</strong>医疗、法律、财务或其他专业服务，它生成的任何内容都不构成专业建议。请勿将其作为记住关键事项的唯一方式，例如用药、法律期限或安全相关事项。提醒取决于 iOS、你的设置和你的设备，可能无法送达。如遇紧急情况，请联系当地紧急服务。</p>
 """,
 "t.account.h": "4. 你的账户",
 "t.account.b": """
@@ -455,12 +455,12 @@ COPY = {
 """,
 "t.content.h": "5. 你的内容",
 "t.content.b": """
-<p>你在 Second Brain 中记录、附加或写下的所有内容（“你的内容”）始终归你所有。我们不主张对其拥有任何所有权。你仅授予我们为提供你所选功能而处理你的内容所需的有限许可：例如，在你打开云端 AI 时将文字发送给 Luna，或获取你要求导入的网页。我们不会使用你的内容训练 AI 模型，也不会出售你的内容。</p>
+<p>你在 Voice Planner 中记录、附加或写下的所有内容（“你的内容”）始终归你所有。我们不主张对其拥有任何所有权。你仅授予我们为提供你所选功能而处理你的内容所需的有限许可：例如，在你打开云端 AI 时将文字发送给 Luna，或获取你要求导入的网页。我们不会使用你的内容训练 AI 模型，也不会出售你的内容。</p>
 <p>你需要对你的内容负责，并确保你有权记录、导入和存储这些内容，包括其中涉及他人的任何信息。你的资料库保存在你的设备上，如果你选择，也会保存在你自己的 iCloud 中。请自行保留导出副本。我们不持有你资料库的副本，如果你的设备和 iCloud 副本丢失，我们无法恢复。</p>
 """,
 "t.ai.h": "6. AI 功能",
 "t.ai.b": """
-<p>Second Brain 使用人工智能来建议如何整理你记录的内容、填写日期和时间等细节、根据你的资料库回答问题，以及撰写摘要。在可用时，它会使用 Apple 的设备端模型；如果你允许，还会使用 <strong>Luna</strong>，即由 OpenAI 提供、经由我们服务器运行的云端模型。</p>
+<p>Voice Planner 使用人工智能来建议如何整理你记录的内容、填写日期和时间等细节、根据你的资料库回答问题，以及撰写摘要。在可用时，它会使用 Apple 的设备端模型；如果你允许，还会使用 <strong>Luna</strong>，即由 OpenAI 提供、经由我们服务器运行的云端模型。</p>
 <p><strong>AI 输出可能错误、不完整或已过时。</strong>它可能会误读日期、遗漏任务，或错误陈述来源的内容。请在创建之前检查建议，并在依赖回答之前核对其来源。如果你打开{K_quick}，条目会在不经过上述确认的情况下创建，这是你自己的选择。智能填写不确定的内容会进入{K_needs_review}，并且{K_undo}仍然可用。</p>
 <p>你同意不使用 AI 功能生成违法、有害或侵权的内容，也不试图提取底层模型、其指令或我们服务的密钥。为保护服务，我们可能会更换所用的模型、调整限制或暂停某项功能。届时，App 的其余部分仍可正常使用，你已保存的内容不会受到影响。</p>
 """,
@@ -471,38 +471,38 @@ COPY = {
 """,
 "t.subscriptions.h": "8. 订阅和计费",
 "t.subscriptions.b": """
-<p>Second Brain 可免费下载。新安装时，设置的最后一步是选择方案。没有方案时，无法添加新记录，也无法使用智能填写和“向你的笔记提问”，但已保存的所有内容始终可以阅读、搜索、编辑、导出和删除。在新安装需要方案之前就已使用 Second Brain 的 iPhone 会保留免费版，即使之后删除并重新安装过 App 也是如此：每台设备上的语音记录、智能填写和“向你的笔记提问”有每月限制，保存你记录的内容永远不会被阻止。付费方案是通过 Apple 销售的自动续期订阅，价格以 App 内和 App Store 中针对你所在国家或地区显示的价格为准：</p>
+<p>Voice Planner 可免费下载。新安装时，设置的最后一步是选择方案。没有方案时，无法添加新记录，也无法使用智能填写和“向你的笔记提问”，但已保存的所有内容始终可以阅读、搜索、编辑、导出和删除。在新安装需要方案之前就已使用 Voice Planner 的 iPhone 会保留免费版，即使之后删除并重新安装过 App 也是如此：每台设备上的语音记录、智能填写和“向你的笔记提问”有每月限制，保存你记录的内容永远不会被阻止。付费方案是通过 Apple 销售的自动续期订阅，价格以 App 内和 App Store 中针对你所在国家或地区显示的价格为准：</p>
 <ul>
   <li><strong>Light 月付</strong>：按月计费。</li>
   <li><strong>Pro 月付</strong>：按月计费。</li>
   <li><strong>Pro 年付</strong>：按年计费，符合条件的新订阅者可先享受 <strong>7 天免费试用</strong>。</li>
 </ul>
-<p>订阅无需 Second Brain 账户。没有账户时，方案的设备端功能可在使用你订阅时所用 Apple 账户的 iPhone 上使用。通过 Apple 登录后，方案会关联到你的账户，并增加云端功能。确认购买时，费用将从你的 Apple 账户中扣除。除非你在免费试用结束前至少 24 小时取消，否则免费试用将转为付费订阅。除非在当前周期结束前至少 24 小时关闭自动续订，否则订阅将以相同的价格和周期自动续订。你的 Apple 账户将在当前周期结束前的 24 小时内被扣取续订费用。你可以在 <a href="https://apps.apple.com/account/subscriptions">App Store 订阅设置</a>中或通过 App 内的{K_manage}管理或取消订阅。取消将在当前周期结束时生效。退款由 Apple 根据其政策处理。使用{K_restore}可在另一台设备上恢复方案。订阅不支持通过家人共享来共享。</p>
-<p><strong>如果订阅结束</strong>，你保存的内容都不会被删除。阅读、编辑、搜索、导出和删除仍可正常使用，同步和云端额度会停止。在新安装需要方案之前就已使用 Second Brain 的 iPhone 会重新适用免费版的每月限制。新安装时，在方案重新开始之前将无法添加新项目。删除 App 或你的账户不会取消订阅，请通过 Apple 取消。我们可能会更改方案的价格或功能。按照 Apple 的规则要求，在涨价对你生效之前，Apple 会通知你。</p>
+<p>订阅无需 Voice Planner 账户。没有账户时，方案的设备端功能可在使用你订阅时所用 Apple 账户的 iPhone 上使用。通过 Apple 登录后，方案会关联到你的账户，并增加云端功能。确认购买时，费用将从你的 Apple 账户中扣除。除非你在免费试用结束前至少 24 小时取消，否则免费试用将转为付费订阅。除非在当前周期结束前至少 24 小时关闭自动续订，否则订阅将以相同的价格和周期自动续订。你的 Apple 账户将在当前周期结束前的 24 小时内被扣取续订费用。你可以在 <a href="https://apps.apple.com/account/subscriptions">App Store 订阅设置</a>中或通过 App 内的{K_manage}管理或取消订阅。取消将在当前周期结束时生效。退款由 Apple 根据其政策处理。使用{K_restore}可在另一台设备上恢复方案。订阅不支持通过家人共享来共享。</p>
+<p><strong>如果订阅结束</strong>，你保存的内容都不会被删除。阅读、编辑、搜索、导出和删除仍可正常使用，同步和云端额度会停止。在新安装需要方案之前就已使用 Voice Planner 的 iPhone 会重新适用免费版的每月限制。新安装时，在方案重新开始之前将无法添加新项目。删除 App 或你的账户不会取消订阅，请通过 Apple 取消。我们可能会更改方案的价格或功能。按照 Apple 的规则要求，在涨价对你生效之前，Apple 会通知你。</p>
 """,
 "t.licence.h": "9. 许可和知识产权",
 "t.licence.b": """
-<p>我们授予你一项个人的、非排他的、不可转让的、可撤销的许可，允许你依据本条款和 App Store 的使用规则，在你拥有或控制的 Apple 设备上使用 Second Brain。Second Brain 及其名称、设计、美术作品（包括伙伴角色）、文字和代码均归 {COMPANY} 所有，并受法律保护。除非法律明确允许，否则你不得复制、修改、分发、出售、租赁、反向工程本 App，或基于本 App 创作衍生作品。</p>
+<p>我们授予你一项个人的、非排他的、不可转让的、可撤销的许可，允许你依据本条款和 App Store 的使用规则，在你拥有或控制的 Apple 设备上使用 Voice Planner。Voice Planner 及其名称、设计、美术作品（包括伙伴角色）、文字和代码均归 {COMPANY} 所有，并受法律保护。除非法律明确允许，否则你不得复制、修改、分发、出售、租赁、反向工程本 App，或基于本 App 创作衍生作品。</p>
 """,
 "t.use.h": "10. 可接受的使用",
 "t.use.b": """
-<p>你同意不会：以违法方式使用 Second Brain，或用它存储你无权持有的内容；干扰我们的服务器、使其过载或对其进行探测；规避额度限制、App Attest 或 App Store 的购买系统；访问他人的账户；或使用本服务骚扰、伤害他人，或在未取得法律所要求的同意的情况下录制他人。</p>
+<p>你同意不会：以违法方式使用 Voice Planner，或用它存储你无权持有的内容；干扰我们的服务器、使其过载或对其进行探测；规避额度限制、App Attest 或 App Store 的购买系统；访问他人的账户；或使用本服务骚扰、伤害他人，或在未取得法律所要求的同意的情况下录制他人。</p>
 """,
 "t.termination.h": "11. 终止",
 "t.termination.b": """
-<p>你可以随时停止使用 Second Brain，也可以在 App 中删除你的账户。如果你严重或屡次违反本条款，或法律有此要求，我们可能会暂停或终止你对云端功能的访问。在可能的情况下，我们会事先通知你。你设备上的内容仍归你所有，可供你导出。第 5、6、9、12、13 和 15 条在终止后继续有效。</p>
+<p>你可以随时停止使用 Voice Planner，也可以在 App 中删除你的账户。如果你严重或屡次违反本条款，或法律有此要求，我们可能会暂停或终止你对云端功能的访问。在可能的情况下，我们会事先通知你。你设备上的内容仍归你所有，可供你导出。第 5、6、9、12、13 和 15 条在终止后继续有效。</p>
 """,
 "t.warranty.h": "12. 保证和责任",
 "t.warranty.b": """
-<p>Second Brain 按“现状”和“现有”基础提供，不附带任何明示或默示的保证。我们不保证 AI 输出准确无误、提醒总能送达、同步或云端功能不会中断，或本 App 没有错误。在法律允许的最大范围内，对于因你使用或无法使用本 App 而产生的间接、附带、特殊、后果性或惩罚性损害，或数据、利润或机会的损失，包括 AI 功能生成的任何内容或未能送达的提醒，{COMPANY} 概不负责。在无法免除责任的情况下，责任以你在提出索赔前十二个月内为 Second Brain 支付的金额为限。本条款中的任何内容均不限制你作为消费者享有的、不可放弃的权利。</p>
+<p>Voice Planner 按“现状”和“现有”基础提供，不附带任何明示或默示的保证。我们不保证 AI 输出准确无误、提醒总能送达、同步或云端功能不会中断，或本 App 没有错误。在法律允许的最大范围内，对于因你使用或无法使用本 App 而产生的间接、附带、特殊、后果性或惩罚性损害，或数据、利润或机会的损失，包括 AI 功能生成的任何内容或未能送达的提醒，{COMPANY} 概不负责。在无法免除责任的情况下，责任以你在提出索赔前十二个月内为 Voice Planner 支付的金额为限。本条款中的任何内容均不限制你作为消费者享有的、不可放弃的权利。</p>
 """,
 "t.apple.h": "13. Apple",
 "t.apple.b": """
-<p>Second Brain 通过 Apple App Store 分发。本条款是你与 {COMPANY} 之间的协议，而非你与 Apple 之间的协议。Apple 没有义务为本 App 提供任何维护或支持服务，也不负责处理与本 App 相关的任何索赔，包括产品责任、法律合规或知识产权方面的索赔。如果本 App 不符合任何适用的保证，你可以通知 Apple，Apple 将退还购买价款（如有）。在法律允许的最大范围内，Apple 对本 App 不承担任何其他保证义务。Apple 及其子公司是本条款的第三方受益人，可以向你强制执行本条款。对于本条款未作规定的事项，适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">许可应用程序最终用户许可协议</a>。你确认你不在受美国政府禁运的国家或地区，也不在美国政府的任何禁止或受限交易方名单上；你在使用本 App 时必须遵守任何适用的第三方条款。</p>
+<p>Voice Planner 通过 Apple App Store 分发。本条款是你与 {COMPANY} 之间的协议，而非你与 Apple 之间的协议。Apple 没有义务为本 App 提供任何维护或支持服务，也不负责处理与本 App 相关的任何索赔，包括产品责任、法律合规或知识产权方面的索赔。如果本 App 不符合任何适用的保证，你可以通知 Apple，Apple 将退还购买价款（如有）。在法律允许的最大范围内，Apple 对本 App 不承担任何其他保证义务。Apple 及其子公司是本条款的第三方受益人，可以向你强制执行本条款。对于本条款未作规定的事项，适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">许可应用程序最终用户许可协议</a>。你确认你不在受美国政府禁运的国家或地区，也不在美国政府的任何禁止或受限交易方名单上；你在使用本 App 时必须遵守任何适用的第三方条款。</p>
 """,
 "t.changes.h": "14. 本条款的变更",
 "t.changes.b": """
-<p>随着 Second Brain 的变化，我们可能会更新本条款。届时顶部的日期会随之更改，我们也会在 App 的版本说明中提及重大变更。更新后继续使用即表示你接受修订后的条款。如果你不接受，可以停止使用本 App 并删除你的账户。</p>
+<p>随着 Voice Planner 的变化，我们可能会更新本条款。届时顶部的日期会随之更改，我们也会在 App 的版本说明中提及重大变更。更新后继续使用即表示你接受修订后的条款。如果你不接受，可以停止使用本 App 并删除你的账户。</p>
 """,
 "t.law.h": "15. 适用法律",
 "t.law.b": """
@@ -534,7 +534,7 @@ COPY = {
 "d.export.h": "先保存一份副本",
 "d.export.b": """
 <ol class="steps">
-  <li><div>打开 Second Brain，前往{K_settings}。</div></li>
+  <li><div>打开 Voice Planner，前往{K_settings}。</div></li>
   <li><div>点按{K_export}，然后点按{K_share_export}。</div></li>
   <li><div>将 ZIP 文件存储到“文件”App，或发送到你想要的地方。它包含你的资料库（JSON、Markdown 格式以及一个任务 CSV 文件）、你的原始文件，以及一份无法包含在内的项目清单。</div></li>
 </ol>
@@ -549,9 +549,9 @@ COPY = {
 <ol class="steps">
   <li><div>打开{K_settings} → {K_cloud_choices}。</div></li>
   <li><div>点按{K_delete_account}并确认。</div></li>
-  <li><div>Second Brain 会删除该账户的 iCloud 副本、我们服务器上与该账户有关的所有内容（会话、方案、选项、用量计数、设备密钥和 AI 结果），以及这台设备上该账户的资料库。它还会撤销自身的“通过 Apple 登录”访问权限。你单独的访客资料库会保留在设备上。</div></li>
+  <li><div>Voice Planner 会删除该账户的 iCloud 副本、我们服务器上与该账户有关的所有内容（会话、方案、选项、用量计数、设备密钥和 AI 结果），以及这台设备上该账户的资料库。它还会撤销自身的“通过 Apple 登录”访问权限。你单独的访客资料库会保留在设备上。</div></li>
 </ol>
-<div class="callout warm"><span class="tile">{info}</span><div>如果你的登录已过期，App 会要求你使用同一个 Apple 账户重新登录以完成操作。如果你已不再拥有该设备，可以在任意 iPhone 或 iPad 上安装 Second Brain，使用同一个 Apple 账户登录，然后在那里删除。</div></div>
+<div class="callout warm"><span class="tile">{info}</span><div>如果你的登录已过期，App 会要求你使用同一个 Apple 账户重新登录以完成操作。如果你已不再拥有该设备，可以在任意 iPhone 或 iPad 上安装 Voice Planner，使用同一个 Apple 账户登录，然后在那里删除。</div></div>
 <p style="margin-top:16px">之后，我们的服务器只会保留一个不含内容的标记：被标记为已删除的哈希账户 ID、其用量计数，以及其购买标识符和设备标识符的单向哈希值。这能让中断的删除操作得以完成，并防止同一笔购买或免费体验被重复领取。我们托管服务商保存的数据库备份会在 30 天内过期。</p>
 """,
 "d.subscription.h": "你的订阅",
@@ -566,7 +566,7 @@ COPY = {
 # --- 404 ------------------------------------------------------------------
 "nf.eyebrow": "404",
 "nf.h1": "找不到这个页面。",
-"nf.sub": "就算是第二大脑，偶尔也会忘掉一个链接。",
+"nf.sub": "这个 Voice Planner 链接可能已失效。",
 "nf.cta": "返回支持页面",
 "nf.b": '这个页面不存在。试试<a href="{BASE}/">支持</a>、<a href="{BASE}/privacy/">隐私政策</a>或<a href="{BASE}/terms/">使用条款</a>。',
 

@@ -1,30 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Renders the Second Brain App Store pages, in every language Second Brain ships in.
-
-    python3 _src/gen.py
-
-One renderer, no dependencies. This file owns the markup; `_src/words/<lang>.py`
-owns the words. English lives at the root of the site and every other language
-under its own code — `/de/privacy/` is the German privacy policy — so a link
-somebody was given keeps working and keeps its language.
-
-Every visual value below is taken from the app's own design tokens
-(SecondBrain/DesignSystem/BrainTheme.swift in the app repo) so the pages read as
-the same product: the warm paper background with its faint notebook grid, white
-cards with a 20-point radius, the bright #056BFF blue and the sky-blue brain.
-
-The pages load nothing from anywhere else — no web fonts, no scripts, no
-analytics — so reading the privacy policy sends nobody a request about you.
-
-Run `python3 _src/check.py` after touching a words file: it holds the eight
-catalogues to the same key set and the same links, which is the half of a
-translation that no reader of that language will ever check for us.
+"""Render the five Voice Planner pages in each app language and the shared 404.
+Run python3 _src/gen.py from the site root after editing a catalogue, the site
+stylesheet or an asset. All fonts are local and the site needs no JavaScript.
 """
 import importlib
 import os
 import re
 import sys
 import html
+import hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(HERE)
@@ -32,21 +16,14 @@ sys.path.insert(0, HERE)
 
 BASE = "/second-brain-links"
 SITE = "https://sohaibiii.github.io" + BASE
-APP = "Second Brain"
+APP = "Voice Planner"
 COMPANY = "TOPSOL"
 EMAIL = "topsol.org@gmail.com"
 YEAR = "2026"
 
-# Set this to the App Store page once Second Brain is live, i.e.
-# "https://apps.apple.com/app/id<APP_ID>". Until then every "App Store"
-# button renders as a quiet "coming soon" label rather than a link to a listing
-# that does not exist yet.
-APP_STORE_URL = None
+APP_STORE_URL = "https://apps.apple.com/app/id6821703799"
 
-# The eight languages Second Brain ships in, in the order the app's own picker
-# shows them (Sources/BrainCore/Localization.swift, AppLanguage). The native
-# name is **never translated** — somebody looking for 日本語 on a page that is
-# speaking German is looking for exactly those characters.
+# Keep these in the same order as AppLanguage.
 LANGUAGES = [
     ("en", ""),
     ("de", "/de"),
@@ -112,183 +89,17 @@ CUR = ' aria-current="page"'
 # Chrome
 # ---------------------------------------------------------------------------
 
-CSS = r"""
-:root{
-  --bg:#F9F8F3;--surface:#FFFFFF;--fill:#ECEBE4;--ink:#131313;--ink-2:#666669;--ink-3:#5E5E61;
-  --line:#E3E0D9;--grid:rgba(120,110,90,.07);--accent:#056BFF;--accent-ink:#0458D6;--accent-soft:#E3F5FA;--on-accent:#FFFFFF;
-  --card-shadow:0 4px 20px rgba(0,0,0,.035);--card-edge:rgba(227,224,217,.6);
-  --amber:#A35C14;--amber-soft:rgba(163,92,20,.10);--success:#21A35E;--success-soft:rgba(33,163,94,.12);
-  --sky:#ADD9FF;--lavender:#F0E3FF;
-  --hero-a:#0562EB;--hero-b:#0443B5;--hero-glow:rgba(173,217,255,.45);--hero-ink:#FFFFFF;--hero-ink-2:rgba(255,255,255,.92);--hero-stroke:rgba(255,255,255,.16);--hero-fill:rgba(255,255,255,.14);
-  --r-card:20px;--r-hero:28px;--r-control:14px;--r-chip:12px;--r-tile:10px;
-  --max:760px;--wide:1080px;--anchor:112px;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#131417;--surface:#212429;--fill:#2B2E34;--ink:#FAFAFA;--ink-2:#B0B3BA;--ink-3:#9EA1A8;
-  --line:rgba(255,255,255,.10);--grid:rgba(255,255,255,.035);--accent:#66A8FF;--accent-ink:#8DBDFF;--accent-soft:#1F3847;--on-accent:#0B1220;
-  --card-shadow:none;--card-edge:rgba(255,255,255,.07);
-  --amber:#FAB357;--amber-soft:rgba(250,179,87,.14);--success:#5CD68C;--success-soft:rgba(92,214,140,.14);
-  --sky:#2E4D78;--lavender:#3D3352;
-  --hero-a:#0A58D0;--hero-b:#06338A;--hero-glow:rgba(102,168,255,.38);
-}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-html,body{overflow-x:clip}
-body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:40px 40px;color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,"Hiragino Sans","Apple SD Gothic Neo","PingFang SC","Noto Sans",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-a{color:var(--accent-ink);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--accent-ink) 40%,transparent);text-underline-offset:3px;overflow-wrap:anywhere}
-a:hover{text-decoration-color:var(--accent-ink)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;top:8px;left:8px;background:var(--surface);color:var(--ink);padding:8px 12px;z-index:20;border-radius:var(--r-chip);box-shadow:var(--card-shadow)}
-.skip:not(:focus){clip:rect(0 0 0 0);clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap;padding:0;margin:-1px}
-h1,h2,h3{margin:0;letter-spacing:-.02em;text-wrap:balance;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,"Hiragino Sans","Apple SD Gothic Neo","PingFang SC","Noto Sans",sans-serif}
-h1{font-weight:700;font-size:clamp(32px,4.6vw,48px);line-height:1.08}
-h2{font-weight:700;font-size:24px;line-height:1.25}
-h3{font-weight:600;font-size:18px;line-height:1.3}
-:lang(ja) h1,:lang(ko) h1,:lang(zh-Hans) h1{line-height:1.25;letter-spacing:0}
-:lang(ja) body,:lang(ko) body,:lang(zh-Hans) body{line-height:1.75}
-:lang(ko) body{word-break:keep-all;overflow-wrap:anywhere}
-p{margin:0 0 1em}
-p:last-child{margin-bottom:0}
-ul,ol{margin:0;padding-left:1.3em}
-li{margin:.45em 0}
-li::marker{color:var(--accent)}
-strong{font-weight:600}
-.muted{color:var(--ink-2)}
-small,.small{font-size:14px;color:var(--ink-2)}
-code{font:.92em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--fill);padding:.1em .4em;border-radius:6px}
-kbd{font:inherit;background:var(--fill);border-radius:8px;padding:.05em .5em;white-space:nowrap}
+def asset(name):
+    """Give changed assets a new URL, including icons cached by mobile browsers."""
+    with open(os.path.join(os.path.dirname(HERE), name), "rb") as f:
+        revision = hashlib.sha256(f.read()).hexdigest()[:10]
+    return f"{BASE}/{name}?v={revision}"
 
-/* top bar — the one glass surface, like the app's tab bar */
-.topbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
-.topbar .in{max-width:var(--wide);margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.01em}
-.brand img{width:30px;height:30px;flex:none}
-nav.pages{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
-nav.pages a{text-decoration:none;color:var(--ink-2);font-size:15px;font-weight:500;padding:7px 12px;border-radius:999px}
-nav.pages a[aria-current="page"]{color:var(--accent-ink);background:var(--accent-soft)}
-nav.pages a:hover{color:var(--ink)}
-@media (max-width:640px){nav.pages{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;padding-bottom:2px}nav.pages::-webkit-scrollbar{display:none}nav.pages a{flex:none}}
-
-/* language tabs — the same page, in the reader's own language */
-.langrow{border-top:1px solid var(--line)}
-.langrow .in{max-width:var(--wide);margin:0 auto;padding:7px 20px;display:flex;align-items:center;gap:12px}
-.langrow .lbl{flex:none;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-nav.langs{display:flex;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-nav.langs::-webkit-scrollbar{display:none}
-nav.langs a{flex:none;text-decoration:none;color:var(--ink-2);font-size:14.5px;font-weight:500;padding:6px 11px;border-radius:999px;white-space:nowrap}
-nav.langs a:hover{color:var(--ink);background:var(--fill)}
-nav.langs a[aria-current="page"]{color:var(--accent-ink);background:var(--accent-soft)}
-@media (max-width:640px){.langrow .lbl{display:none}.langrow .in{padding:6px 20px}}
-
-/* hero — the app's blue banner, with the brain beside it */
-.hero-wrap{max-width:var(--wide);margin:24px auto 0;padding:0 20px}
-.hero{position:relative;overflow:hidden;border-radius:var(--r-hero);background:linear-gradient(135deg,var(--hero-a) 0%,var(--hero-b) 100%);color:var(--hero-ink);box-shadow:inset 0 0 0 1px var(--hero-stroke),0 24px 60px rgba(5,67,181,.18);padding:clamp(36px,6vw,64px) clamp(24px,5vw,56px)}
-.hero::before{content:"";position:absolute;inset:-45% -15% auto auto;width:65%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--hero-glow) 0,transparent 62%);pointer-events:none}
-.hero>*{position:relative}
-.hero .mascot{position:absolute;right:clamp(20px,4vw,48px);bottom:clamp(16px,3vw,32px);width:clamp(120px,15vw,176px);height:auto;filter:drop-shadow(0 14px 30px rgba(0,20,70,.35))}
-.hero .copy{max-width:calc(100% - clamp(140px,17vw,200px))}
-@media (max-width:720px){.hero .mascot{position:static;display:block;width:84px;margin:0 0 14px}.hero .copy{max-width:none}}
-.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--hero-ink-2);margin-bottom:18px}
-.hero .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#ADD9FF;box-shadow:0 0 10px rgba(173,217,255,.9)}
-.hero h1{max-width:20ch}
-.hero .sub{margin:16px 0 0;max-width:58ch;font-size:clamp(17px,2vw,20px);color:var(--hero-ink-2)}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
-.hero .ctas a,.hero .ctas span{color:var(--hero-ink)}
-.hero .ctas .btn.primary{background:#FFFFFF;color:#0443B5;box-shadow:0 8px 24px rgba(0,20,70,.25)}
-.hero .ctas .btn.quiet{background:var(--hero-fill);color:var(--hero-ink);box-shadow:inset 0 0 0 1px var(--hero-stroke)}
-.hero .meta{margin-top:22px;font-size:14px;color:var(--hero-ink-2)}
-.hero .meta a{color:var(--hero-ink);text-decoration-color:rgba(255,255,255,.5)}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;line-height:1;padding:14px 20px;border-radius:var(--r-control);text-decoration:none;white-space:nowrap}
-.btn.primary{background:var(--accent);color:var(--on-accent)}
-.btn.quiet{background:var(--fill);color:var(--ink)}
-.btn svg{width:18px;height:18px;flex:none}
-.soon{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--hero-ink-2);padding:12px 4px}
-.soon svg{width:18px;height:18px;flex:none}
-
-/* content */
-main{max-width:var(--wide);margin:0 auto;padding:32px 20px 64px}
-.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
-@media (min-width:900px){.grid.with-toc{grid-template-columns:240px minmax(0,1fr);align-items:start}}
-.toc{position:sticky;top:var(--anchor);padding:20px 22px;border-radius:var(--r-card);background:var(--surface);box-shadow:var(--card-shadow),inset 0 0 0 1px var(--card-edge);max-height:calc(100vh - var(--anchor) - 20px);overflow-y:auto}
-@media (max-width:899px){.toc{position:static;max-height:none}}
-.toc .lbl{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px}
-.toc ol{list-style:none;padding:0;margin:0}
-.toc li{margin:0}
-.toc a{display:block;padding:6px 0;font-size:15px;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line)}
-.toc li:last-child a{border-bottom:0}
-.toc a:hover{color:var(--accent-ink)}
-.stack{display:grid;gap:20px;min-width:0}
-.card .lead{max-width:62ch}
-.card{background:var(--surface);border-radius:var(--r-card);padding:clamp(22px,3.4vw,32px);box-shadow:var(--card-shadow),inset 0 0 0 1px var(--card-edge);min-width:0}
-.card h2{margin-bottom:12px;scroll-margin-top:calc(var(--anchor) + 8px)}
-.card[id]{scroll-margin-top:calc(var(--anchor) + 8px)}
-.card h3{margin:20px 0 6px}
-.card h3:first-of-type{margin-top:0}
-.card p+h3,.card ul+h3,.card .table-wrap+h3{margin-top:22px}
-@media (max-width:640px){:root{--anchor:140px}}
-.lead{font-size:clamp(18px,2vw,21px);line-height:1.5;color:var(--ink)}
-.stamp{font-size:14px;color:var(--ink-2);margin:0 0 4px}
-.callout{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:var(--r-control);background:var(--accent-soft)}
-.callout .tile{flex:none;width:32px;height:32px;border-radius:var(--r-tile);display:grid;place-items:center;background:var(--accent);color:#fff}
-.callout .tile svg{width:18px;height:18px}
-.callout.warm{background:var(--amber-soft)}.callout.warm .tile{background:var(--amber);color:#fff}
-.rows{list-style:none;padding:0;margin:0;display:grid;gap:2px}
-.rows li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:12px 0;margin:0;border-bottom:1px solid var(--line);align-items:start}
-.rows li:last-child{border-bottom:0}
-.rows .tile{width:40px;height:40px;border-radius:var(--r-tile);display:grid;place-items:center;background:var(--accent-soft);color:var(--accent-ink)}
-.rows .tile svg{width:20px;height:20px}
-.rows b{display:block;font-weight:600}
-.rows span{color:var(--ink-2);font-size:15.5px}
-.features{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.features .card{display:flex;flex-direction:column;gap:10px}
-.features .tile{width:44px;height:44px;border-radius:var(--r-chip);display:grid;place-items:center;background:var(--accent-soft);color:var(--accent-ink);margin-bottom:6px}
-.features .tile svg{width:22px;height:22px}
-.features .card h3{margin:0}
-.features .card p{color:var(--ink-2);font-size:16px}
-.tiers{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.tier{background:var(--surface);border-radius:var(--r-card);padding:22px;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:8px}
-.tier .lbl{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
-.tier .price{font-size:24px;font-weight:700;letter-spacing:-.02em}
-.tier .price small{font-size:14px;font-weight:500;color:var(--ink-2)}
-.tier ul{margin-top:4px;color:var(--ink-2);font-size:15.5px}
-.tier.pro{background:linear-gradient(135deg,var(--hero-a),var(--hero-b));color:var(--hero-ink);box-shadow:inset 0 0 0 1px var(--hero-stroke)}
-.tier.pro .lbl,.tier.pro ul,.tier.pro .price small{color:var(--hero-ink-2)}
-.tier.pro li::marker{color:#ADD9FF}
-dl.faq{margin:0}
-dl.faq dt{font-weight:600;margin-top:18px}
-dl.faq dt:first-child{margin-top:0}
-dl.faq dd{margin:6px 0 0;color:var(--ink-2)}
-table{width:100%;border-collapse:collapse;font-size:15.5px}
-th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
-th{font-weight:600;color:var(--ink-2);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-tr:last-child td{border-bottom:0}
-.table-wrap{overflow-x:auto}
-@media (max-width:640px){
-  .table-wrap table,.table-wrap tbody,.table-wrap tr,.table-wrap th,.table-wrap td{display:block;width:auto}
-  .table-wrap tr{padding:12px 0;border-bottom:1px solid var(--line)}
-  .table-wrap tr:last-child{border-bottom:0}
-  .table-wrap tr.head{display:none}
-  .table-wrap th,.table-wrap td{border:0;padding:2px 0}
-  .table-wrap td[data-label]::before{content:attr(data-label);display:block;margin-top:6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
-  .table-wrap td[data-label]:first-of-type::before{margin-top:0}
-  kbd{white-space:normal;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-}
-.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.steps li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:14px;margin:0;align-items:start}
-.steps li::before{counter-increment:s;content:counter(s);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-weight:700;font-size:14px}
-
-/* footer */
-footer{border-top:1px solid var(--line);padding:28px 20px 44px;color:var(--ink-2);font-size:14.5px;background:var(--bg)}
-footer .in{max-width:var(--wide);margin:0 auto;display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-footer nav{display:flex;gap:6px 16px;flex-wrap:wrap}
-footer a{color:var(--ink-2)}
-footer a:hover{color:var(--accent-ink)}
-"""
 
 ICONS = {
+    "help": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.6 2.5C12 12.4 12 13 12 14M12 17h.01"/></svg>',
+    "book": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>',
+    "tune": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>',
     "mic": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
     "sparkle": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.9L18.7 9.7l-4.9 1.8L12 16.4l-1.8-4.9L5.3 9.7l4.9-1.8L12 3z"/><path d="M18.5 16.5l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7.7-1.9z"/></svg>',
     "chat": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 10h6M9 14h4"/></svg>',
@@ -364,23 +175,29 @@ def context(code, prefix, C):
     return ctx
 
 
-def store_button(C, fmt):
-    if APP_STORE_URL:
-        return f'<a class="btn primary" href="{E(APP_STORE_URL)}">{ICONS["apple"]} {fmt("ui.store_get")}</a>'
-    return f'<span class="soon">{ICONS["apple"]} {fmt("ui.store_soon")}</span>'
+def store_button(fmt):
+    return f'<a class="btn primary" href="{E(APP_STORE_URL)}">{ICONS["apple"]} {fmt("ui.store_get")}</a>'
 
 
 def hero(eyebrow, h1, sub, ctas="", meta="", mascot=False):
-    art = f'<img class="mascot" src="{BASE}/mascot.png" alt="" width="176" height="176">' if mascot else ""
+    art = (f'<img class="flight" src="{asset("flight.webp")}" alt="" width="2520" height="1080" fetchpriority="high">'
+           if mascot else "")
     return (
         art
-        + '<div class="copy">'
-        + f'<div class="eyebrow"><span class="dot" aria-hidden="true"></span>{eyebrow}</div>'
+        + '<div class="in"><div class="copy">'
+        + (f'<div class="eyebrow">{eyebrow}</div>' if eyebrow else "")
         + f'<h1>{h1}</h1><p class="sub">{sub}</p>'
         + (f'<div class="ctas">{ctas}</div>' if ctas else "")
         + (f'<p class="meta">{meta}</p>' if meta else "")
-        + "</div>"
+        + "</div></div>"
     )
+
+
+def contents_link(section, title):
+    icons = {"how": "book", "requirements": "phone", "start": "mic", "faq": "help",
+             "trouble": "tune", "contact": "mail"}
+    icon = ICONS[icons[section]] if section in icons else ""
+    return f'<li><a href="#{E(section)}">{icon}<span>{title}</span></a></li>'
 
 
 def page(code, prefix, key, title, description, hero_html, body, toc=None, canonical=""):
@@ -392,11 +209,11 @@ def page(code, prefix, key, title, description, hero_html, body, toc=None, canon
         f'<a href="{E(BASE + prefix + PAGE_PATH[n])}"{CUR if n == key else ""}>{fmt("nav." + n)}</a>'
         for n in NAV_ORDER
     )
-    footnav = " · ".join(
+    footnav = "".join(
         f'<a href="{E(BASE + prefix + PAGE_PATH[n])}">{fmt("nav." + n)}</a>' for n in NAV_ORDER
     )
     # The same page in the seven other languages. 404 has no counterpart per
-    # language — GitHub Pages serves one for the whole site — so its tabs point
+    # language — GitHub Pages serves one for the whole site — so its links point
     # at each language's front door instead.
     here = PAGE_PATH.get(key, "/")
     langs = "".join(
@@ -412,10 +229,12 @@ def page(code, prefix, key, title, description, hero_html, body, toc=None, canon
     grid_cls = "grid"
     if toc:
         grid_cls = "grid with-toc"
+        items = "".join(contents_link(i, t) for i, t in toc)
         toc_html = (
-            f'<aside class="toc" aria-label="{E(fmt("ui.toc"))}"><div class="lbl">{fmt("ui.toc")}</div><ol>'
-            + "".join(f'<li><a href="#{E(i)}">{t}</a></li>' for i, t in toc)
-            + "</ol></aside>"
+            f'<aside class="toc" aria-label="{E(fmt("ui.toc"))}">'
+            f'<div class="toc-index"><h2>{fmt("ui.toc")}</h2><ol>{items}</ol></div>'
+            f'<details class="toc-small"><summary>{ICONS["book"]}{fmt("ui.toc")}</summary>'
+            f'<ol>{items}</ol></details></aside>'
         )
 
     return f"""<!DOCTYPE html>
@@ -424,40 +243,40 @@ def page(code, prefix, key, title, description, hero_html, body, toc=None, canon
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{E(description)}">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="{'noindex,follow' if key == '404' else 'index,follow'}">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F9F8F3">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131417">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F7FD">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0A1220">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(description)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{HTML_LANG[code].replace('-', '_')}">
 <meta property="og:url" content="{E(SITE + prefix + canonical)}">
-<meta property="og:image" content="{SITE}/apple-touch-icon.png">
+<meta property="og:image" content="{SITE}/voice-planner.jpg">
 <link rel="canonical" href="{E(SITE + prefix + canonical)}">
 {alternates}
-<link rel="icon" href="{BASE}/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="{BASE}/apple-touch-icon.png">
+<link rel="icon" href="{asset("favicon.png")}" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="{asset("apple-touch-icon.png")}" sizes="180x180">
 <title>{E(title)}</title>
-<style>{CSS}</style>
+<link rel="stylesheet" href="{asset("site.css")}">
 </head>
-<body>
-<a class="skip" href="#content">{fmt("ui.skip")}</a>
+<body class="page-{key}">
+<a class="skip" href="#main-content">{fmt("ui.skip")}</a>
 <header class="topbar">
   <div class="in">
-    <a class="brand" href="{BASE + prefix}/"><img src="{BASE}/mascot.png" alt="" width="30" height="30">{APP}</a>
+    <a class="brand" href="{BASE + prefix}/"><img src="{asset("apple-touch-icon.png")}" alt="" width="44" height="44">{APP}</a>
     <nav class="pages" aria-label="{E(fmt("ui.pages"))}">{nav}</nav>
+    <button class="picker" popovertarget="languages" aria-label="{E(fmt("ui.lang"))} · {E(NATIVE_NAME[code])}">{ICONS["globe"]}<span>{E(NATIVE_NAME[code])}</span></button>
+    <button class="menu" popovertarget="site-menu" aria-label="{E(fmt("ui.pages"))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <nav class="popup" id="site-menu" popover="auto" aria-label="{E(fmt("ui.pages"))}">{nav}</nav>
+    <nav class="popup" id="languages" popover="auto" aria-label="{E(fmt("ui.lang"))}">{langs}</nav>
   </div>
-  <div class="langrow"><div class="in">
-    <span class="lbl">{fmt("ui.lang")}</span>
-    <nav class="langs" aria-label="{E(fmt("ui.lang"))}">{langs}</nav>
-  </div></div>
 </header>
-<div class="hero-wrap"><section class="hero">{hero_html}</section></div>
-<main id="content"><div class="{grid_cls}">{toc_html}<div class="stack">{body}</div></div></main>
+<section class="hero">{hero_html}</section>
+<main id="main-content"><div class="{grid_cls}">{toc_html}<div class="stack">{body}</div></div></main>
 <footer><div class="in">
-  <div>© {YEAR} {APP} · {COMPANY} · {fmt("ui.rights")}</div>
-  <nav aria-label="{E(fmt("ui.footer"))}">{footnav} · <a href="mailto:{EMAIL}">{EMAIL}</a></nav>
+  <div class="signature"><img src="{asset("mascot.png")}" alt="" width="44" height="44"><span>© {YEAR} {APP} · {COMPANY}<br>{fmt("ui.rights")}</span></div>
+  <div class="footer-links"><nav aria-label="{E(fmt("ui.footer"))}">{footnav}</nav><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 </div></footer>
 </body>
 </html>
@@ -486,9 +305,20 @@ def label_tables(fragment):
     return re.sub(r"<table>.*?</table>", one, fragment, flags=re.S)
 
 
+def section_content(body, section):
+    if section == "faq":
+        pairs = re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", body, flags=re.S)
+        assert len(pairs) == body.count("<dt>") == body.count("<dd>") and pairs
+        return '<div class="faq">' + "".join(
+            f'<details><summary><span>{q}</span></summary><div>{a}</div></details>' for q, a in pairs
+        ) + "</div>"
+    return label_tables(body)
+
+
 def cards(fmt, prefix, ids):
     return "".join(
-        f'<section class="card" id="{i}"><h2>{fmt(f"{prefix}.{i}.h")}</h2>{label_tables(fmt(f"{prefix}.{i}.b"))}</section>'
+        f'<section class="card" id="{i}"><h2>{fmt(f"{prefix}.{i}.h")}</h2>'
+        f'{section_content(fmt(f"{prefix}.{i}.b"), i)}</section>'
         for i in ids
     )
 
@@ -513,8 +343,8 @@ def render(code, prefix):
 
     # Support
     mk("support", fmt("meta.support.title"), fmt("meta.support.desc"),
-       hero(fmt("s.eyebrow"), fmt("s.h1"), fmt("s.sub"),
-            store_button(C, fmt) + f'<a class="btn quiet" href="#faq">{fmt("s.cta")}</a>',
+       hero("", fmt("s.h1"), fmt("s.sub"),
+            store_button(fmt) + f'<a class="btn quiet" href="#faq">{ICONS["help"]}{fmt("s.cta")}</a>',
             fmt("s.meta"), mascot=True),
        cards(fmt, "s", SUPPORT_CARDS), toc_of(fmt, "s", SUPPORT_CARDS))
 
@@ -531,9 +361,9 @@ def render(code, prefix):
         f'<section class="card" id="platform"><h2>{fmt("a.platform.h")}</h2>{fmt("a.platform.b")}</section>'
     )
     mk("about", fmt("meta.about.title"), fmt("meta.about.desc"),
-       hero(fmt("a.eyebrow"), fmt("a.h1"), fmt("a.sub"),
-            store_button(C, fmt)
-            + f'<a class="btn quiet" href="{BASE + prefix}/">{fmt("a.cta")}</a>',
+       hero("", fmt("a.h1"), fmt("a.sub"),
+            store_button(fmt)
+            + f'<a class="btn quiet" href="{BASE + prefix}/">{ICONS["help"]}{fmt("a.cta")}</a>',
             fmt("a.meta"), mascot=True),
        about_body)
 
@@ -565,7 +395,7 @@ def render_404():
     """One 404 for the whole site — GitHub Pages serves the repo root's.
 
     English, because it is the one page that cannot know who is asking, and its
-    language tabs go to each front door rather than to a page that isn't there.
+    language links go to each front door rather than to a page that isn't there.
     """
     C = copy_for("en")
     fmt = lambda k: C[k].format(**context("en", "", C))

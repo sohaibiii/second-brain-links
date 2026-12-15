@@ -16,8 +16,7 @@ shape and leaves the prose to the translator:
     an invented one is a crash and a dropped one is a missing link;
   * the same link targets, in the same number;
   * balanced tags, because one unclosed <p> takes the rest of the page with it;
-  * "Second Brain" written as the app writes it, in every language — it is a
-    name, not two words to translate.
+  * the Voice Planner name across all languages.
 
 Exits non-zero on any of those. Values that are identical to English are only
 listed, not failed: "Pro" is "Pro" in all of them.
@@ -42,7 +41,8 @@ PLACEHOLDER = re.compile(r"\{([A-Za-z_][A-Za-z0-9_\-]*)\}")
 HREF = re.compile(r'href="([^"]*)"')
 TAG = re.compile(r"<(/?)([a-z0-9]+)(?=[\s/>])")
 VOID = {"br", "img", "input", "hr", "meta", "link", "path", "circle", "rect", "stop", "svg", "use"}
-MISSPELLED = ("SecondBrain", "Second brain", "second Brain", "Secondbrain")
+MISSPELLED = ("Second Brain", "SecondBrain", "Second brain", "VoicePlanner",
+              "Voice planner", "Voice Planner: Voice Planner")
 
 
 def shape(value):

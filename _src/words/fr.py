@@ -61,30 +61,30 @@ COPY = {
 "k.undo": "Annuler",
 "k.widgets": "Afficher les titres dans les widgets",
 
-"meta.support.title": "Second Brain: Voice Planner — Assistance",
-"meta.support.desc": "Assistance officielle de Second Brain : fonctionnement de la capture, du Remplissage intelligent et d’« Interrogez vos notes », ce dont l’app a besoin, réponses aux questions fréquentes et comment nous contacter.",
-"meta.about.title": "Second Brain: Voice Planner — Tâches et notes avec IA privée",
-"meta.about.desc": "Second Brain transforme ce que vous dites ou tapez en tâches, événements, notes et idées, conserve votre original et répond à vos questions à partir de ce que vous avez enregistré, avec l’IA sur l’appareil en priorité.",
-"meta.privacy.title": "Politique de confidentialité — Second Brain: Voice Planner",
-"meta.privacy.desc": "Ce que Second Brain garde sur votre appareil, ce qui va dans iCloud, ce que conserve notre serveur, et quand exactement vos mots sont envoyés à l’IA cloud.",
-"meta.terms.title": "Conditions d’utilisation — Second Brain: Voice Planner",
-"meta.terms.desc": "Conditions d’utilisation (CLUF) de Second Brain : votre contenu, les fonctionnalités d’IA, les quotas cloud et la facturation des abonnements Light et Pro.",
-"meta.data.title": "Supprimer vos données — Second Brain: Voice Planner",
-"meta.data.desc": "Comment exporter votre bibliothèque, la supprimer de cet appareil, et supprimer votre compte Second Brain ainsi que tout ce qu’il contient dans iCloud et sur notre serveur.",
-"meta.nf.title": "Page introuvable — Second Brain: Voice Planner",
+"meta.support.title": "Voice Planner — Assistance",
+"meta.support.desc": "Assistance officielle de Voice Planner : fonctionnement de la capture, du Remplissage intelligent et d’« Interrogez vos notes », ce dont l’app a besoin, réponses aux questions fréquentes et comment nous contacter.",
+"meta.about.title": "Voice Planner — Tâches et notes avec IA privée",
+"meta.about.desc": "Voice Planner transforme ce que vous dites ou tapez en tâches, événements, notes et idées, conserve votre original et répond à vos questions à partir de ce que vous avez enregistré, avec l’IA sur l’appareil en priorité.",
+"meta.privacy.title": "Politique de confidentialité — Voice Planner",
+"meta.privacy.desc": "Ce que Voice Planner garde sur votre appareil, ce qui va dans iCloud, ce que conserve notre serveur, et quand exactement vos mots sont envoyés à l’IA cloud.",
+"meta.terms.title": "Conditions d’utilisation — Voice Planner",
+"meta.terms.desc": "Conditions d’utilisation (CLUF) de Voice Planner : votre contenu, les fonctionnalités d’IA, les quotas cloud et la facturation des abonnements Light et Pro.",
+"meta.data.title": "Supprimer vos données — Voice Planner",
+"meta.data.desc": "Comment exporter votre bibliothèque, la supprimer de cet appareil, et supprimer votre compte Voice Planner ainsi que tout ce qu’il contient dans iCloud et sur notre serveur.",
+"meta.nf.title": "Page introuvable — Voice Planner",
 "meta.nf.desc": "Page introuvable.",
 
 # --- support --------------------------------------------------------------
 "s.eyebrow": "Assistance",
-"s.h1": "Aide pour Second Brain",
-"s.sub": "Dites-le ou tapez-le : Second Brain le classe en tâches, événements, notes et idées, conserve votre original et vous permet d’annuler toute modification. Cette page explique comment l’app fonctionne, ce dont elle a besoin et comment nous contacter.",
+"s.h1": "Comment pouvons-nous vous aider ?",
+"s.sub": "Découvrez comment enregistrer des notes vocales, organiser votre journée et gérer votre compte Voice Planner.",
 "s.cta": "Lire la FAQ",
 "s.meta": 'Fonctionne sans compte · IA sur l’appareil en priorité · <a href="{BASE}{L}/privacy/">Politique de confidentialité</a>',
 
-"s.how.h": "Comment fonctionne Second Brain",
+"s.how.h": "Comment fonctionne Voice Planner",
 "s.how.b": """
 <p class="lead">Videz votre tête en quelques secondes, et retrouvez tout au moment où ça compte.</p>
-<p>Touchez le micro et parlez comme vous pensez, ou tapez. Second Brain enregistre d’abord vos mots, exactement tels que vous les avez dits, pour que rien ne se perde. Ensuite, il suggère ce qu’ils contiennent : une tâche avec une échéance, un événement avec une heure, une note ou une idée, rangée dans le bon projet. Vous vérifiez chaque suggestion avant que quoi que ce soit ne soit créé, et chaque modification peut être annulée.</p>
+<p>Touchez le micro et parlez comme vous pensez, ou tapez. Voice Planner enregistre d’abord vos mots, exactement tels que vous les avez dits, pour que rien ne se perde. Ensuite, il suggère ce qu’ils contiennent : une tâche avec une échéance, un événement avec une heure, une note ou une idée, rangée dans le bon projet. Vous vérifiez chaque suggestion avant que quoi que ce soit ne soit créé, et chaque modification peut être annulée.</p>
 <ul class="rows">
   <li><span class="tile">{mic}</span><div><b>Capture</b><span>La capture vocale commence à enregistrer dès son ouverture. Vous pouvez aussi taper, partager du texte, des liens, des photos ou des fichiers depuis d’autres apps, ou les joindre à une capture.</span></div></li>
   <li><span class="tile">{sparkle}</span><div><b>Remplissage intelligent et vérification</b><span>Touchez Terminé et le Remplissage intelligent prépare des tâches, des événements, des notes et des idées avec leurs dates et heures. Chaque champ peut être modifié avant que vous touchiez Créer. Tout ce dont il n’est pas sûr reste surligné, ou va dans {K_needs_review}.</span></div></li>
@@ -111,7 +111,7 @@ COPY = {
 "s.start.h": "Premiers pas",
 "s.start.b": """
 <ol class="steps">
-  <li><div><b>Ouvrez Second Brain.</b> Aucune inscription. Votre bibliothèque vit sur votre appareil dès la première seconde. Lors d’une nouvelle installation, la configuration se termine par le choix d’une formule : Pro annuel commence par un essai gratuit de 7 jours pour les comptes Apple qui ne l’ont pas encore utilisé, et aucun compte n’est nécessaire pour acheter.</div></li>
+  <li><div><b>Ouvrez Voice Planner.</b> Aucune inscription. Votre bibliothèque vit sur votre appareil dès la première seconde. Lors d’une nouvelle installation, la configuration se termine par le choix d’une formule : Pro annuel commence par un essai gratuit de 7 jours pour les comptes Apple qui ne l’ont pas encore utilisé, et aucun compte n’est nécessaire pour acheter.</div></li>
   <li><div><b>Touchez le micro et dites ce qui vous passe par la tête.</b> Autorisez le micro et la reconnaissance vocale quand iOS vous le demande. Ou tapez.</div></li>
   <li><div><b>Touchez Terminé.</b> Le Remplissage intelligent prépare des tâches, des événements, des notes et des idées. Vérifiez chaque champ, modifiez ce que vous voulez, puis touchez Créer.</div></li>
   <li><div><b>Interrogez vos notes.</b> Demandez « qu’ai-je promis à Sam ? » ou « quand ai-je rendez-vous chez le dentiste ? » et ouvrez les sources citées pour vérifier.</div></li>
@@ -125,7 +125,7 @@ COPY = {
 <dt>Ai-je besoin d’un compte ?</dt>
 <dd>Non. La capture, l’organisation, la recherche, les rappels, l’exportation et la suppression fonctionnent tous sans compte, sur votre appareil. Un compte n’est nécessaire que pour synchroniser avec iCloud, utiliser Luna dans le cloud ou importer le texte d’une page. Une nouvelle installation nécessite une formule, que vous pouvez acheter sans compte. Se connecter n’envoie jamais votre bibliothèque invité existante : vous choisissez quelles pensées copier dans le compte.</dd>
 <dt>Qu’est-ce qui est gratuit ?</dt>
-<dd>Lors d’une nouvelle installation, la configuration se termine par le choix d’une formule. Pro annuel commence par un <strong>essai gratuit de 7 jours</strong> pour les comptes Apple qui ne l’ont pas encore utilisé, et Light mensuel et Pro mensuel sont aussi proposés. Aucun compte n’est nécessaire pour acheter. Sans formule, les nouvelles captures, le Remplissage intelligent et « Interrogez vos notes » ne sont pas disponibles, mais tout ce qui est déjà enregistré peut toujours être lu, recherché, modifié, exporté et supprimé, et ce que vous partagez depuis d’autres apps, dictez à Siri ou enregistrez sur l’Apple Watch attend en sécurité sur l’appareil et est ajouté dès qu’une formule commence. <strong>Un iPhone sur lequel Second Brain était déjà utilisé avant que les nouvelles installations ne nécessitent une formule conserve l’offre gratuite</strong>, même si l’app a été supprimée puis réinstallée depuis. Sur cet iPhone, la capture écrite, les tâches et les projets, la recherche locale, la transcription sur l’appareil, les rappels, la modification, l’exportation et la suppression sont gratuits et illimités, et l’offre gratuite inclut 20 captures vocales, 40 Remplissages intelligents et 5 questions dans {K_ask} chaque mois, comptés sur chaque appareil et renouvelés le 1er du mois. L’enregistrement n’y est jamais bloqué : quand une limite est atteinte, vous pouvez toujours taper et enregistrer. Sur un tel iPhone, un compte connecté qui autorise l’IA cloud reçoit aussi un essai unique de 10 captures avec l’IA cloud et 5 réponses.</dd>
+<dd>Lors d’une nouvelle installation, la configuration se termine par le choix d’une formule. Pro annuel commence par un <strong>essai gratuit de 7 jours</strong> pour les comptes Apple qui ne l’ont pas encore utilisé, et Light mensuel et Pro mensuel sont aussi proposés. Aucun compte n’est nécessaire pour acheter. Sans formule, les nouvelles captures, le Remplissage intelligent et « Interrogez vos notes » ne sont pas disponibles, mais tout ce qui est déjà enregistré peut toujours être lu, recherché, modifié, exporté et supprimé, et ce que vous partagez depuis d’autres apps, dictez à Siri ou enregistrez sur l’Apple Watch attend en sécurité sur l’appareil et est ajouté dès qu’une formule commence. <strong>Un iPhone sur lequel Voice Planner était déjà utilisé avant que les nouvelles installations ne nécessitent une formule conserve l’offre gratuite</strong>, même si l’app a été supprimée puis réinstallée depuis. Sur cet iPhone, la capture écrite, les tâches et les projets, la recherche locale, la transcription sur l’appareil, les rappels, la modification, l’exportation et la suppression sont gratuits et illimités, et l’offre gratuite inclut 20 captures vocales, 40 Remplissages intelligents et 5 questions dans {K_ask} chaque mois, comptés sur chaque appareil et renouvelés le 1er du mois. L’enregistrement n’y est jamais bloqué : quand une limite est atteinte, vous pouvez toujours taper et enregistrer. Sur un tel iPhone, un compte connecté qui autorise l’IA cloud reçoit aussi un essai unique de 10 captures avec l’IA cloud et 5 réponses.</dd>
 <dt>Qu’apportent Light et Pro ?</dt>
 <dd>Sur une nouvelle installation, c’est Light ou Pro qui active les nouvelles captures, le Remplissage intelligent et « Interrogez vos notes » ; sur un iPhone qui conserve l’offre gratuite, ils suppriment les limites mensuelles de la capture vocale, du Remplissage intelligent et d’« Interrogez vos notes ». <strong>Light</strong> ajoute aussi le {K_quick} et la synchronisation iCloud privée, et inclut 300 captures IA cloud et 100 réponses cloud par mois. <strong>Pro</strong> porte ce quota à 700 captures IA cloud et 250 réponses cloud par mois, et ajoute un résumé quotidien cloud et l’import du texte d’une page web. Light est facturé tous les mois. Pro est mensuel ou annuel, et la formule annuelle commence par 7 jours gratuits pour les nouveaux abonnés éligibles. Les prix sont affichés dans l’app et sur l’App Store pour votre pays, et la facturation est gérée par Apple.</dd>
 <dt>Quelle est la différence entre l’IA sur l’appareil et Luna ?</dt>
@@ -139,11 +139,11 @@ COPY = {
 <dt>La synchronisation fonctionne-t-elle entre mon iPhone et mon iPad ?</dt>
 <dd>Oui, avec Light ou Pro. Connectez-vous avec le même compte Apple sur les deux appareils et activez {K_sync}. Votre bibliothèque se synchronise via votre propre stockage iCloud privé, que nous ne pouvons pas lire.</dd>
 <dt>Que se passe-t-il si mon abonnement prend fin ?</dt>
-<dd>Rien de ce que vous avez enregistré n’est supprimé. La lecture, la modification, la recherche, l’exportation et la suppression continuent de fonctionner. La synchronisation et les quotas cloud s’arrêtent jusqu’à ce que vous vous réabonniez. Sur un iPhone sur lequel Second Brain était déjà utilisé avant que les nouvelles installations ne nécessitent une formule, les limites mensuelles gratuites s’appliquent de nouveau. Sur une nouvelle installation, l’ajout de nouveaux éléments s’arrête jusqu’à ce qu’une formule recommence.</dd>
+<dd>Rien de ce que vous avez enregistré n’est supprimé. La lecture, la modification, la recherche, l’exportation et la suppression continuent de fonctionner. La synchronisation et les quotas cloud s’arrêtent jusqu’à ce que vous vous réabonniez. Sur un iPhone sur lequel Voice Planner était déjà utilisé avant que les nouvelles installations ne nécessitent une formule, les limites mensuelles gratuites s’appliquent de nouveau. Sur une nouvelle installation, l’ajout de nouveaux éléments s’arrête jusqu’à ce qu’une formule recommence.</dd>
 <dt>Comment restaurer un achat sur un nouvel appareil ?</dt>
-<dd>Sur le nouvel appareil, utilisez le compte Apple avec lequel vous vous êtes abonné, puis touchez {K_restore} sur l’écran des formules. Les fonctions de votre formule sur cet iPhone s’activent aussitôt. Si la formule est liée à votre compte Second Brain, connectez-vous aussi avec Apple pour retrouver la synchronisation iCloud et votre quota cloud.</dd>
+<dd>Sur le nouvel appareil, utilisez le compte Apple avec lequel vous vous êtes abonné, puis touchez {K_restore} sur l’écran des formules. Les fonctions de votre formule sur cet iPhone s’activent aussitôt. Si la formule est liée à votre compte Voice Planner, connectez-vous aussi avec Apple pour retrouver la synchronisation iCloud et votre quota cloud.</dd>
 <dt>Puis-je utiliser l’app dans ma langue ?</dt>
-<dd>Second Brain parle huit langues et suit la langue de votre appareil. Pour en choisir une autre sans rien changer d’autre, ouvrez {K_settings} → {K_language}. La capture vocale écoute alors dans cette langue.</dd>
+<dd>Voice Planner parle huit langues et suit la langue de votre appareil. Pour en choisir une autre sans rien changer d’autre, ouvrez {K_settings} → {K_language}. La capture vocale écoute alors dans cette langue.</dd>
 <dt>Comment récupérer mes données, ou les supprimer ?</dt>
 <dd>{EXPORT} crée un fichier ZIP de toute votre bibliothèque, avec vos fichiers d’origine. {DELETE_ACCOUNT} supprime votre compte, sa copie iCloud et ce que conserve notre serveur. Tous les détails se trouvent sur la page <a href="{BASE}{L}/delete-data/">Vos données</a>.</dd>
 </dl>
@@ -160,7 +160,7 @@ COPY = {
 </ul>
 <h3>La capture vocale ne transcrit pas</h3>
 <ul>
-  <li>Vérifiez dans iOS : {K_settings} → Second Brain → Micro et Reconnaissance vocale.</li>
+  <li>Vérifiez dans iOS : {K_settings} → Voice Planner → Micro et Reconnaissance vocale.</li>
   <li>La première fois que vous utilisez une langue, les ressources vocales d’Apple ont besoin d’une connexion pour se télécharger.</li>
   <li>Si une transcription échoue, l’enregistrement est conservé pour que vous puissiez réessayer ou ajouter le texte vous-même.</li>
 </ul>
@@ -173,7 +173,7 @@ COPY = {
 <h3>Les rappels n’arrivent pas</h3>
 <p>{K_settings} indique si les {K_reminders} sont activées. Si elles ont été désactivées, touchez la ligne pour ouvrir les Réglages d’iOS et les autoriser.</p>
 <h3>Ma formule n’est pas reconnue</h3>
-<p>Vérifiez que votre iPhone utilise le compte Apple avec lequel vous vous êtes abonné, puis touchez {K_restore}. Si la formule est liée à votre compte Second Brain, connectez-vous aussi avec Apple. Les remboursements et les questions de facturation sont traités par Apple via l’<a href="https://support.apple.com/billing">Assistance Apple</a>.</p>
+<p>Vérifiez que votre iPhone utilise le compte Apple avec lequel vous vous êtes abonné, puis touchez {K_restore}. Si la formule est liée à votre compte Voice Planner, connectez-vous aussi avec Apple. Les remboursements et les questions de facturation sont traités par Apple via l’<a href="https://support.apple.com/billing">Assistance Apple</a>.</p>
 <h3>L’app n’est pas dans la bonne langue</h3>
 <p>Ouvrez {K_settings} → {K_language} et choisissez celle que vous voulez. L’app, ses widgets et l’extension de partage suivent immédiatement.</p>
 """,
@@ -186,12 +186,12 @@ COPY = {
 """,
 
 # --- about ----------------------------------------------------------------
-"a.eyebrow": "Second Brain: Voice Planner",
+"a.eyebrow": "Voice Planner",
 "a.h1": "Dites-le, tout simplement. On s’occupe du reste.",
-"a.sub": "Parlez comme vous pensez. Second Brain en fait des tâches, des événements, des notes et des idées, conserve votre original et le retrouve quand vous le demandez.",
+"a.sub": "Parlez comme vous pensez. Voice Planner en fait des tâches, des événements, des notes et des idées, conserve votre original et le retrouve quand vous le demandez.",
 "a.cta": "Assistance",
 "a.meta": "Tâches et notes avec IA privée · iPhone et iPad · iOS 18+ · huit langues · fonctionne sans compte",
-"a.lead": "Second Brain est un endroit serein pour tout ce que vous avez en tête. Capturez-le en quelques secondes, à la voix ou par écrit, vérifiez ce que le Remplissage intelligent en a fait, et interrogez vos notes quand vous en avez besoin, avec des sources que vous pouvez ouvrir et vérifier.",
+"a.lead": "Voice Planner est un endroit serein pour tout ce que vous avez en tête. Capturez-le en quelques secondes, à la voix ou par écrit, vérifiez ce que le Remplissage intelligent en a fait, et interrogez vos notes quand vous en avez besoin, avec des sources que vous pouvez ouvrir et vérifier.",
 
 "a.f1.h": "Dites-le, tout simplement.",
 "a.f1.p": "La capture vocale se met à écouter dès son ouverture, en huit langues. Chaque tâche, chaque projet, chaque idée est saisi au vol pendant que vous parlez, et l’original est conservé.",
@@ -208,13 +208,13 @@ COPY = {
 
 "a.price.h": "Formules",
 "a.price.b": """
-<p>La configuration de Second Brain se termine par le choix d’une formule. Pro annuel commence par un essai gratuit de 7 jours, Light mensuel et Pro mensuel sont aussi proposés, et aucun compte n’est nécessaire pour acheter. Tout ce que vous enregistrez peut toujours être lu, recherché, modifié, exporté et supprimé.</p>
+<p>La configuration de Voice Planner se termine par le choix d’une formule. Pro annuel commence par un essai gratuit de 7 jours, Light mensuel et Pro mensuel sont aussi proposés, et aucun compte n’est nécessaire pour acheter. Tout ce que vous enregistrez peut toujours être lu, recherché, modifié, exporté et supprimé.</p>
 <div class="tiers" style="margin-top:16px">
   <div class="tier"><div class="lbl">Essai gratuit</div><div class="price">7 jours</div><ul><li>Tout Pro pendant 7 jours</li><li>Commence avec la formule Pro annuel</li><li>Pour les comptes Apple qui ne l’ont pas encore utilisé</li><li>Aucun compte nécessaire</li></ul></div>
   <div class="tier"><div class="lbl">Light</div><div class="price">Mensuel</div><ul><li>Capture vocale, Remplissage intelligent et questions illimités</li><li>Mode rapide</li><li>Synchronisation iCloud privée</li><li>300 captures IA cloud et 100 réponses cloud par mois</li></ul></div>
   <div class="tier pro"><div class="lbl">Pro</div><div class="price">Mensuel · Annuel</div><ul><li>Tout Light</li><li>700 captures IA cloud et 250 réponses cloud par mois</li><li>Un résumé quotidien cloud</li><li>Import du texte d’une page web</li><li>L’annuel commence par 7 jours gratuits</li></ul></div>
 </div>
-<p class="small" style="margin-top:14px">Les iPhone sur lesquels Second Brain était déjà utilisé avant que les nouvelles installations ne nécessitent une formule conservent l’offre gratuite : capture écrite illimitée, plus 20 captures vocales, 40 Remplissages intelligents et 5 questions par mois.</p>
+<p class="small" style="margin-top:14px">Les iPhone sur lesquels Voice Planner était déjà utilisé avant que les nouvelles installations ne nécessitent une formule conservent l’offre gratuite : capture écrite illimitée, plus 20 captures vocales, 40 Remplissages intelligents et 5 questions par mois.</p>
 <p class="small" style="margin-top:8px">Les prix sont affichés dans l’app et sur l’App Store pour votre pays. La facturation est gérée par Apple. <a href="{BASE}{L}/terms/#subscriptions">Conditions d’abonnement.</a></p>
 """,
 
@@ -231,12 +231,12 @@ COPY = {
 # --- privacy --------------------------------------------------------------
 "p.eyebrow": "Politique de confidentialité",
 "p.h1": "Vos pensées restent les vôtres.",
-"p.sub": "Second Brain garde votre bibliothèque sur votre appareil. La synchronisation cloud et l’IA cloud attendent chacune votre accord. Cette page explique exactement ce qui quitte votre appareil, à quel moment, et qui le reçoit.",
-"p.meta": "En vigueur à compter du {DATE} · s’applique à l’app Second Brain pour iPhone et iPad, et à ce site",
+"p.sub": "Voice Planner garde votre bibliothèque sur votre appareil. La synchronisation cloud et l’IA cloud attendent chacune votre accord. Cette page explique exactement ce qui quitte votre appareil, à quel moment, et qui le reçoit.",
+"p.meta": "En vigueur à compter du {DATE} · s’applique à l’app Voice Planner pour iPhone et iPad, et à ce site",
 
 "p.summary.h": "En bref",
 "p.summary.b": """
-<p class="lead">Second Brain fonctionne sans compte. <strong>Votre bibliothèque (captures, enregistrements, pièces jointes, tâches, notes et tout ce qui en est tiré) est stockée sur votre appareil.</strong> Sans compte, l’app ne nous envoie absolument rien, en dehors de ce que reçoivent les trois SDK décrits plus bas.</p>
+<p class="lead">Voice Planner fonctionne sans compte. <strong>Votre bibliothèque (captures, enregistrements, pièces jointes, tâches, notes et tout ce qui en est tiré) est stockée sur votre appareil.</strong> Sans compte, l’app ne nous envoie absolument rien, en dehors de ce que reçoivent les trois SDK décrits plus bas.</p>
 <p>Trois choses changent cela, et chacune nécessite votre choix :</p>
 <ul>
   <li><strong>La synchronisation iCloud</strong> (Light et Pro) copie votre bibliothèque dans <em>votre propre</em> stockage iCloud privé. Nous ne pouvons pas la lire.</li>
@@ -244,7 +244,7 @@ COPY = {
   <li><strong>Un compte</strong> (« Se connecter avec Apple ») permet à notre serveur de conserver un dossier minimal : un identifiant de compte obtenu par hachage irréversible, votre formule, vos choix de consentement et vos compteurs d’utilisation. Nous ne demandons jamais votre nom ni votre adresse e-mail à Apple.</li>
 </ul>
 <div class="callout"><span class="tile">{shield}</span><div>Pas de publicité dans l’app et aucun identifiant publicitaire. En dehors des trois points ci-dessus, l’app contient trois SDK tiers. Google Analytics for Firebase nous montre comment l’app est utilisée, par exemple quelles fonctions vous utilisez et comment vous enregistrez vos captures, afin que nous puissions l’améliorer ; ces données ne sont pas liées à votre compte. Celui de Meta indique à Meta quand l’app s’ouvre, quand vous vous connectez pour la première fois sur un appareil et quand vous commencez un essai ou achetez une formule, afin que nous puissions mesurer nos publicités. RevenueCat gère les achats d’abonnements et nous informe des formules achetées, renouvelées ou résiliées. Rien de votre bibliothèque n’est jamais envoyé à aucun d’entre eux. Nous ne vendons pas de données personnelles, et nous n’utilisons jamais votre contenu pour entraîner des modèles d’IA.</div></div>
-<p style="margin-top:16px">Cette politique s’applique à l’app Second Brain pour iPhone et iPad et à ce site web, tous deux publiés par {COMPANY} (« nous »). L’écran {K_settings} → {K_data_handled} de l’app dit la même chose sous une forme plus courte.</p>
+<p style="margin-top:16px">Cette politique s’applique à l’app Voice Planner pour iPhone et iPad et à ce site web, tous deux publiés par {COMPANY} (« nous »). L’écran {K_settings} → {K_data_handled} de l’app dit la même chose sous une forme plus courte.</p>
 """,
 
 "p.collect.h": "Ce que nous collectons",
@@ -253,7 +253,7 @@ COPY = {
 <div class="table-wrap"><table>
 <tr><th>Catégorie</th><th>Collectées ?</th><th>Ce que cela signifie</th></tr>
 <tr><td>Coordonnées</td><td>Non</td><td>« Se connecter avec Apple » est configuré pour ne nous communiquer ni nom ni adresse e-mail. L’app ne contient aucun champ d’adresse e-mail.</td></tr>
-<tr><td>Identifiants</td><td><strong>Uniquement avec un compte</strong></td><td>Un identifiant de compte obtenu par hachage irréversible de l’identifiant qu’Apple nous transmet, et la clé publique créée par App Attest d’Apple sur chacun de vos appareils. Aucun identifiant publicitaire n’est utilisé. Google Analytics et le SDK de Meta conservent chacun leur propre identifiant aléatoire pour l’app, décrits sous Mesure d’audience et Mesure publicitaire. RevenueCat utilise un identifiant aléatoire qu’il crée pour l’app ou, si vous êtes connecté, l’identifiant d’achat aléatoire lié à votre compte Second Brain, celui-là même qu’Apple reçoit déjà avec chaque achat pour que notre serveur puisse le relier à votre compte. Le SDK de RevenueCat envoie aussi l’identifiant fournisseur qu’iOS attribue à l’app sur votre appareil.</td></tr>
+<tr><td>Identifiants</td><td><strong>Uniquement avec un compte</strong></td><td>Un identifiant de compte obtenu par hachage irréversible de l’identifiant qu’Apple nous transmet, et la clé publique créée par App Attest d’Apple sur chacun de vos appareils. Aucun identifiant publicitaire n’est utilisé. Google Analytics et le SDK de Meta conservent chacun leur propre identifiant aléatoire pour l’app, décrits sous Mesure d’audience et Mesure publicitaire. RevenueCat utilise un identifiant aléatoire qu’il crée pour l’app ou, si vous êtes connecté, l’identifiant d’achat aléatoire lié à votre compte Voice Planner, celui-là même qu’Apple reçoit déjà avec chaque achat pour que notre serveur puisse le relier à votre compte. Le SDK de RevenueCat envoie aussi l’identifiant fournisseur qu’iOS attribue à l’app sur votre appareil.</td></tr>
 <tr><td>Contenu utilisateur</td><td><strong>Uniquement avec l’IA cloud</strong></td><td>Le texte nécessaire à une requête que vous adressez à Luna, et son résultat, conservés brièvement comme décrit ci-dessous. Si Luna est votre moteur, également un enregistrement dont votre iPhone n’était pas sûr, qui est transcrit et non stocké. Votre bibliothèque elle-même reste sur votre appareil et dans votre propre iCloud.</td></tr>
 <tr><td>Achats</td><td><strong>Uniquement si vous vous abonnez</strong></td><td>La transaction signée qu’Apple envoie pour votre formule : produit, dates, statut de l’essai et du renouvellement. RevenueCat reçoit les mêmes transactions de l’App Store (produit, prix et devise, dates, statut de l’essai et du renouvellement) pour traiter nos abonnements et en rendre compte. Ni nous ni RevenueCat ne voyons jamais vos informations de paiement.</td></tr>
 <tr><td>Données d’utilisation</td><td><strong>Uniquement avec un compte</strong></td><td>Le nombre de requêtes à l’IA cloud et leur taille, pour pouvoir appliquer le quota mensuel. Tout autre relevé de la façon dont vous utilisez l’app se limite à la mesure d’audience et à la mesure publicitaire ci-dessous.</td></tr>
@@ -267,7 +267,7 @@ COPY = {
 
 "p.device.h": "Ce qui reste sur votre appareil",
 "p.device.b": """
-<p>Second Brain stocke votre bibliothèque dans son propre espace de stockage privé sur votre appareil, protégé par la protection des données d’iOS et votre code d’accès :</p>
+<p>Voice Planner stocke votre bibliothèque dans son propre espace de stockage privé sur votre appareil, protégé par la protection des données d’iOS et votre code d’accès :</p>
 <ul>
   <li><strong>Captures</strong> : ce que vous avez dit ou tapé, exactement comme vous l’avez dit, ainsi que les corrections que vous y avez apportées.</li>
   <li><strong>Enregistrements et pièces jointes</strong> : les fichiers audio, photos, PDF, fichiers et liens que vous avez ajoutés, et le texte qui en est extrait sur votre appareil.</li>
@@ -314,7 +314,7 @@ COPY = {
 <ul>
   <li><strong>Un identifiant de compte</strong> : un hachage irréversible de l’identifiant qu’Apple nous transmet. L’identifiant Apple d’origine n’est pas stocké.</li>
   <li><strong>Des données de connexion</strong> : les sessions, stockées uniquement sous forme de hachages et expirant au bout de 30 jours, et le jeton de connexion d’Apple, chiffré et utilisé uniquement pour le révoquer quand vous supprimez votre compte.</li>
-  <li><strong>La vérification de l’appareil</strong> : la clé publique créée par App Attest d’Apple sur chaque appareil sur lequel vous vous connectez (jusqu’à 20), pour que le serveur sache qu’il communique avec une copie authentique de Second Brain.</li>
+  <li><strong>La vérification de l’appareil</strong> : la clé publique créée par App Attest d’Apple sur chaque appareil sur lequel vous vous connectez (jusqu’à 20), pour que le serveur sache qu’il communique avec une copie authentique de Voice Planner.</li>
   <li><strong>Vos choix et votre formule</strong> : si la synchronisation et l’IA cloud sont activées, votre formule et ses dates de renouvellement, et les transactions qu’Apple envoie pour la confirmer.</li>
   <li><strong>Les compteurs d’utilisation</strong> : la part du quota cloud de ce mois que vous avez utilisée.</li>
   <li><strong>Les résultats de l’IA cloud</strong>, conservés brièvement comme décrit ci-dessus.</li>
@@ -325,7 +325,7 @@ COPY = {
 
 "p.connected.h": "Apps d’IA connectées",
 "p.connected.b": """
-<p><strong>Pro, facultatif.</strong> Vous pouvez autoriser une app d’IA comme Claude ou ChatGPT à ajouter des tâches, des événements et des notes à Second Brain. Vous la connectez avec un code à usage unique affiché dans l’app ; aucun mot de passe ni connexion Apple n’a lieu sur le web. Pour cette fonction, notre serveur conserve :</p>
+<p><strong>Pro, facultatif.</strong> Vous pouvez autoriser une app d’IA comme Claude ou ChatGPT à ajouter des tâches, des événements et des notes à Voice Planner. Vous la connectez avec un code à usage unique affiché dans l’app ; aucun mot de passe ni connexion Apple n’a lieu sur le web. Pour cette fonction, notre serveur conserve :</p>
 <ul>
   <li><strong>La connexion</strong> : le nom de l’app, la date de connexion et de dernière utilisation, et des empreintes à sens unique de ses jetons d’accès. Vous pouvez la déconnecter à tout moment dans {K_connected_apps}.</li>
   <li><strong>Les éléments en route vers vous</strong> : ce que l’app demande d’ajouter attend dans une boîte de réception sur le serveur jusqu’à ce que votre iPhone l’enregistre, puis est supprimé. Ce qui n’est pas récupéré est supprimé après 30 jours.</li>
@@ -352,7 +352,7 @@ COPY = {
 <tr><td>Calendriers</td><td>Demandée uniquement si vous touchez {K_calendars}. Les calendriers que vous choisissez sont lus sur votre appareil pour être affichés à côté de vos tâches, et ne sont jamais envoyés hors de l’appareil. Un nouvel événement n’est ajouté à l’app Calendrier que par l’éditeur d’Apple lui-même, après votre confirmation.</td></tr>
 <tr><td>Notifications</td><td>Les rappels, le résumé du matin et un rappel avant la fin d’un essai gratuit. Tous sont programmés sur votre appareil.</td></tr>
 </table></div>
-<p style="margin-top:14px">Vous pouvez modifier chacune de ces autorisations dans iOS : {K_settings} → Second Brain. L’app ne demande jamais votre localisation ni vos contacts.</p>
+<p style="margin-top:14px">Vous pouvez modifier chacune de ces autorisations dans iOS : {K_settings} → Voice Planner. L’app ne demande jamais votre localisation ni vos contacts.</p>
 """,
 
 "p.purchases.h": "Achats",
@@ -362,7 +362,7 @@ COPY = {
 
 "p.third.h": "Prestataires de services",
 "p.third.b": """
-<p>Second Brain contient <strong>trois SDK tiers</strong> : Google Analytics for Firebase, utilisé uniquement pour comprendre comment l’app est utilisée afin de l’améliorer ; celui de Meta, utilisé uniquement pour mesurer nos publicités ; et celui de RevenueCat, utilisé uniquement pour gérer nos abonnements. Rien de votre bibliothèque n’est envoyé à aucun d’entre eux, et il n’y a aucun autre code d’analyse, de publicité ou de rapport de plantage. Les entreprises suivantes traitent des données pour notre compte, chacune uniquement pour la finalité indiquée :</p>
+<p>Voice Planner contient <strong>trois SDK tiers</strong> : Google Analytics for Firebase, utilisé uniquement pour comprendre comment l’app est utilisée afin de l’améliorer ; celui de Meta, utilisé uniquement pour mesurer nos publicités ; et celui de RevenueCat, utilisé uniquement pour gérer nos abonnements. Rien de votre bibliothèque n’est envoyé à aucun d’entre eux, et il n’y a aucun autre code d’analyse, de publicité ou de rapport de plantage. Les entreprises suivantes traitent des données pour notre compte, chacune uniquement pour la finalité indiquée :</p>
 <ul>
   <li><strong>Apple</strong> : « Se connecter avec Apple », App Attest, l’App Store et les achats, la synchronisation iCloud dans votre propre compte, l’envoi de notifications push pour la synchronisation, ainsi que les modèles d’IA et de reconnaissance vocale sur l’appareil.</li>
   <li><strong>Cloudflare</strong> : héberge notre serveur et sa base de données, et lui achemine les requêtes.</li>
@@ -399,7 +399,7 @@ COPY = {
 <ul>
   <li><strong>Exporter</strong> : {EXPORT} crée un fichier ZIP contenant toute votre bibliothèque, vos fichiers d’origine et la liste de ce qui n’a pas pu être inclus.</li>
   <li><strong>Supprimer de cet appareil</strong> : {DELETE_LOCAL} supprime la bibliothèque de cet appareil. Cela ne supprime ni votre compte ni sa copie iCloud.</li>
-  <li><strong>Supprimer votre compte</strong> : {DELETE_ACCOUNT} supprime votre copie iCloud, tout ce que notre serveur conserve sur le compte et la bibliothèque du compte sur cet appareil, et révoque l’accès de Second Brain via « Se connecter avec Apple ».</li>
+  <li><strong>Supprimer votre compte</strong> : {DELETE_ACCOUNT} supprime votre copie iCloud, tout ce que notre serveur conserve sur le compte et la bibliothèque du compte sur cet appareil, et révoque l’accès de Voice Planner via « Se connecter avec Apple ».</li>
 </ul>
 <p>Après la suppression d’un compte, notre serveur ne conserve qu’un marqueur sans contenu : l’identifiant de compte haché, signalé comme supprimé, ses compteurs d’utilisation, et des hachages irréversibles de ses identifiants d’achat et d’appareil. Ce marqueur permet de terminer une suppression interrompue et empêche qu’un achat ou l’essai cloud gratuit ne soit réclamé deux fois. Il ne contient ni contenu, ni nom, ni adresse e-mail. Les instructions détaillées se trouvent sur la page <a href="{BASE}{L}/delete-data/">Vos données</a>.</p>
 """,
@@ -412,7 +412,7 @@ COPY = {
 
 "p.children.h": "Enfants",
 "p.children.b": """
-<p>Second Brain ne s’adresse pas aux enfants de moins de 13 ans, ni à ceux qui n’ont pas atteint l’âge du consentement numérique applicable là où vous vivez. Nous ne collectons pas sciemment de données personnelles auprès d’enfants. Si vous pensez qu’un enfant a créé un compte, écrivez à {MAIL} et nous vous aiderons à le supprimer.</p>
+<p>Voice Planner ne s’adresse pas aux enfants de moins de 13 ans, ni à ceux qui n’ont pas atteint l’âge du consentement numérique applicable là où vous vivez. Nous ne collectons pas sciemment de données personnelles auprès d’enfants. Si vous pensez qu’un enfant a créé un compte, écrivez à {MAIL} et nous vous aiderons à le supprimer.</p>
 """,
 
 "p.transfers.h": "Lieu de traitement des données",
@@ -427,27 +427,27 @@ COPY = {
 
 "p.contact.h": "Nous contacter",
 "p.contact.b": """
-<p>{COMPANY}, l’éditeur de Second Brain, est le responsable du traitement des données personnelles décrites ici. Pour toute question ou demande relative à la confidentialité, écrivez à {MAIL}.</p>
+<p>{COMPANY}, l’éditeur de Voice Planner, est le responsable du traitement des données personnelles décrites ici. Pour toute question ou demande relative à la confidentialité, écrivez à {MAIL}.</p>
 """,
 
 # --- terms ----------------------------------------------------------------
 "t.eyebrow": "Conditions d’utilisation",
 "t.h1": "Le contrat, en termes simples.",
-"t.sub": "Ce que fait Second Brain, ce que son IA peut et ne peut pas promettre, comment votre contenu est traité, et comment Light et Pro sont facturés.",
-"t.meta": "En vigueur à compter du {DATE} · Second Brain par {COMPANY}",
+"t.sub": "Ce que fait Voice Planner, ce que son IA peut et ne peut pas promettre, comment votre contenu est traité, et comment Light et Pro sont facturés.",
+"t.meta": "En vigueur à compter du {DATE} · Voice Planner par {COMPANY}",
 
 "t.acceptance.h": "1. Acceptation des Conditions",
 "t.acceptance.b": """
-<p>Les présentes Conditions d’utilisation (les « Conditions ») constituent un accord entre vous et {COMPANY} (« nous »), l’éditeur de l’app Second Brain pour iPhone et iPad (« Second Brain » ou « l’app ») et des services en ligne associés. En installant ou en utilisant Second Brain, vous acceptez les présentes Conditions et notre <a href="{BASE}{L}/privacy/">Politique de confidentialité</a>. Si vous ne les acceptez pas, n’utilisez pas l’app.</p>
+<p>Les présentes Conditions d’utilisation (les « Conditions ») constituent un accord entre vous et {COMPANY} (« nous »), l’éditeur de l’app Voice Planner pour iPhone et iPad (« Voice Planner » ou « l’app ») et des services en ligne associés. En installant ou en utilisant Voice Planner, vous acceptez les présentes Conditions et notre <a href="{BASE}{L}/privacy/">Politique de confidentialité</a>. Si vous ne les acceptez pas, n’utilisez pas l’app.</p>
 """,
-"t.who.h": "2. Qui peut utiliser Second Brain",
+"t.who.h": "2. Qui peut utiliser Voice Planner",
 "t.who.b": """
-<p>Vous devez avoir au moins 13 ans, ou l’âge du consentement numérique applicable là où vous vivez, pour utiliser Second Brain. Si vous n’avez pas atteint l’âge de la majorité là où vous vivez, vous devez obtenir l’autorisation d’un parent ou d’un tuteur pour souscrire un abonnement.</p>
+<p>Vous devez avoir au moins 13 ans, ou l’âge du consentement numérique applicable là où vous vivez, pour utiliser Voice Planner. Si vous n’avez pas atteint l’âge de la majorité là où vous vivez, vous devez obtenir l’autorisation d’un parent ou d’un tuteur pour souscrire un abonnement.</p>
 """,
-"t.what.h": "3. Ce qu’est Second Brain, et ce qu’il n’est pas",
+"t.what.h": "3. Ce qu’est Voice Planner, et ce qu’il n’est pas",
 "t.what.b": """
-<p>Second Brain est un outil personnel qui permet de capturer des pensées à la voix ou par écrit et de les organiser en tâches, événements, notes et idées, avec des rappels, une recherche et des réponses tirées de ce que vous avez enregistré.</p>
-<p>Second Brain n’est <strong>pas</strong> un service médical, juridique, financier ou autre service professionnel, et rien de ce qu’il produit ne constitue un conseil professionnel. Ne vous en servez pas comme seul moyen de vous souvenir de quelque chose de crucial, comme un médicament, une échéance légale ou une question de sécurité. Les rappels dépendent d’iOS, de vos réglages et de votre appareil, et peuvent ne pas arriver. En cas d’urgence, contactez les services d’urgence locaux.</p>
+<p>Voice Planner est un outil personnel qui permet de capturer des pensées à la voix ou par écrit et de les organiser en tâches, événements, notes et idées, avec des rappels, une recherche et des réponses tirées de ce que vous avez enregistré.</p>
+<p>Voice Planner n’est <strong>pas</strong> un service médical, juridique, financier ou autre service professionnel, et rien de ce qu’il produit ne constitue un conseil professionnel. Ne vous en servez pas comme seul moyen de vous souvenir de quelque chose de crucial, comme un médicament, une échéance légale ou une question de sécurité. Les rappels dépendent d’iOS, de vos réglages et de votre appareil, et peuvent ne pas arriver. En cas d’urgence, contactez les services d’urgence locaux.</p>
 """,
 "t.account.h": "4. Votre compte",
 "t.account.b": """
@@ -455,12 +455,12 @@ COPY = {
 """,
 "t.content.h": "5. Votre contenu",
 "t.content.b": """
-<p>Tout ce que vous capturez, joignez ou écrivez dans Second Brain (« votre contenu ») vous appartient. Nous n’en revendiquons aucunement la propriété. Vous nous accordez uniquement l’autorisation limitée nécessaire pour traiter votre contenu afin de fournir les fonctionnalités que vous choisissez : par exemple, envoyer du texte à Luna lorsque vous avez activé l’IA cloud, ou récupérer une page web que vous avez demandé à importer. Nous n’utilisons pas votre contenu pour entraîner des modèles d’IA, et nous ne le vendons pas.</p>
+<p>Tout ce que vous capturez, joignez ou écrivez dans Voice Planner (« votre contenu ») vous appartient. Nous n’en revendiquons aucunement la propriété. Vous nous accordez uniquement l’autorisation limitée nécessaire pour traiter votre contenu afin de fournir les fonctionnalités que vous choisissez : par exemple, envoyer du texte à Luna lorsque vous avez activé l’IA cloud, ou récupérer une page web que vous avez demandé à importer. Nous n’utilisons pas votre contenu pour entraîner des modèles d’IA, et nous ne le vendons pas.</p>
 <p>Vous êtes responsable de votre contenu et devez disposer du droit de le capturer, de l’importer et de le stocker, y compris tout ce qui concerne d’autres personnes. Votre bibliothèque se trouve sur votre appareil et, si vous le choisissez, dans votre propre iCloud. Conservez vos propres exportations. Nous ne détenons pas de copie de votre bibliothèque et ne pouvons pas la restaurer si les copies de votre appareil et d’iCloud sont perdues.</p>
 """,
 "t.ai.h": "6. Fonctionnalités d’IA",
 "t.ai.b": """
-<p>Second Brain utilise l’intelligence artificielle pour suggérer comment organiser ce que vous capturez, compléter des détails comme les dates et les heures, répondre à des questions à partir de votre bibliothèque et rédiger des résumés. Il utilise le modèle sur l’appareil d’Apple lorsqu’il est disponible et, si vous l’autorisez, <strong>Luna</strong>, un modèle cloud fourni par OpenAI via notre serveur.</p>
+<p>Voice Planner utilise l’intelligence artificielle pour suggérer comment organiser ce que vous capturez, compléter des détails comme les dates et les heures, répondre à des questions à partir de votre bibliothèque et rédiger des résumés. Il utilise le modèle sur l’appareil d’Apple lorsqu’il est disponible et, si vous l’autorisez, <strong>Luna</strong>, un modèle cloud fourni par OpenAI via notre serveur.</p>
 <p><strong>Les résultats de l’IA peuvent être erronés, incomplets ou obsolètes.</strong> L’IA peut mal lire une date, manquer une tâche ou déformer ce que dit une source. Vérifiez les suggestions avant de les créer, et vérifiez les sources d’une réponse avant de vous y fier. Si vous activez le {K_quick}, les éléments sont créés sans cette vérification, par votre propre choix. Tout ce dont le Remplissage intelligent n’est pas sûr va dans {K_needs_review}, et {K_undo} reste disponible.</p>
 <p>Vous vous engagez à ne pas utiliser les fonctionnalités d’IA pour produire des contenus illicites, préjudiciables ou contrefaisants, ni pour tenter d’extraire les modèles sous-jacents, leurs instructions ou les clés de notre service. Nous pouvons changer les modèles utilisés, ajuster les limites ou suspendre une fonctionnalité pour protéger le service. Dans ce cas, le reste de l’app continue de fonctionner et votre contenu enregistré n’est pas affecté.</p>
 """,
@@ -471,38 +471,38 @@ COPY = {
 """,
 "t.subscriptions.h": "8. Abonnements et facturation",
 "t.subscriptions.b": """
-<p>Second Brain est gratuit à télécharger. Lors d’une nouvelle installation, la configuration se termine par le choix d’une formule. Sans formule, les nouvelles captures, le Remplissage intelligent et « Interrogez vos notes » ne sont pas disponibles, mais tout ce qui est déjà enregistré peut toujours être lu, recherché, modifié, exporté et supprimé. Un iPhone sur lequel Second Brain était déjà utilisé avant que les nouvelles installations ne nécessitent une formule conserve l’offre gratuite, même si l’app a été supprimée puis réinstallée depuis : des limites mensuelles par appareil pour la capture vocale, le Remplissage intelligent et « Interrogez vos notes », et l’enregistrement de ce que vous capturez n’y est jamais bloqué. Les formules payantes sont des abonnements à renouvellement automatique vendus par l’intermédiaire d’Apple, au prix affiché dans l’app et sur l’App Store pour votre pays :</p>
+<p>Voice Planner est gratuit à télécharger. Lors d’une nouvelle installation, la configuration se termine par le choix d’une formule. Sans formule, les nouvelles captures, le Remplissage intelligent et « Interrogez vos notes » ne sont pas disponibles, mais tout ce qui est déjà enregistré peut toujours être lu, recherché, modifié, exporté et supprimé. Un iPhone sur lequel Voice Planner était déjà utilisé avant que les nouvelles installations ne nécessitent une formule conserve l’offre gratuite, même si l’app a été supprimée puis réinstallée depuis : des limites mensuelles par appareil pour la capture vocale, le Remplissage intelligent et « Interrogez vos notes », et l’enregistrement de ce que vous capturez n’y est jamais bloqué. Les formules payantes sont des abonnements à renouvellement automatique vendus par l’intermédiaire d’Apple, au prix affiché dans l’app et sur l’App Store pour votre pays :</p>
 <ul>
   <li><strong>Light mensuel</strong> : facturé tous les mois.</li>
   <li><strong>Pro mensuel</strong> : facturé tous les mois.</li>
   <li><strong>Pro annuel</strong> : facturé tous les ans, en commençant par un <strong>essai gratuit de 7 jours</strong> pour les nouveaux abonnés éligibles.</li>
 </ul>
-<p>Vous pouvez vous abonner sans compte Second Brain. Sans compte, les fonctions de la formule sur l’appareil fonctionnent sur les iPhone qui utilisent le compte Apple avec lequel vous vous êtes abonné. Se connecter avec Apple lie la formule à votre compte et ajoute ses fonctions cloud. Le paiement est débité de votre compte Apple lorsque vous confirmez l’achat. Un essai gratuit se transforme en abonnement payant, sauf si vous l’annulez au moins 24 heures avant sa fin. Les abonnements se renouvellent automatiquement au même prix et pour la même durée, sauf si le renouvellement automatique est désactivé au moins 24 heures avant la fin de la période en cours. Le renouvellement est débité de votre compte Apple dans les 24 heures précédant la fin de cette période. Vous pouvez gérer ou résilier un abonnement dans les <a href="https://apps.apple.com/account/subscriptions">réglages d’abonnement de l’App Store</a> ou depuis {K_manage} dans l’app. La résiliation prend effet à la fin de la période en cours. Les remboursements sont gérés par Apple selon ses propres règles. Utilisez {K_restore} pour récupérer une formule sur un autre appareil. Les abonnements ne sont pas partagés via le Partage familial.</p>
-<p><strong>Si un abonnement prend fin</strong>, rien de ce que vous avez enregistré n’est supprimé. La lecture, la modification, la recherche, l’exportation et la suppression continuent de fonctionner, et la synchronisation et les quotas cloud s’arrêtent. Sur un iPhone sur lequel Second Brain était déjà utilisé avant que les nouvelles installations ne nécessitent une formule, les limites mensuelles gratuites s’appliquent de nouveau. Sur une nouvelle installation, l’ajout de nouveaux éléments s’arrête jusqu’à ce qu’une formule recommence. Supprimer l’app ou votre compte ne résilie pas un abonnement : résiliez-le auprès d’Apple. Nous pouvons modifier les prix ou les fonctionnalités d’une formule. Apple vous informera avant qu’une hausse de prix ne s’applique à vous, comme l’exigent ses règles.</p>
+<p>Vous pouvez vous abonner sans compte Voice Planner. Sans compte, les fonctions de la formule sur l’appareil fonctionnent sur les iPhone qui utilisent le compte Apple avec lequel vous vous êtes abonné. Se connecter avec Apple lie la formule à votre compte et ajoute ses fonctions cloud. Le paiement est débité de votre compte Apple lorsque vous confirmez l’achat. Un essai gratuit se transforme en abonnement payant, sauf si vous l’annulez au moins 24 heures avant sa fin. Les abonnements se renouvellent automatiquement au même prix et pour la même durée, sauf si le renouvellement automatique est désactivé au moins 24 heures avant la fin de la période en cours. Le renouvellement est débité de votre compte Apple dans les 24 heures précédant la fin de cette période. Vous pouvez gérer ou résilier un abonnement dans les <a href="https://apps.apple.com/account/subscriptions">réglages d’abonnement de l’App Store</a> ou depuis {K_manage} dans l’app. La résiliation prend effet à la fin de la période en cours. Les remboursements sont gérés par Apple selon ses propres règles. Utilisez {K_restore} pour récupérer une formule sur un autre appareil. Les abonnements ne sont pas partagés via le Partage familial.</p>
+<p><strong>Si un abonnement prend fin</strong>, rien de ce que vous avez enregistré n’est supprimé. La lecture, la modification, la recherche, l’exportation et la suppression continuent de fonctionner, et la synchronisation et les quotas cloud s’arrêtent. Sur un iPhone sur lequel Voice Planner était déjà utilisé avant que les nouvelles installations ne nécessitent une formule, les limites mensuelles gratuites s’appliquent de nouveau. Sur une nouvelle installation, l’ajout de nouveaux éléments s’arrête jusqu’à ce qu’une formule recommence. Supprimer l’app ou votre compte ne résilie pas un abonnement : résiliez-le auprès d’Apple. Nous pouvons modifier les prix ou les fonctionnalités d’une formule. Apple vous informera avant qu’une hausse de prix ne s’applique à vous, comme l’exigent ses règles.</p>
 """,
 "t.licence.h": "9. Licence et propriété intellectuelle",
 "t.licence.b": """
-<p>Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour utiliser Second Brain sur les appareils Apple dont vous êtes propriétaire ou que vous contrôlez, conformément aux présentes Conditions et aux Règles d’utilisation de l’App Store. Second Brain, son nom, son design, ses illustrations (y compris le personnage compagnon), ses textes et son code appartiennent à {COMPANY} et sont protégés par la loi. Vous ne pouvez pas copier, modifier, distribuer, vendre ou louer l’app, en faire de l’ingénierie inverse ni en créer des œuvres dérivées, sauf lorsque la loi l’autorise expressément.</p>
+<p>Nous vous accordons une licence personnelle, non exclusive, non transférable et révocable pour utiliser Voice Planner sur les appareils Apple dont vous êtes propriétaire ou que vous contrôlez, conformément aux présentes Conditions et aux Règles d’utilisation de l’App Store. Voice Planner, son nom, son design, ses illustrations (y compris le personnage compagnon), ses textes et son code appartiennent à {COMPANY} et sont protégés par la loi. Vous ne pouvez pas copier, modifier, distribuer, vendre ou louer l’app, en faire de l’ingénierie inverse ni en créer des œuvres dérivées, sauf lorsque la loi l’autorise expressément.</p>
 """,
 "t.use.h": "10. Utilisation acceptable",
 "t.use.b": """
-<p>Vous vous engagez à ne pas : utiliser Second Brain de manière illicite ou pour stocker du contenu que vous n’avez pas le droit de détenir ; perturber, surcharger ou sonder nos serveurs ; contourner les quotas, App Attest ou le système d’achat de l’App Store ; accéder au compte d’une autre personne ; ou utiliser le service pour harceler des personnes, leur nuire ou les enregistrer sans le consentement exigé par la loi.</p>
+<p>Vous vous engagez à ne pas : utiliser Voice Planner de manière illicite ou pour stocker du contenu que vous n’avez pas le droit de détenir ; perturber, surcharger ou sonder nos serveurs ; contourner les quotas, App Attest ou le système d’achat de l’App Store ; accéder au compte d’une autre personne ; ou utiliser le service pour harceler des personnes, leur nuire ou les enregistrer sans le consentement exigé par la loi.</p>
 """,
 "t.termination.h": "11. Résiliation",
 "t.termination.b": """
-<p>Vous pouvez cesser d’utiliser Second Brain à tout moment, et vous pouvez supprimer votre compte dans l’app. Nous pouvons suspendre ou interrompre l’accès aux fonctionnalités cloud si vous enfreignez gravement ou de manière répétée les présentes Conditions, ou si la loi l’exige. Dans la mesure du possible, nous vous en informerons au préalable. Le contenu présent sur votre appareil reste le vôtre, et vous pouvez l’exporter. Les sections 5, 6, 9, 12, 13 et 15 restent en vigueur après la résiliation.</p>
+<p>Vous pouvez cesser d’utiliser Voice Planner à tout moment, et vous pouvez supprimer votre compte dans l’app. Nous pouvons suspendre ou interrompre l’accès aux fonctionnalités cloud si vous enfreignez gravement ou de manière répétée les présentes Conditions, ou si la loi l’exige. Dans la mesure du possible, nous vous en informerons au préalable. Le contenu présent sur votre appareil reste le vôtre, et vous pouvez l’exporter. Les sections 5, 6, 9, 12, 13 et 15 restent en vigueur après la résiliation.</p>
 """,
 "t.warranty.h": "12. Garanties et responsabilité",
 "t.warranty.b": """
-<p>Second Brain est fourni « en l’état » et « selon disponibilité », sans garantie d’aucune sorte, expresse ou implicite. Nous ne garantissons pas que les résultats de l’IA seront exacts, que les rappels arriveront toujours, que la synchronisation ou les fonctionnalités cloud fonctionneront sans interruption, ni que l’app sera exempte d’erreurs. Dans toute la mesure permise par la loi, {COMPANY} n’est pas responsable des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, ni des pertes de données, de bénéfices ou d’opportunités, résultant de votre utilisation de l’app ou de l’impossibilité de l’utiliser, y compris de tout ce qu’une fonctionnalité d’IA a produit ou d’un rappel qui n’est pas arrivé. Lorsque la responsabilité ne peut pas être exclue, elle est limitée au montant que vous avez payé pour Second Brain au cours des douze mois précédant la réclamation. Rien dans les présentes Conditions ne limite les droits dont vous disposez en tant que consommateur et auxquels il ne peut être renoncé.</p>
+<p>Voice Planner est fourni « en l’état » et « selon disponibilité », sans garantie d’aucune sorte, expresse ou implicite. Nous ne garantissons pas que les résultats de l’IA seront exacts, que les rappels arriveront toujours, que la synchronisation ou les fonctionnalités cloud fonctionneront sans interruption, ni que l’app sera exempte d’erreurs. Dans toute la mesure permise par la loi, {COMPANY} n’est pas responsable des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, ni des pertes de données, de bénéfices ou d’opportunités, résultant de votre utilisation de l’app ou de l’impossibilité de l’utiliser, y compris de tout ce qu’une fonctionnalité d’IA a produit ou d’un rappel qui n’est pas arrivé. Lorsque la responsabilité ne peut pas être exclue, elle est limitée au montant que vous avez payé pour Voice Planner au cours des douze mois précédant la réclamation. Rien dans les présentes Conditions ne limite les droits dont vous disposez en tant que consommateur et auxquels il ne peut être renoncé.</p>
 """,
 "t.apple.h": "13. Dispositions relatives à Apple",
 "t.apple.b": """
-<p>Second Brain est distribué via l’App Store d’Apple. Les présentes Conditions sont conclues entre vous et {COMPANY}, et non avec Apple. Apple n’a aucune obligation de fournir des services de maintenance ou d’assistance pour l’app, et n’est pas responsable du traitement des réclamations la concernant, y compris les réclamations relatives à la responsabilité du fait des produits, à la conformité légale ou à la propriété intellectuelle. Si l’app n’est pas conforme à une garantie applicable, vous pouvez en informer Apple, qui vous remboursera le prix d’achat éventuel. Dans toute la mesure permise par la loi, Apple n’a aucune autre obligation de garantie concernant l’app. Apple et ses filiales sont des tiers bénéficiaires des présentes Conditions et peuvent les faire valoir à votre encontre. Pour tout ce que les présentes Conditions ne prévoient pas, le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrat de licence d’utilisateur final des applications sous licence</a> d’Apple s’applique. Vous confirmez que vous ne vous trouvez pas dans un pays soumis à un embargo du gouvernement des États-Unis et que vous ne figurez sur aucune liste américaine de personnes interdites ou faisant l’objet de restrictions, et vous devez respecter les conditions de tiers applicables lorsque vous utilisez l’app.</p>
+<p>Voice Planner est distribué via l’App Store d’Apple. Les présentes Conditions sont conclues entre vous et {COMPANY}, et non avec Apple. Apple n’a aucune obligation de fournir des services de maintenance ou d’assistance pour l’app, et n’est pas responsable du traitement des réclamations la concernant, y compris les réclamations relatives à la responsabilité du fait des produits, à la conformité légale ou à la propriété intellectuelle. Si l’app n’est pas conforme à une garantie applicable, vous pouvez en informer Apple, qui vous remboursera le prix d’achat éventuel. Dans toute la mesure permise par la loi, Apple n’a aucune autre obligation de garantie concernant l’app. Apple et ses filiales sont des tiers bénéficiaires des présentes Conditions et peuvent les faire valoir à votre encontre. Pour tout ce que les présentes Conditions ne prévoient pas, le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrat de licence d’utilisateur final des applications sous licence</a> d’Apple s’applique. Vous confirmez que vous ne vous trouvez pas dans un pays soumis à un embargo du gouvernement des États-Unis et que vous ne figurez sur aucune liste américaine de personnes interdites ou faisant l’objet de restrictions, et vous devez respecter les conditions de tiers applicables lorsque vous utilisez l’app.</p>
 """,
 "t.changes.h": "14. Modifications des présentes Conditions",
 "t.changes.b": """
-<p>Nous pouvons mettre à jour les présentes Conditions à mesure que Second Brain évolue. La date indiquée en haut de page changera alors, et nous signalerons les changements importants dans les notes de version de l’app. Continuer à utiliser l’app après une mise à jour signifie que vous acceptez les Conditions révisées. Dans le cas contraire, vous pouvez cesser d’utiliser l’app et supprimer votre compte.</p>
+<p>Nous pouvons mettre à jour les présentes Conditions à mesure que Voice Planner évolue. La date indiquée en haut de page changera alors, et nous signalerons les changements importants dans les notes de version de l’app. Continuer à utiliser l’app après une mise à jour signifie que vous acceptez les Conditions révisées. Dans le cas contraire, vous pouvez cesser d’utiliser l’app et supprimer votre compte.</p>
 """,
 "t.law.h": "15. Droit applicable",
 "t.law.b": """
@@ -534,7 +534,7 @@ COPY = {
 "d.export.h": "Faites d’abord une copie",
 "d.export.b": """
 <ol class="steps">
-  <li><div>Ouvrez Second Brain et accédez à {K_settings}.</div></li>
+  <li><div>Ouvrez Voice Planner et accédez à {K_settings}.</div></li>
   <li><div>Touchez {K_export}, puis {K_share_export}.</div></li>
   <li><div>Enregistrez le fichier ZIP dans Fichiers ou envoyez-le où vous voulez. Il contient votre bibliothèque (aux formats JSON et Markdown, plus un fichier CSV des tâches), vos fichiers d’origine et la liste de ce qui n’a pas pu être inclus.</div></li>
 </ol>
@@ -549,9 +549,9 @@ COPY = {
 <ol class="steps">
   <li><div>Ouvrez {K_settings} → {K_cloud_choices}.</div></li>
   <li><div>Touchez {K_delete_account} et confirmez.</div></li>
-  <li><div>Second Brain supprime la copie iCloud du compte, tout ce que notre serveur conserve sur le compte (sessions, formule, choix, compteurs d’utilisation, clés des appareils et résultats de l’IA) et la bibliothèque du compte sur cet appareil. Il révoque aussi son accès via « Se connecter avec Apple ». Votre bibliothèque invité distincte reste sur l’appareil.</div></li>
+  <li><div>Voice Planner supprime la copie iCloud du compte, tout ce que notre serveur conserve sur le compte (sessions, formule, choix, compteurs d’utilisation, clés des appareils et résultats de l’IA) et la bibliothèque du compte sur cet appareil. Il révoque aussi son accès via « Se connecter avec Apple ». Votre bibliothèque invité distincte reste sur l’appareil.</div></li>
 </ol>
-<div class="callout warm"><span class="tile">{info}</span><div>Si votre connexion a expiré, l’app vous demande de vous reconnecter avec le même compte Apple pour terminer. Si vous n’avez plus l’appareil, installez Second Brain sur n’importe quel iPhone ou iPad, connectez-vous avec le même compte Apple et supprimez le compte depuis cet appareil.</div></div>
+<div class="callout warm"><span class="tile">{info}</span><div>Si votre connexion a expiré, l’app vous demande de vous reconnecter avec le même compte Apple pour terminer. Si vous n’avez plus l’appareil, installez Voice Planner sur n’importe quel iPhone ou iPad, connectez-vous avec le même compte Apple et supprimez le compte depuis cet appareil.</div></div>
 <p style="margin-top:16px">Ensuite, notre serveur ne conserve qu’un marqueur sans contenu : l’identifiant de compte haché, signalé comme supprimé, ses compteurs d’utilisation, et des hachages irréversibles de ses identifiants d’achat et d’appareil. Cela permet de terminer une suppression interrompue et empêche qu’un achat ou l’essai gratuit ne soit réclamé deux fois. Les sauvegardes de base de données conservées par notre hébergeur expirent sous 30 jours.</p>
 """,
 "d.subscription.h": "Votre abonnement",
@@ -566,7 +566,7 @@ COPY = {
 # --- 404 ------------------------------------------------------------------
 "nf.eyebrow": "Erreur 404",
 "nf.h1": "Impossible de trouver cette page.",
-"nf.sub": "Même un second cerveau oublie un lien de temps en temps.",
+"nf.sub": "Ce lien vers Voice Planner n’est peut-être plus à jour.",
 "nf.cta": "Retour à l’assistance",
 "nf.b": 'Cette page n’existe pas. Essayez l’<a href="{BASE}/">Assistance</a>, la <a href="{BASE}/privacy/">Politique de confidentialité</a> ou les <a href="{BASE}/terms/">Conditions d’utilisation</a>.',
 
