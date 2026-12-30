@@ -18,7 +18,14 @@ BASE = "/second-brain-links"
 SITE = "https://sohaibiii.github.io" + BASE
 APP = "Voice Planner"
 COMPANY = "TOPSOL"
-EMAIL = "topsol.org@gmail.com"
+EMAIL = "support@getvoiceplanner.com"
+PRODUCT = "https://getvoiceplanner.com"
+VISIT = {
+    "en": "Explore Voice Planner", "de": "Voice Planner entdecken",
+    "fr": "Découvrir Voice Planner", "es": "Descubre Voice Planner",
+    "ja": "Voice Planner を見る", "ko": "Voice Planner 둘러보기",
+    "pt-BR": "Conheça o Voice Planner", "zh-Hans": "了解 Voice Planner",
+}
 YEAR = "2026"
 
 APP_STORE_URL = "https://apps.apple.com/app/id6821703799"
@@ -212,6 +219,8 @@ def page(code, prefix, key, title, description, hero_html, body, toc=None, canon
     footnav = "".join(
         f'<a href="{E(BASE + prefix + PAGE_PATH[n])}">{fmt("nav." + n)}</a>' for n in NAV_ORDER
     )
+    website = f'<a href="{PRODUCT}{prefix}/">{VISIT[code]}</a>'
+    footnav = website + footnav
     # The same page in the seven other languages. 404 has no counterpart per
     # language — GitHub Pages serves one for the whole site — so its links point
     # at each language's front door instead.
@@ -264,7 +273,7 @@ def page(code, prefix, key, title, description, hero_html, body, toc=None, canon
 <a class="skip" href="#main-content">{fmt("ui.skip")}</a>
 <header class="topbar">
   <div class="in">
-    <a class="brand" href="{BASE + prefix}/"><img src="{asset("apple-touch-icon.png")}" alt="" width="44" height="44">{APP}</a>
+    <a class="brand" href="{PRODUCT}{prefix}/"><img src="{asset("apple-touch-icon.png")}" alt="" width="44" height="44">{APP}</a>
     <nav class="pages" aria-label="{E(fmt("ui.pages"))}">{nav}</nav>
     <button class="picker" popovertarget="languages" aria-label="{E(fmt("ui.lang"))} · {E(NATIVE_NAME[code])}">{ICONS["globe"]}<span>{E(NATIVE_NAME[code])}</span></button>
     <button class="menu" popovertarget="site-menu" aria-label="{E(fmt("ui.pages"))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -363,7 +372,7 @@ def render(code, prefix):
     mk("about", fmt("meta.about.title"), fmt("meta.about.desc"),
        hero("", fmt("a.h1"), fmt("a.sub"),
             store_button(fmt)
-            + f'<a class="btn quiet" href="{BASE + prefix}/">{ICONS["help"]}{fmt("a.cta")}</a>',
+            + f'<a class="btn quiet" href="{PRODUCT}{prefix}/">{VISIT[code]}</a>',
             fmt("a.meta"), mascot=True),
        about_body)
 

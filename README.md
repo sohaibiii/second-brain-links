@@ -6,7 +6,7 @@ https://sohaibiii.github.io/second-brain-links/
 | Page | URL | App Store Connect field |
 |---|---|---|
 | Support | https://sohaibiii.github.io/second-brain-links/ | Support URL |
-| About | https://sohaibiii.github.io/second-brain-links/about/ | Marketing URL |
+| About | https://sohaibiii.github.io/second-brain-links/about/ | Legacy marketing page |
 | Privacy Policy | https://sohaibiii.github.io/second-brain-links/privacy/ | Privacy Policy URL (App Privacy) |
 | Terms of Use (EULA) | https://sohaibiii.github.io/second-brain-links/terms/ | Linked from the app description and the paywall; optional custom EULA |
 | Delete your data | https://sohaibiii.github.io/second-brain-links/delete-data/ | Linked from Privacy and Support; account-deletion help |
@@ -19,9 +19,10 @@ each other language under its own code, so `/de/privacy/` is the German privacy 
 
 `en` · `/de` · `/es` · `/fr` · `/ja` · `/ko` · `/pt-BR` · `/zh-Hans`
 
-The App Store fields above should point at the **English** URLs. Apple shows the listing in
-the reader's own language, and the language picker lets them carry that through to these pages. A hard-coded
-`/de/` URL would trap an English reader in German. Translated Privacy and Terms pages say that the
+Each localized support page links back to its matching product homepage at
+https://getvoiceplanner.com/. Use those product homepages for App Store marketing URLs.
+The existing support, privacy, terms and deletion paths should remain available for older releases.
+Translated Privacy and Terms pages say that the
 English version applies if a translation differs.
 
 Each page declares `hreflang` alternates for all eight plus `x-default`, and `sitemap.xml` repeats
